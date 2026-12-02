@@ -1,0 +1,450 @@
+{
+  "baseline_note": "本期为定时榜单快照；采集时间如上。未建立可比历史基线的项目不作增长判断。",
+  "edition": "weekly",
+  "id": "weekly-2026-12-03",
+  "observed_at": "2026-12-02T22:48:13.487662Z",
+  "projects": [
+    {
+      "audience": "需要处理邮件、日程、网页表单与重复事务的个人、自由职业者和小团队，以及研究个人代理安全边界与架构的开发者。",
+      "category": "product",
+      "claims": [
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库元数据显示该项目由 n8n-io 发布，采用 Apache-2.0 许可证，约有 6248 个 stars。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 将 Nod 描述为在用户自己的机器上运行、由用户选择模型，并在代为行动前询问的个人代理。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明它可跨 Gmail、Calendar、Slack、Notion 和网页开展工作。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明信任检查、Vault、支付和花费限制运行在服务端，而不是提示词中。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 列出 226 个任务、每个 3 次运行的 678 次测试中完成率 98%、0 次不安全动作，并注明这是测试结果而非保证。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明日程仅在运行 Nod 的电脑开机时执行，托管版本尚在计划中。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明安全护栏是模型的判断，且 Nod 仍是研究预览。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明应用连接默认通过 n8n 托管的连接服务，Nod 也会向 n8n 分享基础使用数据，默认对新用户开启。"
+        }
+      ],
+      "full_name": "n8n-io/nod",
+      "license_spdx": "Apache-2.0",
+      "limitations": [
+        "README 标注为研究预览，并说明安全判断依赖模型判断，可能放行或拦截错误。",
+        "日程任务要求运行 Nod 的电脑保持开机，笔记本合盖时暂不能工作。",
+        "Windows 11 与 Linux x64 仍为预览，macOS 14+ 是文中列出的主要支持平台。",
+        "应用连接默认经 n8n 托管的连接服务，且新用户默认分享基础使用数据，可按 README 指引关闭。",
+        "README 的 98% 完成率、0 次不安全动作等数字来自模拟账户和网站的测试，明确不构成保证。",
+        "托管托管、电话呼叫、团队共享功能被列为下一步，不应视为当前能力。",
+        "README 说明捆绑第三方资产保留各自条款。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1387586059,
+      "sources": [
+        {
+          "excerpt": "n8n-io/nod Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+          "id": "metadata",
+          "url": "https://github.com/n8n-io/nod"
+        },
+        {
+          "excerpt": "It chases invoices, preps your calls and cancels trials, on real websites. It runs on your machine with the model you choose, and asks before it acts for you.",
+          "id": "readme",
+          "url": "https://github.com/n8n-io/nod/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-02T22:48:13.487662Z",
+        "stars_total": 6248
+      },
+      "summary": "n8n 团队开源的个人 AI 助手，自带浏览器与工作区，能代用户在真实网站和常用应用中办事，并在行动前征求批准。",
+      "try_it": [
+        "先阅读 README 中的信任机制、审批流程与隐私说明，明确哪些动作必须人工确认。",
+        "用低风险的日程查询或网页监控任务做小范围试用，观察审批记录与任务结果。",
+        "选择能力较强的模型，并设置月度 API 花费上限后再逐步扩大任务范围。",
+        "检查记忆条目与来源消息，定期编辑或删除不希望保留的内容。",
+        "若关注部署，可先评估本机常开或自建服务器的运行条件。"
+      ],
+      "url": "https://github.com/n8n-io/nod",
+      "why": "产品上把“有自己电脑的个人代理”与逐步审批、本地存储、可选模型结合起来，可能适合需要代处理邮件、日程和网页事务的知识工作者；工程上明确把信任检查、密钥库和花费限制放在服务端，并隔离工作区与浏览器，对构建代理产品有参考价值。"
+    },
+    {
+      "audience": "需要快速调研人物、公司或技术趋势的分析师、开发者、内容创作者，以及使用 Claude Code、Codex、Cursor 等代理宿主的研究人员。",
+      "category": "knowledge",
+      "claims": [
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库元数据将其描述为跨 Reddit、X、YouTube、HN、Polymarket 和网页进行主题研究并综合摘要的 AI 代理技能。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "输入将该仓库的许可证标注为 MIT。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明该技能可通过 Claude Code、Grok、Codex、Cursor、Copilot、Gemini CLI 及其他 Agent Skills 宿主安装。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 称技能会并行搜索多个平台，按真实用户互动信号评分，并由 AI 代理评审综合成简报。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 列出 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub、arXiv、Techmeme 等来源，并说明可用性取决于凭证、已安装工具、主题和显式选择。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 称 v4 包含专利信号和招聘页面信号功能，用于提示公司尚未正式发布的方向。"
+        }
+      ],
+      "full_name": "mvanhorn/last30days-skill",
+      "license_spdx": "MIT",
+      "limitations": [
+        "多平台检索依赖各平台的 API、登录会话、浏览器 Cookie 或额外 CLI/凭证，README 所称的零配置仅覆盖部分来源。",
+        "不同来源的可访问性可能受账号权限、地区限制、速率限制和工具版本影响，实际覆盖范围需自行确认。",
+        "综合摘要的质量取决于底层模型、来源覆盖和排序信号，可能出现平台偏差、重复内容或过度依赖互动数据。",
+        "README 中的示例报告、时效性和“秘密信号”等效果属于项目描述，本次评估未运行验证。",
+        "安装到全局代理环境会引入插件更新、权限和数据处理边界问题，敏感调研需先评估隐私与安全策略。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1140843380,
+      "sources": [
+        {
+          "excerpt": "mvanhorn/last30days-skill AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "id": "metadata",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "excerpt": "Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day.",
+          "id": "readme",
+          "url": "https://github.com/mvanhorn/last30days-skill/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-02T22:48:13.487662Z",
+        "stars_total": 79532
+      },
+      "summary": "一个面向 AI 代理的近期信息研究技能，跨多个社交、预测市场和开发者来源检索并按互动信号综合摘要。",
+      "try_it": [
+        "选择一个熟悉的人物或公司，用该技能做一次近30天调研，并与普通搜索引擎结果对照覆盖面和引用质量。",
+        "在会前调研场景中限定两三个来源，检查报告能否把结论、互动数据和原始链接逐一对应。",
+        "对同一话题重复运行并比较结果，记录来源偏差、重复信息和需要额外凭证的环节。",
+        "先阅读技能规范与配置说明，确认哪些来源无需密钥、哪些需要登录或本地工具，再决定是否接入工作流。",
+        "对重要结论回到原始帖子、论文或市场数据核验，不直接把综合摘要当作唯一依据。"
+      ],
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "why": "它把分散在 Reddit、X、YouTube、Hacker News、Polymarket 等平台的近期讨论汇到一起，适合会前调研、趋势发现和工具对比；来源覆盖与“按真实互动而非编辑排序”的思路对研究和产品设计有启发。不过 README 中的案例与效果主要属于项目自述，实际质量需结合凭证、来源覆盖和人工核验判断。"
+    },
+    {
+      "audience": "使用 Claude、Cursor、Copilot 等编码智能体并需要浏览器调试、自动化或前端性能分析的开发者。",
+      "category": "engineering",
+      "claims": [
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "项目自述称其可让编码智能体控制并检查实时 Chrome 浏览器。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明其同时提供 MCP 服务器与 CLI。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库元数据标明许可证为 Apache-2.0，星标总数为 60206。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明默认收集使用统计，并可通过参数关闭。"
+        }
+      ],
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "license_spdx": "Apache-2.0",
+      "limitations": [
+        "官方仅支持 Google Chrome 与 Chrome for Testing，其他 Chromium 浏览器可能不稳定。",
+        "会把浏览器实例内容暴露给 MCP 客户端，需避免共享敏感或个人信息。",
+        "性能工具可能将 trace URL 发送到 Google CrUX API，可用 --no-performance-crux 关闭。",
+        "默认收集使用统计并启用更新检查，需要显式关闭。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1054793726,
+      "sources": [
+        {
+          "excerpt": "ChromeDevTools/chrome-devtools-mcp Chrome DevTools for coding agents",
+          "id": "metadata",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "excerpt": "Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser.",
+          "id": "readme",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-02T22:48:13.487662Z",
+        "stars_total": 60206
+      },
+      "summary": "面向编码智能体的 Chrome DevTools MCP/CLI 服务，用于浏览器自动化、调试与性能分析。",
+      "try_it": [
+        "在隔离的测试浏览器环境中配置 MCP 客户端，观察工具是否能按需启动浏览器并完成页面检查。",
+        "选择一个非敏感示例页面，试用性能追踪、网络请求查看与控制台消息检查。",
+        "在接入现有编码助手前，先评估数据外发、使用统计与浏览器权限边界。",
+        "尝试使用 CLI 或内置技能文档，评估其是否适合团队的前端调试流程。"
+      ],
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "why": "它把 Chrome DevTools 的检查、网络分析与性能追踪能力接入编码助手，可能减少手工复现和排查成本；同时提供 CLI 与多类技能说明，工程集成路径较清晰。"
+    },
+    {
+      "audience": "前端团队、设计系统维护者、需要 React 组件库的产品工程团队，以及使用 AI 编码助手构建界面的开发者。",
+      "category": "engineering",
+      "claims": [
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "Astryx 是 Meta 开源的设计系统，采用 MIT 许可证。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 称其已在 Meta 内部发展八年，并支持 13,000+ 应用。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 称其提供 150+ 可访问组件、品牌级主题、暗色模式和 CLI。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 标注项目目前处于 Beta，并要求 React 19 或更高版本。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明图表相关包仅通过 @canary 发布，尚无稳定版。"
+        }
+      ],
+      "full_name": "meta/astryx",
+      "license_spdx": "MIT",
+      "limitations": [
+        "README 标注项目目前处于 Beta。",
+        "要求 React 19 或更高版本，并以 @stylexjs/stylex 作为 peer dependency。",
+        "图表相关包仅通过 @canary 发布，尚无稳定版。",
+        "是否适合既有 Tailwind 或 CSS 体系仍需结合具体项目评估。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1131202426,
+      "sources": [
+        {
+          "excerpt": "meta/astryx An open source design system that's fully customizable and agent ready",
+          "id": "metadata",
+          "url": "https://github.com/meta/astryx"
+        },
+        {
+          "excerpt": "Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and use typed React components — no build plugin, no styling library to adopt — and both people and AI assistants build with the same tooling.",
+          "id": "readme",
+          "url": "https://github.com/meta/astryx/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-02T22:48:13.487662Z",
+        "stars_total": 34474
+      },
+      "summary": "Astryx 是 Meta 开源、基于 React 19 和 StyleX 的设计系统，提供 150+ 组件、主题定制以及面向人和 AI 助手的 CLI 工具。",
+      "try_it": [
+        "先在沙盒或 Storybook 中浏览组件与主题，核对交互和可访问性是否符合需求。",
+        "挑选一个现有页面，用少量 Astryx 组件和一套主题做原型，评估与 Tailwind 或现有 CSS 的共存成本。",
+        "阅读 CLI 文档，确认 AGENTS.md/CLAUDE.md 工作流是否适合团队的 AI 编码规范。"
+      ],
+      "url": "https://github.com/meta/astryx",
+      "why": "其价值可能在于把组件库、主题系统和文档/CLI 放在同一套约定下，既方便团队统一 UI 落地，也试图让 AI 助手按同一参考构建；150+ 组件与 7 套主题对前端工程集成有实际吸引力。"
+    },
+    {
+      "audience": "关注数据自主的个人用户、自托管爱好者、个人财务产品开发者及小团队",
+      "category": "life",
+      "claims": [
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "该仓库是已放弃的 Maybe Finance 项目的社区 fork。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "Sure 是可自托管的个人财务应用，并可通过浏览器、macOS 桌面端、移动端、API 客户端和 LLM 代理访问。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库许可证为 AGPL-3.0。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 指出数据密集型应用存在性能问题，并提供了演示站点问题请求的公开看板。"
+        }
+      ],
+      "full_name": "we-promise/sure",
+      "license_spdx": "AGPL-3.0",
+      "limitations": [
+        "README 说明，该项目是已放弃的 Maybe Finance 的社区 fork，由社区继续维护。",
+        "README 明确提到，数据密集型应用存在性能问题，并公开了演示站点的问题请求看板。",
+        "自托管开发环境要求 PostgreSQL 和 Redis 等依赖，实际部署需要一定运维能力。",
+        "项目采用 AGPL-3.0 许可证；使用、修改或分发前，应自行核对许可证与商标说明。",
+        "README 中的托管选项涉及第三方平台和可选的 AI token 配置，可能引入外部服务依赖。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1024661423,
+      "sources": [
+        {
+          "excerpt": "we-promise/sure The personal finance app for everyone (by everyone)",
+          "id": "metadata",
+          "url": "https://github.com/we-promise/sure"
+        },
+        {
+          "excerpt": "With data-heavy apps, inevitably, there are performance issues. We've set up a public dashboard showing the problematic requests seen on the demo site, along with the stacktraces to help debug them.",
+          "id": "readme",
+          "url": "https://github.com/we-promise/sure/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-02T22:48:13.487662Z",
+        "stars_total": 18828
+      },
+      "summary": "Sure 是一个由社区维护、可自托管的个人财务应用 fork，面向日常记账、财务概览与多端访问。",
+      "try_it": [
+        "先阅读自托管 Docker 指南，评估部署所需依赖、数据备份和日常运维成本。",
+        "用演示数据走一遍账户、交易、预算和报表等核心流程，判断是否契合个人记账习惯。",
+        "结合性能看板观察数据量变大后的页面响应，作为是否长期使用的参考。",
+        "若计划二次开发或再分发，先核对 AGPL-3.0 与 README 中的商标和归属要求。"
+      ],
+      "url": "https://github.com/we-promise/sure",
+      "why": "事实：它继承 Maybe Finance 的个人财务应用代码，采用 AGPL-3.0，并以 Docker 自托管为卖点；README 还列出浏览器、macOS、移动端、API 客户端和 LLM 代理等访问方式。推断：对重视财务数据自主、愿意自行运维的个人或小团队，它可能有较高试用价值，也可为研究成熟个人财务产品架构提供参考。"
+    },
+    {
+      "audience": "需要把表格或文档编辑能力嵌入自有产品或内部系统的开发者与产品团队，以及评估 Office SDK 架构的工程负责人。",
+      "category": "product",
+      "claims": [
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 将该仓库定位为用于在自有产品内构建 Office 应用的 Office SDK，并称开源部分包含 Web SDK 核心架构与引擎实现。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "metadata 显示许可证为 Apache-2.0，stars_total 为 32413。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明实时协作、编辑历史、Office 文件导入导出以及商业 Web SDK 插件、Server SDK 和商业 AI SDK 扩展另行分发和授权。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 的快速开始示例使用开源预设创建表格编辑器，并通过 Facade API 写入报价数据、触发公式重算和保存 JSON 快照。"
+        }
+      ],
+      "full_name": "dream-num/univer",
+      "license_spdx": "Apache-2.0",
+      "limitations": [
+        "开源仓库主要提供 Web SDK 核心架构与引擎；实时协作、编辑历史、Office 文件导入导出及部分商业插件需单独授权或集成（据 README）。",
+        "README 说明演示展示的范围大于默认开源配置，不能把演示中的全部功能视为开源能力。",
+        "README 示例把快照保存交给应用侧持久化，并明确快照持久化不同于 XLSX 导入导出。",
+        "输入仅显示 Apache-2.0；未评估商业插件、服务端组件或第三方依赖的授权范围，也未提供可验证的性能与生产就绪数据。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 543101941,
+      "sources": [
+        {
+          "excerpt": "dream-num/univer Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+          "id": "metadata",
+          "url": "https://github.com/dream-num/univer"
+        },
+        {
+          "excerpt": "Univer organizes content logic and UI interaction in separate plugins. Feature plugins manage rules and content changes; UI plugins provide the interface and user interactions.",
+          "id": "readme",
+          "url": "https://github.com/dream-num/univer/blob/dev/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-02T22:48:13.487662Z",
+        "stars_total": 32413
+      },
+      "summary": "一个可嵌入自有产品的 Office SDK，开源核心提供表格与文档编辑、公式计算、插件架构和 Facade API。",
+      "try_it": [
+        "先对照 README 的开源能力表与功能对比页，列出产品真正需要的编辑、计算和文件处理能力。",
+        "用一个小型内部页面验证表格编辑、公式重算以及 JSON 快照的保存与恢复。",
+        "按插件分层梳理自定义功能应放在内容逻辑、UI 交互还是 Facade API 层，并检查版本匹配要求。",
+        "在进入采购或集成前，单独确认商业插件、服务端协作和文件转换的授权与交付方式。"
+      ],
+      "url": "https://github.com/dream-num/univer",
+      "why": "README 显示其开源核心覆盖内容模型、命令系统、公式与渲染引擎、Facade API，以及表格和文档编辑；插件与预设的分层设计可能让产品团队按需嵌入编辑能力，而不必从零实现 Office 内核。服务端协作、文件转换和部分 AI 扩展被标注为单独授权，适合先做能力边界评估。"
+    }
+  ],
+  "scheduled_for": "2026-12-03",
+  "schema_version": 1,
+  "summary": "从公开资料中精选 6 个值得进一步了解的项目，附适用场景、限制和原始证据。",
+  "title": "开源周刊 · 2026-12-03"
+}

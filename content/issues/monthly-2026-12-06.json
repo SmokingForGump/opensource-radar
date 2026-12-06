@@ -1,0 +1,305 @@
+{
+  "baseline_note": "本期为定时榜单快照；采集时间如上。未建立可比历史基线的项目不作增长判断。",
+  "edition": "monthly",
+  "id": "monthly-2026-12-06",
+  "observed_at": "2026-12-06T08:56:38.310990Z",
+  "projects": [
+    {
+      "audience": "从事授权漏洞赏金、外部红队或应用安全测试的安全工程师与研究人员。",
+      "category": "engineering",
+      "claims": [
+        {
+          "evidence_ids": [
+            "readme",
+            "metadata"
+          ],
+          "text": "项目自述为面向漏洞赏金和外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令和 681 个披露报告模式。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库元数据记录许可证为 MIT，stars 总数为 35635。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 明确要求仅用于自有或获得书面授权的资产。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明不覆盖内部 Active Directory 攻击、C2、后渗透与规避等方向。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 称技能以 SKILL.md 形式可被多个代理框架加载，但斜杠命令与 /hunt 引擎仅限 Claude Code。"
+        }
+      ],
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "license_spdx": "MIT",
+      "limitations": [
+        "仅依据 README 与元数据评估，未实际运行或验证技能效果、引用完整性和 CVE 覆盖。",
+        "主要覆盖外部攻击面，README 明确不包含内部 Active Directory、C2、后渗透与规避等方向。",
+        "属双用途安全工具，必须仅用于自有或获得书面授权的资产，并遵守平台规则与法律要求。",
+        "README 所述“85 个技能”“681 个报告模式”等为项目自述，未独立核验。",
+        "依赖 Claude Code 等代理运行环境，README 称斜杠命令与 /hunt 引擎仅限 Claude Code。",
+        "README 提到部分上游技能与内容存在额外署名或再分发说明，复用前需自行核对。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1229774092,
+      "sources": [
+        {
+          "excerpt": "elementalsouls/Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "id": "metadata",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        },
+        {
+          "excerpt": "These skills are intended for assets you **own** or have **written authorization to assess** (bug-bounty in-scope assets, pentest engagement letters, CTF challenges, your own infrastructure). The skills include validation gates that auto-trigger when you point Claude at unverified third-party targets — `triage-validation`'s 7-Question Gate explicitly asks whether the asset is in scope (Q3) and on the program's accepted-impact list (Q2). The `bugcrowd-reporting` skill includes researcher-side hygiene (Bugcrowdninja alias, account-state restoration, friendly-tester posture) that signals legitimate authorized testing to the target's fraud team.",
+          "id": "readme",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-06T08:56:38.310990Z",
+        "stars_total": 35635
+      },
+      "summary": "面向授权漏洞赏金与外部红队工作的 Claude Code 技能包，整合侦察、漏洞狩猎、验证与报告流程。",
+      "try_it": [
+        "先阅读 README、SECURITY.md 和范围说明，确认使用场景属于授权测试。",
+        "从技能目录中挑选一个与当前授权项目相关的漏洞类别，检查其方法论和报告模板是否适用于现有流程。",
+        "在隔离的授权测试环境中小范围试用侦察或验证技能，并记录误报与流程缺口。",
+        "将技能包中的报告与证据卫生规范对照团队现有流程，评估可复用部分。"
+      ],
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "why": "它可能为安全工程团队提供可复用的攻防方法论、技能目录和报告规范，尤其适合把分散的安全测试知识整理成可按主题加载的代理技能；但实际效果仍需在合法授权环境中独立验证。"
+    },
+    {
+      "audience": "使用 Claude Code、Codex、Copilot CLI 等 AI 编码代理的开发者、技术负责人，以及需要审查 AI 生成计划或代码的小团队。",
+      "category": "engineering",
+      "claims": [
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "输入元数据记录该仓库约有 16,649 个 stars。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "输入中的许可证字段为 Apache-2.0。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明 Plannotator 是面向 AI 编码代理的本地、浏览器端审查界面，可与 Claude Code、Codex、Copilot CLI、Gemini CLI 等多种代理配合。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 描述了标注计划、规格、消息、HTML 和代码差异，并将反馈发送回代理的用法。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 提到远程模式会监听所有网络接口且没有登录，使用者应保持端口不对不可信网络开放。"
+        }
+      ],
+      "full_name": "backnotprop/plannotator",
+      "license_spdx": "Apache-2.0",
+      "limitations": [
+        "需要在本机安装并配置对应代理的插件、钩子或 MCP，才能发挥完整功能。",
+        "远程/SSH 模式下服务监听所有网络接口且没有登录机制，README 提示应仅向可信网络开放端口。",
+        "分享功能中，任何持有完整链接的人都能读取内容；大型分享虽加密上传并在 7 天后过期，仍需注意链接扩散风险。",
+        "项目支持大量代理和宿主，不同集成路径的成熟度与配置成本可能不同。",
+        "README 所述审查与反馈能力依赖代理侧集成，宿主或版本不兼容可能影响体验。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1123956658,
+      "sources": [
+        {
+          "excerpt": "backnotprop/plannotator The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+          "id": "metadata",
+          "url": "https://github.com/backnotprop/plannotator"
+        },
+        {
+          "excerpt": "Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, ZCode, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw).",
+          "id": "readme",
+          "url": "https://github.com/backnotprop/plannotator/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-06T08:56:38.310990Z",
+        "stars_total": 16649
+      },
+      "summary": "Plannotator 是一个面向 AI 编码代理的本地浏览器审查工作台，用于标注计划、代码差异与 HTML 内容并把反馈回传给代理。",
+      "try_it": [
+        "选择一份 Markdown 计划或规格文档，在支持的代理中触发审查，体验从标注到回传反馈的闭环。",
+        "用一次本地未提交改动做代码审查演练，比较行内评论与代理后续修改之间的对应关系。",
+        "若团队使用 GitHub 或 GitLab 的合并请求，可尝试把请求链接交给审查界面，观察文件树与 diff 标注是否适合现有流程。",
+        "在个人知识管理场景中，可测试将审批后的计划保存到 Obsidian 或 Notion，并评估标签与回链是否符合习惯。",
+        "远程开发时先确认端口访问范围，再评估 SSH 或 devcontainer 下的审查体验。"
+      ],
+      "url": "https://github.com/backnotprop/plannotator",
+      "why": "它把代理产出的计划、代码 diff 和 HTML 等转成可注释、可审批的审查界面，并尝试将结构化反馈送回代理，可能降低多代理工作流中的沟通与验收成本；但完整价值依赖宿主代理的插件、钩子或 MCP 集成。"
+    },
+    {
+      "audience": "希望把现有软件、桌面应用或内部工具接入智能体工作流的开发者、平台工程师与 AI 工具构建者。",
+      "category": "engineering",
+      "claims": [
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库元数据将许可证标为 Apache-2.0。"
+        },
+        {
+          "evidence_ids": [
+            "metadata"
+          ],
+          "text": "仓库元数据记录 stars_total 为 71343。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 将项目定位为让所有软件具备智能体原生接口，并提供 CLI-Hub 入口。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明有两种起步方式：使用现有 CLI 生态，或为智能体构建新的 CLI。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 列出七阶段生成流程：分析、设计、实现、测试规划、测试编写、文档和发布。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 提示部分 CLI 需要另行安装 GIMP、Blender、LibreOffice 等上游软件。"
+        }
+      ],
+      "full_name": "HKUDS/CLI-Anything",
+      "license_spdx": "Apache-2.0",
+      "limitations": [
+        "未实际运行或复现 README 中的演示与生成流程，功能可用性仍需自行验证。",
+        "部分 CLI 依赖上游桌面或后端软件，README 明确提示需另行安装，环境准备可能影响体验。",
+        "生成器依赖受支持的 AI 编码代理和 Python 3.10+，并非完全零依赖。",
+        "注册表覆盖面广，单个 CLI 的测试充分性、安全边界和维护状态可能不一致，需逐项审查。",
+        "许可证仅按元数据标注为 Apache-2.0，未评估具体依赖或上游软件的许可兼容性。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1176011916,
+      "sources": [
+        {
+          "excerpt": "HKUDS/CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "id": "metadata",
+          "url": "https://github.com/HKUDS/CLI-Anything"
+        },
+        {
+          "excerpt": "CLI is the universal interface for both humans and AI agents:",
+          "id": "readme",
+          "url": "https://github.com/HKUDS/CLI-Anything/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-06T08:56:38.310990Z",
+        "stars_total": 71343
+      },
+      "summary": "面向 AI 智能体的 CLI 生成与分发项目，提供 CLI-Hub 注册表和七阶段命令行封装生成流程。",
+      "try_it": [
+        "先查看 CLI-Hub 的分类与单个 CLI 的命令说明，挑选与当前工作流最接近的一项做小范围评估。",
+        "用测试数据检查生成 CLI 的结构化输出、错误处理和撤销/重做是否符合智能体调用习惯。",
+        "对照目标软件的官方 API 或界面能力，列出生成命令的覆盖缺口。",
+        "若要自建封装，先用内部小工具走完七阶段流程，并审查测试与文档产物。",
+        "在采用前确认上游软件版本、运行平台和权限范围。"
+      ],
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "why": "它把“软件智能体原生”落成可复用的 CLI 封装、注册表与技能入口，可能降低把现有软件接入智能体工作流的成本；README 也展示了多类软件封装案例，但具体生成质量仍需逐项验证。"
+    },
+    {
+      "audience": "使用 Claude Code、Codex 等编码代理，并希望跨桌面与手机统一管理线程的开发者与小团队。",
+      "category": "product",
+      "claims": [
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明 T3 Code 在用户机器上运行编码代理，并提供桌面、网页和手机端共享线程的界面。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 称其支持 Claude Code、Codex、OpenCode 等多种代理，以及任意 ACP 代理。"
+        },
+        {
+          "evidence_ids": [
+            "readme"
+          ],
+          "text": "README 说明 T3 Code 不转售 token，而是驱动用户已经登录的代理。"
+        },
+        {
+          "evidence_ids": [
+            "metadata",
+            "readme"
+          ],
+          "text": "仓库元数据标明许可证为 MIT；README 同时说明 MIT 仅适用于源代码，商标和品牌使用另有限制。"
+        }
+      ],
+      "full_name": "pingdotgg/t3code",
+      "license_spdx": "MIT",
+      "limitations": [
+        "未提供实际使用或性能验证；README 中的“Fast”等属于项目自述。",
+        "需要预先安装并登录至少一个受支持的编码代理。",
+        "远程访问、移动端连接和权限模式依赖额外文档与网络配置。",
+        "MIT 许可证仅覆盖源代码，README 另对商标和品牌使用设有限制。",
+        "README 说明贡献审查容量有限，功能提案需先获得讨论批准。",
+        "本次基于公开文档研究，未实际运行项目。"
+      ],
+      "repository_id": 1153130349,
+      "sources": [
+        {
+          "excerpt": "pingdotgg/t3code The best way to control Claude Code, Codex and more from any computer or phone",
+          "id": "metadata",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "excerpt": "T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.",
+          "id": "readme",
+          "url": "https://github.com/pingdotgg/t3code/blob/main/README.md"
+        }
+      ],
+      "stats": {
+        "observed_at": "2026-12-06T08:56:38.310990Z",
+        "stars_total": 90558
+      },
+      "summary": "T3 Code 是一个用于统一控制多种编码代理的开源界面，支持在桌面、网页和手机上共享线程并完成远程审批。",
+      "try_it": [
+        "先阅读安装与首次运行文档，确认支持的平台和编码代理。",
+        "在测试机器上配置一个已登录的编码代理，创建线程并比较桌面端与网页端的同步体验。",
+        "若关注移动审批，按远程访问文档在受控网络内连接手机端。",
+        "试用前核对权限模式与源代码管理文档，避免直接对重要仓库执行高风险操作。"
+      ],
+      "url": "https://github.com/pingdotgg/t3code",
+      "why": "其价值在于把已登录的 Claude Code、Codex 等多种编码代理汇聚到一个跨桌面、网页和手机使用的界面，并内置按线程隔离的 Git 工作流；这可能降低多端切换与远程审批的成本。README 对性能和开源性的表述属于项目自述，仍需实际试用验证。"
+    }
+  ],
+  "scheduled_for": "2026-12-06",
+  "schema_version": 1,
+  "summary": "从公开资料中精选 4 个值得进一步了解的项目，附适用场景、限制和原始证据。",
+  "title": "Monthly 深度精选 · 2026-12-06"
+}

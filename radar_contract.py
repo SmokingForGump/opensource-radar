@@ -68,14 +68,108 @@ def validate_project(p):
         if not set(c["evidence_ids"]) <= ids: raise ValueError("Unresolved evidence")
 
 
+def report_link(link):
+    exact(link, {"label", "url"})
+    text(link["label"], 300)
+    text(link["url"], 2048)
+    parsed = urlsplit(link["url"])
+    archived_snapshot = (
+        parsed.hostname == "ageshio.dev"
+        and re.fullmatch(r"/archive/\d{4}-\d{2}-\d{2}/", parsed.path)
+        and not parsed.query
+        and parsed.fragment in {"", "daily", "weekly"}
+    )
+    hindsight_snapshot = link["url"] == "https://gitnova.dev/en/r/hindsightai/hindsight"
+    if (parsed.scheme != "https"
+            or not (parsed.hostname in {"github.com", "githubtrending.today"}
+                    or archived_snapshot or hindsight_snapshot)
+            or parsed.username or parsed.password or parsed.port not in (None, 443)
+            or any(c.isspace() or c == chr(92) for c in link["url"])):
+        raise ValueError("Invalid report source URL")
+
+
+def spans(values):
+    if type(values) is not list or not 1 <= len(values) <= 50:
+        raise ValueError("Invalid inline report content")
+    for value in values:
+        if isinstance(value, str):
+            text(value)
+        else:
+            report_link(value)
+
+
+def report_block(block):
+    if not isinstance(block, dict):
+        raise ValueError("Invalid report block")
+    kind = block.get("type")
+    if kind in ("paragraph", "heading"):
+        exact(block, {"type", "spans"})
+        spans(block["spans"])
+    elif kind == "list":
+        exact(block, {"type", "items"})
+        if type(block["items"]) is not list or not 1 <= len(block["items"]) <= 30:
+            raise ValueError("Invalid report list")
+        for item in block["items"]:
+            spans(item)
+    elif kind == "chart":
+        exact(block, {"type", "title", "unit", "source", "points"})
+        text(block["title"], 300)
+        text(block["unit"], 80)
+        report_link(block["source"])
+        points = block["points"]
+        if type(points) is not list or not 1 <= len(points) <= 30:
+            raise ValueError("Invalid chart length")
+        labels = set()
+        for point in points:
+            exact(point, {"label", "value"})
+            text(point["label"], 160)
+            if point["label"] in labels or type(point["value"]) is not int or not 0 <= point["value"] <= 10**12:
+                raise ValueError("Invalid chart point")
+            labels.add(point["label"])
+    elif kind == "table":
+        exact(block, {"type", "headers", "rows"})
+        headers = block["headers"]
+        if type(headers) is not list or not 1 <= len(headers) <= 8:
+            raise ValueError("Invalid report table headers")
+        for header in headers:
+            text(header, 150)
+        if type(block["rows"]) is not list or not 1 <= len(block["rows"]) <= 50:
+            raise ValueError("Invalid report table length")
+        for row in block["rows"]:
+            if type(row) is not list or len(row) != len(headers):
+                raise ValueError("Report table row does not match headers")
+            for cell in row:
+                spans(cell)
+    else:
+        raise ValueError("Unsupported report block")
+
+
+def validate_report_sections(sections):
+    if type(sections) is not list or not 1 <= len(sections) <= 25:
+        raise ValueError("Invalid report sections")
+    for section in sections:
+        exact(section, {"title", "blocks"})
+        text(section["title"], 250)
+        if type(section["blocks"]) is not list or not 1 <= len(section["blocks"]) <= 80:
+            raise ValueError("Invalid report section length")
+        for block in section["blocks"]:
+            report_block(block)
+
+
 def validate_issue(d):
-    exact(d, ISSUE_KEYS)
-    if type(d["schema_version"]) is not int or d["schema_version"] != 1: raise ValueError("Unsupported schema")
+    if type(d) is not dict or type(d.get("schema_version")) is not int or d["schema_version"] not in (1, 2):
+        raise ValueError("Unsupported schema")
+    editorial = d["schema_version"] == 2
+    exact(d, (ISSUE_KEYS - {"projects"}) | {"sections"} if editorial else ISSUE_KEYS)
     if d["edition"] not in {"weekly", "monthly"}: raise ValueError("Invalid edition")
     date.fromisoformat(d["scheduled_for"])
     if d["id"] != d["edition"] + "-" + d["scheduled_for"]: raise ValueError("Issue identity mismatch")
     timestamp(d["observed_at"])
     for k in ["title", "summary", "baseline_note"]: text(d[k])
+    if editorial:
+        if len(canonical(d)) > 500000: raise ValueError("Issue too large")
+        validate_report_sections(d["sections"])
+        return d
     if type(d["projects"]) is not list or not 1 <= len(d["projects"]) <= 10: raise ValueError("Invalid project count")
     ids = set()
     for p in d["projects"]:

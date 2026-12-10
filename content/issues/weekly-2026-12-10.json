@@ -1,446 +1,1751 @@
 {
-  "baseline_note": "本期为定时榜单快照；采集时间如上。未建立可比历史基线的项目不作增长判断。",
+  "baseline_note": "本期根据 12 月 10 日早间 ChatGPT 推送重排。榜单快照采集于 12 月 9 日，滚动七天。",
   "edition": "weekly",
   "id": "weekly-2026-12-10",
-  "observed_at": "2026-12-10T08:12:06.601166Z",
-  "projects": [
+  "observed_at": "2026-12-09T07:20:00Z",
+  "scheduled_for": "2026-12-10",
+  "schema_version": 2,
+  "sections": [
     {
-      "audience": "正在构建 AI 助手、Copilot、聊天机器人或生成式界面的前端与全栈工程师、产品技术团队。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "DECEMBER · 开源项目研究与快速体验指南"
           ],
-          "text": "项目元数据标记许可证为 MIT。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "周榜样本 15 · 精选项目 10 · 优先体验 3"
           ],
-          "text": "README 声称 OpenUI Lang 使用比 JSON 少最多 67% 的 token。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "本周有三个尤其值得关注的方向："
           ],
-          "text": "README 列出 React、Vue、Svelte、Angular、SwiftUI 和 Jetpack Compose 等第一方运行时。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "Hindsight 尝试让 Agent 的长期记忆不再只是历史对话的存储；OpenUI 探索生成式用户界面的标准化；Diagram Design 则专门解决 AI 生成的流程图、架构图和信息图缺乏设计感的问题。"
           ],
-          "text": "README 说明 @openuidev/channels 可将同一输出渲染为 Slack、Microsoft Teams、Discord、Telegram、WhatsApp 的原生交互消息。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "后两个项目尤其值得经常使用 AI 制作 HTML 演示、设计产品原型和可视化报告的人关注。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "教育方向，本期主榜中有 Anthropic 的形式化数学项目，但没有发现足够证据支持将其定义为成熟的 AI 教学产品。因此，本期不强行设置直接教育产品推荐。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "thesysdev/openui",
-      "license_spdx": "MIT",
-      "limitations": [
-        "README 中的 token 节省与竞品对比主要来自项目自带基准，仍需独立验证。",
-        "多平台运行时覆盖面广，但各绑定成熟度和长期维护成本可能不同。",
-        "生成式 UI 需要约束组件库和提示词，复杂业务场景的可靠性可能依赖额外工程治理。",
-        "许可证仅按输入标记为 MIT，未进一步核查依赖与第三方素材的授权情况。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 897268988,
-      "sources": [
-        {
-          "excerpt": "thesysdev/openui The Open Standard for Generative UI",
-          "id": "metadata",
-          "url": "https://github.com/thesysdev/openui"
-        },
-        {
-          "excerpt": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and `@openuidev/channels` renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.",
-          "id": "readme",
-          "url": "https://github.com/thesysdev/openui/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-12-10T08:12:06.601166Z",
-        "stars_total": 22233
-      },
-      "summary": "OpenUI 是一个以紧凑流式语言为核心的框架无关生成式 UI 框架，支持多前端运行时和聊天平台原生消息渲染。",
-      "try_it": [
-        "从官方 Playground 体验默认组件库的流式生成效果。",
-        "用 CLI 脚手架创建一个最小聊天应用，观察组件库到系统提示词再到渲染的链路。",
-        "为现有 React 聊天界面接入流式渲染，并限制可用组件集。",
-        "评估将同一输出适配到 Slack 或 Teams 等渠道的交互卡片。",
-        "对比现有 JSON 渲染方案的 token 消耗和首屏呈现速度。"
-      ],
-      "url": "https://github.com/thesysdev/openui",
-      "why": "它的价值在于把模型生成的 UI 约束在可注册组件库内，并以流式方式渲染，可能降低 token 消耗并改善交互体验；对需要构建 AI 助手、Copilot 或结构化生成界面的团队有较强工程参考价值。"
+      "title": "编者导读"
     },
     {
-      "audience": "产品设计师、前端工程师、使用 AI 编码代理的独立开发者和小团队。",
-      "category": "product",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "采集时间 12 月 9 日 15:20 北京时间"
           ],
-          "text": "仓库描述为收集流行品牌设计系统的 DESIGN.md 分析文件，用户可放入项目让编码代理生成匹配 UI。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "统计窗口 约 12.02 — 12.09"
           ],
-          "text": "README 将 DESIGN.md 定义为纯文本设计系统文档，AI 代理可读取以生成一致 UI。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "榜单仓库数 15"
           ],
-          "text": "README 说明该文件是 Markdown，无需 Figma 导出、JSON schema 或特殊工具。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "榜单合计新增 Star 54,699"
           ],
-          "text": "仓库许可证在输入中标注为 MIT。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "本期尝试读取 GitHub 官方 Trending 页面，但未成功。改用 12 月 9 日的 Weekly 镜像，并与独立历史快照交叉核对。两份快照的主要项目排名与七日新增 Star 一致。"
           ],
-          "text": "README 按 AI 与 LLM、开发者工具、后端数据库、生产力、设计工具、金融、电商、媒体、企业和汽车等类别列出条目。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 9 日的周榜全语言存档（共 15 项）中，所有仓库的七日新增 Star 相加为 54,699。下图显示其中进入本期精选的 8 个项目，以增量降序展示，标签上的 # 是存档中的榜单位置。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "官方榜单",
+              "url": "https://github.com/trending?since=weekly"
+            },
+            {
+              "label": "榜单镜像",
+              "url": "https://githubtrending.today/weekly/"
+            },
+            {
+              "label": "历史快照",
+              "url": "https://ageshio.dev/archive/2026-12-09/"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本期精选项目热度"
+          ],
+          "type": "heading"
+        },
+        {
+          "points": [
+            {
+              "label": "#5 Orca",
+              "value": 17137
+            },
+            {
+              "label": "#1 Awesome Design MD",
+              "value": 7273
+            },
+            {
+              "label": "#14 Diagram Design",
+              "value": 3943
+            },
+            {
+              "label": "#7 Magnitude",
+              "value": 3172
+            },
+            {
+              "label": "#11 CrossDesk",
+              "value": 2514
+            },
+            {
+              "label": "#6 OpenWorker",
+              "value": 2300
+            },
+            {
+              "label": "#9 oMLX",
+              "value": 1007
+            },
+            {
+              "label": "#2 Formal Math",
+              "value": 804
+            }
+          ],
+          "source": {
+            "label": "Ageshio · 12 月 9 日周榜存档",
+            "url": "https://ageshio.dev/archive/2026-12-09/#weekly"
+          },
+          "title": "本期精选项目热度",
+          "type": "chart",
+          "unit": "Star"
+        },
+        {
+          "spans": [
+            "按七日新增 Star 排序，左侧 # 数字为原始周榜位置。Hindsight、OpenUI 来自扩展观察，不混入主榜数据。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "VoltAgent/awesome-design-md",
-      "license_spdx": "MIT",
-      "limitations": [
-        "内容是对公开网站设计语言的分析或提取，不等同于品牌官方设计规范，准确性和完整性需自行核对。",
-        "合集条目较多，不同条目的分析深度和可复用程度可能不一致。",
-        "主要提供设计文档，不包含可直接运行的组件库或完整实现。",
-        "README 中的外部链接和请求服务可用性未在输入中验证。",
-        "仓库仅标注 MIT 许可证，输入未说明各品牌名称、字体和图像素材的授权情况。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1197515131,
-      "sources": [
-        {
-          "excerpt": "VoltAgent/awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-          "id": "metadata",
-          "url": "https://github.com/VoltAgent/awesome-design-md"
-        },
-        {
-          "excerpt": "DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands how your UI should look. Markdown is the format LLMs read best, so there's nothing to parse or configure.",
-          "id": "readme",
-          "url": "https://github.com/VoltAgent/awesome-design-md/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-12-10T08:12:06.601166Z",
-        "stars_total": 138353
-      },
-      "summary": "一份面向 AI 编码代理的 DESIGN.md 设计系统文档合集，覆盖大量品牌与产品界面风格。",
-      "try_it": [
-        "挑选与目标产品气质接近的 DESIGN.md，作为界面风格和设计约束的参考。",
-        "把其中的颜色、字体、间距和组件规则对照到现有设计规范，而不是直接照搬品牌标识。",
-        "让 AI 编码代理基于选定文档生成一个页面草稿，再由设计师审查一致性和可访问性。",
-        "为团队建立内部 DESIGN.md，将常用页面模式、设计 token 和禁用规则记录成可读文档。"
-      ],
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "why": "它把品牌网站的设计语言整理成可读的 Markdown 规则和 token，可能帮助产品与设计团队快速获得 UI 风格参考，并让编码代理在生成界面时保持视觉一致性；输入标注为 MIT 许可，便于在项目中复用文档。"
+      "title": "01 / 本周榜单快照"
     },
     {
-      "audience": "本地大模型爱好者、Agent 开发者、缺少高端 GPU 的 Mac/PC 用户，以及需要在离线或私有环境实验推理的工程团队。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "Hindsight"
           ],
-          "text": "该仓库总星标数为 15406。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "Agent 长期记忆 · 扩展发现"
           ],
-          "text": "该仓库许可证标注为 Apache-2.0。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "研究 Agent 如何从过去的经历中提取、组织、检索和利用信息，而不仅仅是扩大上下文窗口。"
           ],
-          "text": "README 称其可在 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU 上运行。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            {
+              "label": "查看仓库",
+              "url": "https://github.com/hindsightai/hindsight"
+            }
           ],
-          "text": "README 说明其将 MoE 专家分层放入 GPU VRAM、系统 RAM 和 NVMe SSD，以运行大于内存的模型。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "OpenUI"
           ],
-          "text": "README 建议 VRAM 至少容纳模型的激活专家，缓存越多运行越快。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "生成式 UI · 扩展发现"
           ],
-          "text": "README 称从 SSD 流式读取模型权重是只读操作，不会造成闪存磨损。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "探索模型输出结构化、可渲染的用户界面，让 AI 应用摆脱纯文本聊天的交互限制。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "查看仓库",
+              "url": "https://github.com/thesysdev/openui"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Diagram Design"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "HTML 可视化 · 周榜 #14"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "专门面向编程 Agent 的图解设计工具，提供 54 种图表类型，采用独立 HTML 和 SVG 输出。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "查看仓库",
+              "url": "https://github.com/cathrynlavery/diagram-design"
+            }
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "magnitudedev/magnitude",
-      "license_spdx": "Apache-2.0",
-      "limitations": [
-        "README 正文没有给出可直接核验的完整基准数值，性能声明需要自行验证。",
-        "VRAM 至少要容纳模型的激活专家，磁盘溢出的速度受 NVMe 性能影响。",
-        "只支持受支持的 GGUF 模型家族，并非任意模型都能运行。",
-        "README 提到部分旧版桌面应用的自动更新会失败，需要重新下载安装。",
-        "许可证仅按输入标注为 Apache-2.0，不进一步推断法律适用性。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1267145484,
-      "sources": [
-        {
-          "excerpt": "magnitudedev/magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-          "id": "metadata",
-          "url": "https://github.com/magnitudedev/magnitude"
-        },
-        {
-          "excerpt": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-          "id": "readme",
-          "url": "https://github.com/magnitudedev/magnitude/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-12-10T08:12:06.601166Z",
-        "stars_total": 15406
-      },
-      "summary": "一个将大模型专家分层放到 GPU、内存和 SSD 的本地推理引擎，面向日常 Mac 和 PC。",
-      "try_it": [
-        "选择一台具备 Apple Silicon、NVIDIA 或 AMD GPU 的日常电脑，先试用较小规模的 GGUF 模型体验本地推理。",
-        "在同一模型上对比仅 CPU 与 GPU/统一内存环境下的响应差异，并观察内存占用变化。",
-        "用其 OpenAI 兼容接口接入一个已有 Agent 或本地工作流，评估替换云端 API 的可行性。",
-        "在会话空闲时观察 KV 内存是否收缩，并记录系统是否保持响应。",
-        "优先测试自己实际需要的模型家族和量化版本，确认兼容性后再扩大使用范围。"
-      ],
-      "url": "https://github.com/magnitudedev/magnitude",
-      "why": "它尝试用 MoE 专家分层与预取，把超出显存的模型拆到内存和 SSD 上运行，可能降低消费级设备体验大模型的门槛；同时支持多种 GPU/CPU、OpenAI 兼容接口和现有 Agent 接入，工程参考价值较高。"
+      "title": "02 / 本期三个优先探索项目"
     },
     {
-      "audience": "拥有 NVIDIA Blackwell GPU、希望在本地或内网部署大模型服务的开发者、研究者与运维团队。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "01. Hindsight：让 Agent 从经历中积累记忆"
           ],
-          "text": "仓库描述称其为针对 NVIDIA Blackwell 优化的本地推理引擎。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "(本期知识方向首选) 扩展发现 · Python · Agent Memory"
           ],
-          "text": "README 说明它支持 Linux 和 Windows x64，以及在 DGX Spark 等 Arm64 设备上运行。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/hindsightai/hindsight"
+            },
+            " · ",
+            {
+              "label": "README",
+              "url": "https://github.com/hindsightai/hindsight#readme"
+            },
+            " · ",
+            {
+              "label": "Release",
+              "url": "https://github.com/hindsightai/hindsight/releases"
+            }
           ],
-          "text": "README 说明其服务端兼容 OpenAI 和 Anthropic API。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "Hindsight 的原始定位是能够持续积累和利用记忆的 Agent 基础设施。12 月 9 日的 Daily 扩展榜单记录其单日新增 1,563 Star，但本期未核实同口径七日增量，因此不将日榜数据冒充周榜热度。"
           ],
-          "text": "README 列出 CUDA 13、CMake 3.24+、Ninja、GCC 13+ 和 Python 3.12+ 等构建要求。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            {
+              "label": "GitNova 的 Hindsight 快照",
+              "url": "https://gitnova.dev/en/r/hindsightai/hindsight"
+            },
+            "摘录 · 2026 年 12 月 9 日，GitHub Trending Daily 第 5，新增 1,563 Star。按日榜页面展示口径引用。"
           ],
-          "text": "仓库元数据标注许可证为 MIT。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "值得研究的是长期记忆系统与传统知识库之间的区别。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "传统文档 RAG",
+            "Agent 长期记忆"
+          ],
+          "rows": [
+            [
+              [
+                "外部文档"
+              ],
+              [
+                "交互与任务经历"
+              ]
+            ],
+            [
+              [
+                "切分与索引"
+              ],
+              [
+                "记忆提取与组织"
+              ]
+            ],
+            [
+              [
+                "相关片段检索"
+              ],
+              [
+                "按需召回与推理"
+              ]
+            ],
+            [
+              [
+                "回答当前问题"
+              ],
+              [
+                "影响后续行为"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "两种系统的概念性对照，并非 Hindsight 的完整源码架构。实际系统可以同时具备 RAG 与长期记忆能力。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "评估维度",
+            "本期判断"
+          ],
+          "rows": [
+            [
+              [
+                "原始目标"
+              ],
+              [
+                "Agent 长期记忆"
+              ]
+            ],
+            [
+              [
+                "适合用户"
+              ],
+              [
+                "Agent 开发者、记忆系统研究者"
+              ]
+            ],
+            [
+              [
+                "部署难度"
+              ],
+              [
+                "中高，建议先阅读服务端与 SDK 文档"
+              ]
+            ],
+            [
+              [
+                "成熟度"
+              ],
+              [
+                "已有公开代码，适合技术验证"
+              ]
+            ],
+            [
+              [
+                "最新版本及许可证"
+              ],
+              [
+                "本轮未完成可靠复核"
+              ]
+            ],
+            [
+              [
+                "维护状态"
+              ],
+              [
+                "近期社区关注度明确，精确提交日期未确认"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "推荐理由： 相比只研究如何保存更多上下文，更值得研究记忆如何参与未来的任务决策。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "教育启发 · 待验证迁移假设"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "如果将长期记忆用于 AI 辅导，系统可以尝试记录学习者此前出现过的错误、接受过的提示以及尚未解决的困惑，并在后续学习中按需召回。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "但必须明确区分三个层次："
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "学习经历记忆"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "学生曾经在哪些问题上出现困难"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "学习诊断"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "根据有效证据判断当前掌握程度"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "教学决策"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "决定下一道题、提示或复习任务"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Hindsight 值得研究的是第一个层次。它不能天然替代后两个层次，更不能因为系统拥有记忆，就认定它具备可靠的学习诊断或 ZPD 判断能力。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "02. Anthropic Formal Math：可验证的数学推理"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "形式化数学 · Weekly #2 · +804 Star · Lean"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/anthropics/formal-math"
+            },
+            " · ",
+            {
+              "label": "Release",
+              "url": "https://github.com/anthropics/formal-math/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Anthropic 的形式化数学研究仓库，使用 Lean 语言。其研究价值在于将数学推理放进能够进行形式化检查的环境，而不是仅仅依靠自然语言答案看起来是否合理。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "自然语言推理"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "模型生成解题过程"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "示例为 1 + 3 + ⋯ + (2n − 1) = n²。仍需要判断证明过程是否有效。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "形式化证明"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "将命题与证明编码"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "形式化示意为 theorem … := by …，由证明检查器检查形式化结果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "示例仅用于解释形式化数学的价值，不是该仓库的实际代码样例。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它更适合数学推理、形式化验证与模型评测研究者，而不是普通学生直接使用。上手需要一定 Lean 知识。本轮没有可靠确认其最新版本、完整许可证及研究任务覆盖范围。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "教育启发 · 待验证迁移假设： 对数学 AI 解题和自动评分而言，形式化验证有机会成为比另一个大模型充当裁判更可靠的验证手段。但自然语言解答如何转换为形式化证明、如何评价学生的部分正确步骤，仍然是独立的难题。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "jesdga95/basalt",
-      "license_spdx": "MIT",
-      "limitations": [
-        "硬件门槛很高：README 要求 NVIDIA Blackwell GPU、CUDA 13，并区分 x64 与 Arm64 平台。",
-        "预编译 Linux 包依赖 glibc 2.38 和 GCC 13 的 libstdc++，README 明确说明在 Ubuntu 22.04 上不能直接运行。",
-        "README 未给出可复现的性能基准或独立评测，实际吞吐、延迟和模型效果需自行验证。",
-        "所列模型与量化包的实际可用性、许可和精度表现需要按各模型卡片和包页面另行核对。",
-        "视频输入仅部分模型支持，并依赖 FFmpeg。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1407972121,
-      "sources": [
-        {
-          "excerpt": "jesdga95/basalt Local inference engine optimized for NVIDIA Blackwell",
-          "id": "metadata",
-          "url": "https://github.com/jesdga95/basalt"
-        },
-        {
-          "excerpt": "Every model reads documents (PDF, text), and its drafter is on by default unless the table says otherwise.",
-          "id": "readme",
-          "url": "https://github.com/jesdga95/basalt/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-12-10T08:12:06.601166Z",
-        "stars_total": 5312
-      },
-      "summary": "面向 NVIDIA Blackwell 的本地大模型推理引擎，支持 MoE 专家内存卸载并通过 OpenAI/Anthropic 兼容 API 提供服务。",
-      "try_it": [
-        "先对照平台文档核查本机 GPU 架构、操作系统和 CUDA 版本是否满足要求。",
-        "在具备 Blackwell GPU 的测试机上选择一个小规模模型包，按配置文档完成服务启动与 API 连通性验证。",
-        "用同一批提示词对比该引擎与现有本地推理方案的输出一致性、显存占用和响应延迟。",
-        "检查模型包的来源、许可证和量化精度说明，再决定是否用于团队内部工作流。"
-      ],
-      "url": "https://github.com/jesdga95/basalt",
-      "why": "对拥有 Blackwell 显卡的团队，它可能降低本地部署大模型的门槛，尤其是在 MoE 模型显存不足时把专家放到系统内存；同时提供兼容主流 API 的服务端，便于接入现有应用。项目文档覆盖构建、模型、配置和精度方法，工程参考价值较高。"
+      "title": "03 / 教育、学习与知识创新"
     },
     {
-      "audience": "希望用 AI 处理研究、写作、代码审查与跨工具任务的个人和团队；以及想构建自有桌面或 Web agent 应用的开发者。",
-      "category": "product",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "这是本期最值得集中投入时间的板块。三个项目分别解决三个不同问题。"
           ],
-          "text": "仓库元数据将许可证标为 MIT。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "DESIGN SPECIFICATION"
           ],
-          "text": "README 说明 OpenWorker 提供桌面应用，也提供用于构建自有 agent 桌面与 Web 应用的 harness SDK。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "Awesome Design MD"
           ],
-          "text": "README 说明用户可选择云端或本地模型，并为 agent 设置权限、决定哪些操作需要审批。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "生成出来的界面应该长什么样？"
           ],
-          "text": "README 说明桌面应用采用本地优先方式，对话、连接器令牌与模型密钥保存在本机。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "GENERATIVE UI"
           ],
-          "text": "README 说明桌面应用结合审批、工具活动记录与可选沙箱，并提供 NVIDIA OpenShell、macOS 与 Windows 的沙箱方案。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "OpenUI"
           ],
-          "text": "仓库元数据列出约 22,695 个 stars。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "模型怎样生成结构化、可渲染的界面？"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "VISUAL EXPLANATION"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Diagram Design"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "怎样把复杂信息变成清晰的视觉图解？"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "三者是互补方向，不是已经验证能够直接集成的一套工具链。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "03. OpenUI：生成式 UI 的开放标准"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Generative UI · 扩展发现 · TypeScript"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/thesysdev/openui"
+            },
+            " · ",
+            {
+              "label": "README",
+              "url": "https://github.com/thesysdev/openui#readme"
+            },
+            " · ",
+            {
+              "label": "Release",
+              "url": "https://github.com/thesysdev/openui/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "OpenUI 将生成式用户界面作为核心目标，尝试让模型生成可被前端理解和渲染的界面表达，而不是仅仅输出 Markdown 文本。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "扩展观察中记录的七日新增 4,419 Star 可在 ",
+            {
+              "label": "Ageshio 的 12 月 8 日周榜存档",
+              "url": "https://ageshio.dev/archive/2026-12-08/#weekly"
+            },
+            " 核对。这一数字与 12 月 9 日的 15 项主榜分列。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "生成式 UI 能带来什么变化？"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "普通 AI 输出"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本周学习完成情况如下：数学完成率为80%，英语为60%，逻辑为90%……"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "生成式界面输出"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "学习进度"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "自制产品概念示例，用于说明生成式 UI 与文本输出的区别，不是 OpenUI 的真实运行截图。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与此前介绍过的 AG-UI 不同，AG-UI 更关注 Agent 与前端之间的交互协议，OpenUI 则更关注生成式界面的表达。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "推荐理由： 对 AI 产品经理而言，值得研究的是模型输出、组件规范和客户端渲染之间的边界，而不是单纯让 AI 写 HTML。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "部署难度预计为中高，需要前端开发环境与模型接入。本轮未核实最新 Release、许可证及全部组件支持范围，暂不建议直接作为生产环境技术选型。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "04. Awesome Design MD：让 AI 理解设计系统"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Weekly #1 · +7,273 Star · 设计规范资源库"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/VoltAgent/awesome-design-md"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这个项目收集从不同品牌设计系统中整理出的 DESIGN.md 文件，供编程 Agent 参考，以生成符合相应视觉语言的界面。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它不是一个前端组件库，也不是一个完整的设计生成器，而是一种向 Agent 传递设计规范的方式。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "EDITORIAL DESIGN"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Clarity in every detail."
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "编辑出版物风格"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "PRODUCT SYSTEM"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Built for focus."
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "现代软件产品风格"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "自制风格示意，说明设计规范如何影响排版、颜色和组件形态，不代表仓库内的具体品牌模板。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "上手门槛低：选取一个设计规范文件，放入测试项目，让编程 Agent 按照规范完成同一个页面。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "局限也很明显：设计规范文件不保证生成结果忠实，更不代表获得了相关品牌商标、字体、图片或其他设计资产的使用授权。本轮未完成仓库许可证和版本核查。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "05. Diagram Design：本期最值得尝试的 HTML 展示技能"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Weekly #14 · +3,943 Star · HTML / SVG"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/cathrynlavery/diagram-design"
+            },
+            " · ",
+            {
+              "label": "README",
+              "url": "https://github.com/cathrynlavery/diagram-design#readme"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这个项目的定位非常明确：帮助 Claude Code、Codex、Cursor 等编程 Agent 生成具有编辑设计感的图解。仓库介绍支持 54 种图表类型，并采用自包含 HTML 与 SVG 输出。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它和通用前端设计 Skill 的区别在于：它关注的是信息如何被视觉化表达，而不只是页面如何变得好看。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "时间轴"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "展示发展历程"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "架构关系图"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "表达模块与依赖"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "数据叙事"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "突出关键变化"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "决策矩阵"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "比较不同方案"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "自制图解类型示意，非仓库实际模板截图。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这个项目与你此前寻找的“适合展示，而不是适合原型制作”的 HTML Skill 方向高度相关。它值得与 Impeccable 分开使用：一个重点关注信息表达，另一个主要关注界面设计质量。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "建议直接用一份真实产品方案进行测试，不要只看作者提供的漂亮 Demo。最新版本、许可证及安装兼容性仍待核实。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "andrewyng/openworker",
-      "license_spdx": "MIT",
-      "limitations": [
-        "README 标注桌面应用处于 open beta，功能与体验可能仍在打磨。",
-        "README 说明 Windows 构建尚未代码签名，安装时 SmartScreen 会给出警告。",
-        "README 主要覆盖桌面应用，SDK 的安装、架构与示例需另行阅读 harness 子目录文档。",
-        "源码运行前置条件包括 Python 3.10+、Node 20+ 和 Rust 工具链，可能提高上手门槛。",
-        "输入材料未提供独立的性能、安全或长期维护评估，治理机制的实际效果需自行验证。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1306128367,
-      "sources": [
-        {
-          "excerpt": "andrewyng/openworker",
-          "id": "metadata",
-          "url": "https://github.com/andrewyng/openworker"
-        },
-        {
-          "excerpt": "Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.",
-          "id": "readme",
-          "url": "https://github.com/andrewyng/openworker/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-12-10T08:12:06.601166Z",
-        "stars_total": 22695
-      },
-      "summary": "OpenWorker 是本地优先的桌面 AI 工作助手，并提供可嵌入自建应用的 agent harness SDK。",
-      "try_it": [
-        "用一小组会议纪要试用“生成一页简报”的示例流程，重点观察工具调用、写入前审批与原始文件保护。",
-        "在设置中分别连接云端模型和本地模型，比较响应效果、隐私边界与切换成本。",
-        "阅读审批、审计记录和沙箱相关文档，评估其是否适合团队的可控自动化场景。",
-        "若关注二次开发，阅读 harness SDK 文档，判断 TypeScript 或 Rust 接口是否匹配你的应用架构。",
-        "从 Slack 委派或定时简报等场景出发，设计一个小型试点并明确人工审批节点。"
-      ],
-      "url": "https://github.com/andrewyng/openworker",
-      "why": "它把审批、审计记录与可选沙箱作为产品架构的一部分，而不仅是外挂功能；这对设计“可控但有自主性”的桌面 agent 很有产品启发。其 SDK 与 Rust/TypeScript 接口也可能降低工程团队构建自有 agent 应用的门槛，但实际稳定性仍需结合文档与独立评估判断。"
+      "title": "04 / AI 产品交互、设计与可视化"
     },
     {
-      "audience": "需要管理多个 CLI 编码代理的开发者、平台/DevOps 工程师，以及探索代理化研发流程的技术团队。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "06. Orca：统一管理多个编程 Agent"
           ],
-          "text": "许可证为 MIT。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "Weekly #5 · +17,137 Star · TypeScript"
           ],
-          "text": "README 声称 Orca 可与任何能在终端运行的 CLI 代理配合使用。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/stablyai/orca"
+            },
+            " · ",
+            {
+              "label": "Release",
+              "url": "https://github.com/stablyai/orca/releases"
+            }
           ],
-          "text": "README 描述其支持桌面端、移动端以及远程 Orca Server 和 SSH 主机等运行方式。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "本期主榜新增 Star 最多的项目。它面向同时使用多个编程 Agent 的开发者，支持使用已有模型订阅，提供桌面、移动端及远程运行环境。"
           ],
-          "text": "仓库元数据给出的 star 总数为 170792。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与之前介绍的 T3 Code 属于值得横向比较的产品方向：两者都尝试解决多 Agent 会话的组织和管理问题。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "建议重点测试工作区隔离、历史会话恢复、并行任务、人工审批和远程访问权限，而不是只关注支持多少模型。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "上手难度预计为低至中等，具体安装包、最新版本及许可证未完成复核。尤其需要确认各模型服务的订阅使用条件与远程执行的安全边界。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "07. OpenWorker"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Weekly #6 · +2,300 Star · Python"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/andrewyng/openworker"
+            },
+            " · ",
+            {
+              "label": "README",
+              "url": "https://github.com/andrewyng/openworker#readme"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "来自 Andrew Ng 账户的近期热门仓库。12 月的日榜存档显示它至少在四个观察日上榜。",
+            {
+              "label": "4 日第 4",
+              "url": "https://ageshio.dev/archive/2026-12-04/#daily"
+            },
+            "、",
+            {
+              "label": "5 日第 4",
+              "url": "https://ageshio.dev/archive/2026-12-05/#daily"
+            },
+            "、",
+            {
+              "label": "7 日第 3",
+              "url": "https://ageshio.dev/archive/2026-12-07/#daily"
+            },
+            "、",
+            {
+              "label": "9 日第 21",
+              "url": "https://ageshio.dev/archive/2026-12-09/#daily"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本轮虽然成功定位原始仓库，但未获得足够完整的 README 正文来可靠确认其具体 Agent 执行机制、部署方式和产品能力。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "因此将其保留为本期观察项目，而不是仅凭作者背景给出强推荐。版本、许可证、维护状态和适用用户均待进一步核查。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "08. Magnitude：让普通电脑运行更大的模型"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Weekly #7 · +3,172 Star · Rust"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/magnitudedev/magnitude"
+            },
+            " · ",
+            {
+              "label": "Release",
+              "url": "https://github.com/magnitudedev/magnitude/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Magnitude 是一个本地模型推理引擎，其核心方向是综合利用 GPU、内存和 SSD 运行模型，并支持 Apple Silicon、NVIDIA、AMD、Intel 及纯 CPU 环境。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "依据项目定位绘制的资源利用示意，不代表实际调度算法或性能实测结果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "需要注意，能够加载一个更大的模型，不代表能够以可接受的速度运行它。SSD、RAM 和 GPU 的带宽存在明显差异。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "适合本地模型爱好者和硬件受限的 AI 开发者。建议从同一个量化模型的加载成功率、首字延迟、生成速度和内存占用入手验证。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "最新版本、许可证及各硬件后端的实际支持程度未完成核实。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "09. oMLX：Mac 上的本地模型推理服务"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Weekly #9 · +1,007 Star · Python"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/jundot/omlx"
+            },
+            " · ",
+            {
+              "label": "Release",
+              "url": "https://github.com/jundot/omlx/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "oMLX 是面向 Apple Silicon 的本地 LLM 推理服务器，支持连续批处理和 SSD 缓存，并提供 macOS 菜单栏管理入口。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它与 Magnitude 的主要区别："
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "维度",
+            "Magnitude",
+            "oMLX"
+          ],
+          "rows": [
+            [
+              [
+                "核心方向"
+              ],
+              [
+                "跨硬件资源运行模型"
+              ],
+              [
+                "Apple Silicon 推理服务"
+              ]
+            ],
+            [
+              [
+                "硬件范围"
+              ],
+              [
+                "多平台"
+              ],
+              [
+                "Mac"
+              ]
+            ],
+            [
+              [
+                "重点机制"
+              ],
+              [
+                "GPU、RAM、SSD 综合利用"
+              ],
+              [
+                "连续批处理、SSD 缓存"
+              ]
+            ],
+            [
+              [
+                "适合研究"
+              ],
+              [
+                "模型容量与硬件限制"
+              ],
+              [
+                "本地服务效率与易用性"
+              ]
+            ],
+            [
+              [
+                "部署门槛"
+              ],
+              [
+                "预计中等"
+              ],
+              [
+                "预计低至中等"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "对于 Mac 用户，oMLX 更值得作为日常本地模型服务的候选方案研究。可以使用同一个模型，与 Ollama 或 LM Studio 比较响应速度、长上下文处理和多请求并发能力。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本轮没有进行安装测试，也未可靠核实最新版本与许可证。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "stablyai/orca",
-      "license_spdx": "MIT",
-      "limitations": [
-        "功能与兼容性主要依据 README 自述，尚未经过独立验证。",
-        "需要自备 Claude Code、Codex 等代理环境及相关订阅，实际可用性受账号和配额影响。",
-        "桌面端、移动端、远程服务器及签名构建的分发状态未在本次材料中核验。",
-        "README 提及匿名使用数据和遥测退出方式，但具体隐私影响需查阅其文档。",
-        "缺少可验证的性能、稳定性和安全审计证据。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1183888342,
-      "sources": [
+      "title": "05 / Agent 工程与本地模型"
+    },
+    {
+      "blocks": [
         {
-          "excerpt": "stablyai/orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "id": "metadata",
-          "url": "https://github.com/stablyai/orca"
+          "spans": [
+            "10. CrossDesk"
+          ],
+          "type": "heading"
         },
         {
-          "excerpt": "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.",
-          "id": "readme",
-          "url": "https://github.com/stablyai/orca/blob/main/README.md"
+          "spans": [
+            "轻量级跨平台远程桌面"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "+2,514"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "七日新增 Star"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "#11"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Weekly 榜单位置"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/kunkundi/crossdesk"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "CrossDesk 是一款轻量级、跨平台的远程桌面软件，并支持通过 Web 客户端访问远程设备。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "远程桌面与浏览器访问功能示意。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这个项目值得推荐的原因很简单：它是一个具有实际日常用途的个人软件，而不是又一个 AI 聊天应用。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "适合需要跨设备办公、远程访问个人电脑的人。可将其与 RustDesk、ToDesk 等工具进行体验对比。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "建议先在局域网和测试设备上验证画面延迟、断线重连、剪贴板及输入操作，再决定是否用于外网访问。远程控制软件的认证、加密和权限机制需要重点核实。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "最新版本、许可证及具体网络部署要求，本轮未完成确认。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "stats": {
-        "observed_at": "2026-12-10T08:12:06.601166Z",
-        "stars_total": 170792
-      },
-      "summary": "一个面向多 CLI 编码代理的开源 AI 代理 IDE，整合聊天、终端、并行任务、远程运行与移动端协同。",
-      "try_it": [
-        "先阅读 Bots、Orchestrate Agents 和 Run Anywhere 文档，梳理其与现有研发流程的对应关系。",
-        "在隔离仓库中试验单代理的聊天/终端切换和 worktree 并行，观察上下文保持与冲突处理。",
-        "用低风险任务验证 Slack、GitHub 或 Linear 触发到 diff 审阅的闭环，再评估是否扩展。",
-        "核对支持的代理列表、账号配额、遥测设置和 MIT 许可证义务后再决定采用。"
+      "title": "06 / 独立趣味宝藏"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "项目",
+            "榜单",
+            "门槛",
+            "建议"
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "label": "Hindsight 长期记忆",
+                  "url": "https://github.com/hindsightai/hindsight"
+                }
+              ],
+              [
+                "扩展"
+              ],
+              [
+                "中高"
+              ],
+              [
+                "重点研究"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Formal Math 形式化数学",
+                  "url": "https://github.com/anthropics/formal-math"
+                }
+              ],
+              [
+                "#2"
+              ],
+              [
+                "高"
+              ],
+              [
+                "研究观察"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "OpenUI 生成式界面",
+                  "url": "https://github.com/thesysdev/openui"
+                }
+              ],
+              [
+                "扩展"
+              ],
+              [
+                "中高"
+              ],
+              [
+                "优先研究"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Awesome Design MD 设计规范",
+                  "url": "https://github.com/VoltAgent/awesome-design-md"
+                }
+              ],
+              [
+                "#1"
+              ],
+              [
+                "低"
+              ],
+              [
+                "快速体验"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Diagram Design HTML 图解",
+                  "url": "https://github.com/cathrynlavery/diagram-design"
+                }
+              ],
+              [
+                "#14"
+              ],
+              [
+                "低"
+              ],
+              [
+                "优先体验"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Orca 多 Agent 管理",
+                  "url": "https://github.com/stablyai/orca"
+                }
+              ],
+              [
+                "#5"
+              ],
+              [
+                "低–中"
+              ],
+              [
+                "值得试用"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "OpenWorker 待核查",
+                  "url": "https://github.com/andrewyng/openworker"
+                }
+              ],
+              [
+                "#6"
+              ],
+              [
+                "待核查"
+              ],
+              [
+                "暂时追踪"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Magnitude 本地推理",
+                  "url": "https://github.com/magnitudedev/magnitude"
+                }
+              ],
+              [
+                "#7"
+              ],
+              [
+                "中"
+              ],
+              [
+                "技术验证"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "oMLX Mac 推理服务",
+                  "url": "https://github.com/jundot/omlx"
+                }
+              ],
+              [
+                "#9"
+              ],
+              [
+                "低–中"
+              ],
+              [
+                "值得试用"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "CrossDesk 远程桌面",
+                  "url": "https://github.com/kunkundi/crossdesk"
+                }
+              ],
+              [
+                "#11"
+              ],
+              [
+                "低–中"
+              ],
+              [
+                "趣味体验"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "门槛与采用建议是编辑初步判断，不是实测结果。OpenWorker 为信息不完整的追踪项，其余项目也需要在正式采用前核实许可证和版本。"
+          ],
+          "type": "paragraph"
+        }
       ],
-      "url": "https://github.com/stablyai/orca",
-      "why": "可能帮助开发者把 Slack、Linear、GitHub 触发的代理任务纳入同一工作台，并通过并行 worktree、diff 审阅和 CLI 自动化减少多代理协作与远程开发的管理成本；README 展示的功能较完整，但其实际效率与稳定性仍需独立验证。"
+      "title": "07 / 十个项目快速决策表"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "趋势一：生成式 UI 正在从能力走向规范"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Awesome Design MD、OpenUI 和 Diagram Design 同时受到关注，说明 AI 生成界面的研究已经出现不同的细分方向：设计规范、界面表达、信息可视化。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这是本期最值得持续跟踪的产品方向之一。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "趋势二：Agent 管理工具的竞争继续升温"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Orca 的七日新增 Star 达到 17,137，明显高于本期其他主榜项目。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "结合此前关注过的 T3 Code、Plannotator、Claude-Mem，可以看到 Agent 工具正在分别解决执行管理、人工审查和长期记忆等问题。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "不过，热度不能直接证明 Orca 已经优于这些工具。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "趋势三：本地推理开始更重视普通硬件"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Magnitude 和 oMLX 同时出现在主榜中，分别关注资源容量与 Apple Silicon 推理服务。它们值得放进本地 AI 基础设施追踪池，而不是作为新的模型排行榜来研究。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与 11 月 25 日快照对照"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "由于这套 ChatGPT 研究未取得 12 月 3 日可比榜单快照，本次与 11 月 25 日的报告作间隔两周的比较。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "points": [
+            {
+              "label": "11 月 25 日",
+              "value": 5369
+            },
+            {
+              "label": "12 月 9 日",
+              "value": 3692
+            }
+          ],
+          "source": {
+            "label": "11 月 25 日周榜存档",
+            "url": "https://ageshio.dev/archive/2026-11-25/#weekly"
+          },
+          "title": "Last30Days · 两次周榜快照",
+          "type": "chart",
+          "unit": "Star"
+        },
+        {
+          "spans": [
+            {
+              "label": "12 月 9 日周榜存档",
+              "url": "https://ageshio.dev/archive/2026-12-09/#weekly"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Last30Days 仍出现在本期周榜，七日新增 Star 为 3,692，相比 11 月 25 日报告记录的 5,369 下降约 31.2%。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本期 AutoClip 也进入了主榜，位列第 12，七日新增 3,360 Star。此前它只是扩展发现。由于尚未核实实质功能更新，本期不再重复完整介绍。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这只能说明项目在两个观察时点的榜单表现，不能推断中间连续上榜情况。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "08 / 本周趋势与跨期观察"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "建议将实际体验时间集中在 Diagram Design、OpenUI 和 Hindsight 上。分别验证信息表达、AI 产品交互和长期记忆三个方向。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "WEEKLY LAB 预计 2 小时 30 分钟"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              "Diagram Design · HTML 展示能力对照（40 分钟）。取一份已有的产品方案，分别用普通 Codex、Impeccable 和 Diagram Design 生成一张架构图及一页说明。比较信息层级、阅读顺序、设计感和修改成本。预期产出为确定是否纳入日常 HTML 展示工具链。"
+            ],
+            [
+              "OpenUI · 生成式界面研究（50 分钟）。阅读 README 与组件表达方式，尝试设计一个包含评分卡、可展开评价和用户操作的 AI 批改结果页。重点研究模型输出与客户端渲染的职责边界。预期产出为生成式 UI 产品架构笔记。"
+            ],
+            [
+              "Hindsight · 长期记忆可靠性实验（60 分钟）。准备十条虚构的跨会话学习或工作记录，加入两条后续纠正信息。测试系统是否能够召回正确记录、识别过期信息，并区分原始事实与推断。预期产出为记忆准确性与纠错能力测试表。"
+            ]
+          ],
+          "type": "list"
+        }
+      ],
+      "title": "09 / 本周探索实验"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "项目",
+            "下次值得核查的内容"
+          ],
+          "rows": [
+            [
+              [
+                "Hindsight"
+              ],
+              [
+                "记忆组织、检索与反思机制，评测证据"
+              ]
+            ],
+            [
+              [
+                "Formal Math"
+              ],
+              [
+                "Lean 验证机制与数学任务覆盖"
+              ]
+            ],
+            [
+              [
+                "OpenUI"
+              ],
+              [
+                "组件表达标准、流式渲染与生态集成"
+              ]
+            ],
+            [
+              [
+                "Diagram Design"
+              ],
+              [
+                "图解质量、中文排版、HTML 独立交付"
+              ]
+            ],
+            [
+              [
+                "Orca"
+              ],
+              [
+                "多 Agent 会话管理与远程运行"
+              ]
+            ],
+            [
+              [
+                "Magnitude / oMLX"
+              ],
+              [
+                "实际硬件性能、内存及缓存效率"
+              ]
+            ],
+            [
+              [
+                "LearnHarness"
+              ],
+              [
+                "教学与练习循环是否出现实质更新"
+              ]
+            ]
+          ],
+          "type": "table"
+        }
+      ],
+      "title": "10 / 后续追踪池"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "本期如果只体验一个项目，我建议选择 Diagram Design。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它的用途非常明确，与通用前端设计工具存在实际差异，而且能够直接进入你目前使用 AI 制作 HTML 产品方案和演示文档的工作流。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "如果只深入研究一个技术方向，我则建议选择 Hindsight。长期记忆、知识检索和学习诊断之间的关系，值得建立清晰的技术与产品边界，而不是将它们笼统地归为 AI 个性化能力。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本期核验与交付说明"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本期已取得 12 月 9 日的 Weekly 榜单镜像，并访问十个精选项目的原始 GitHub 仓库。但仓库正文读取及版本、许可证、精确提交记录的核验不够完整，因此本期属于初步研究精选，尚未达到完整技术审计标准。未核实字段没有填入猜测值，所有体验建议均未宣称实际安装测试。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "编辑手记"
     }
   ],
-  "scheduled_for": "2026-12-10",
-  "schema_version": 1,
-  "summary": "从公开资料中精选 6 个值得进一步了解的项目，附适用场景、限制和原始证据。",
-  "title": "开源周刊 · 2026-12-10"
+  "summary": "本周有三个尤其值得关注的方向。Hindsight 尝试让 Agent 的长期记忆发挥作用，OpenUI 探索生成式界面的标准化，Diagram Design 专注 AI 图解设计。",
+  "title": "让 Agent 拥有记忆，让 AI 生成的界面拥有设计语言"
 }

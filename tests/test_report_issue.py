@@ -57,9 +57,19 @@ class ReportIssueTest(unittest.TestCase):
     def test_historical_snapshot_links_are_limited_to_dated_archives(self):
         doc = report()
         source = doc["sections"][0]["blocks"][1]["source"]
-        source["url"] = "https://ageshio.dev/archive/2026-11-18/#weekly"
-        validate_issue(doc)
-        for url in ("https://ageshio.dev/", "https://ageshio.dev/archive/2026-11-18/?redirect=example"):
+        for url in (
+            "https://ageshio.dev/archive/2026-11-18/#weekly",
+            "https://ageshio.dev/archive/2026-12-09/#daily",
+            "https://gitnova.dev/en/r/hindsightai/hindsight",
+        ):
+            source["url"] = url
+            validate_issue(doc)
+        for url in (
+            "https://ageshio.dev/",
+            "https://ageshio.dev/archive/2026-11-18/?redirect=example",
+            "https://gitnova.dev/en/r/other/project",
+            "https://gitnova.dev/en/r/hindsightai/hindsight?redirect=example",
+        ):
             source["url"] = url
             with self.subTest(url=url), self.assertRaises(ValueError):
                 validate_issue(doc)

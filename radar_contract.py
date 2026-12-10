@@ -77,10 +77,12 @@ def report_link(link):
         parsed.hostname == "ageshio.dev"
         and re.fullmatch(r"/archive/\d{4}-\d{2}-\d{2}/", parsed.path)
         and not parsed.query
-        and parsed.fragment in {"", "weekly"}
+        and parsed.fragment in {"", "daily", "weekly"}
     )
+    hindsight_snapshot = link["url"] == "https://gitnova.dev/en/r/hindsightai/hindsight"
     if (parsed.scheme != "https"
-            or not (parsed.hostname in {"github.com", "githubtrending.today"} or archived_snapshot)
+            or not (parsed.hostname in {"github.com", "githubtrending.today"}
+                    or archived_snapshot or hindsight_snapshot)
             or parsed.username or parsed.password or parsed.port not in (None, 443)
             or any(c.isspace() or c == chr(92) for c in link["url"])):
         raise ValueError("Invalid report source URL")

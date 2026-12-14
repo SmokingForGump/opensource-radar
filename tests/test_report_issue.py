@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from build import build
+from build import build, render_report
 from radar_contract import canonical, digest, validate_issue
 
 
@@ -41,6 +41,43 @@ class ReportIssueTest(unittest.TestCase):
             page = (root / "dist/issues" / doc["id"] / "index.html").read_text()
             for text in ("编辑导语", "7,015", "值得持续追踪", "<meter", "https://githubtrending.today/weekly/", sha):
                 self.assertIn(text, page)
+
+    def test_monthly_reader_uses_the_same_blocks_and_keeps_links(self):
+        doc = report()
+        doc.update(edition="monthly", id="monthly-2026-12-06", scheduled_for="2026-12-06")
+        doc["sections"] = [
+            {"title": "编者导读", "blocks": [
+                {"type": "paragraph", "spans": ["月榜样本 16 · 精选项目 6 · 优先体验 2"]},
+                {"type": "paragraph", "spans": ["**本期重点** 与使用限制。"]},
+            ]},
+            {"title": "方案对比", "blocks": [
+                {"type": "table", "headers": ["原有流程", "新流程"],
+                 "rows": [[["人工录入"], ["批量导入"]], [["校对"], ["抽查"]]]},
+                {"type": "table", "headers": ["项目", "分类", "建议"],
+                 "rows": [[[{"label": "Example", "url": "https://github.com/org/example"}],
+                           ["知识"], ["试用"]]]},
+            ]},
+            {"title": "探索实验", "blocks": [
+                {"type": "list", "items": [["录入。观察耗时。"]]},
+            ]},
+        ]
+        validate_issue(doc)
+        page = render_report(doc)
+        for value in ("MONTHLY", "<dt>月榜样本</dt><dd>16</dd>", "<strong>本期重点</strong>",
+                      'class="panel flow"', 'data-group="知识"', "https://github.com/org/example",
+                      'type="checkbox"', "观察耗时。"):
+            self.assertIn(value, page)
+
+    def test_partial_widgets_fall_back_to_the_approved_text(self):
+        doc = report()
+        doc["sections"][0]["blocks"] = [
+            {"type": "paragraph", "spans": ["采集时间 尚未核实"]},
+            {"type": "paragraph", "spans": ["保留说明"]},
+            {"type": "heading", "spans": ["未完成的分组"]},
+        ]
+        page = render_report(doc)
+        for value in ("尚未核实", "保留说明", "未完成的分组"):
+            self.assertIn(value, page)
 
     def test_malformed_or_unsafe_blocks_are_rejected(self):
         doc = report()

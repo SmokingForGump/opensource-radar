@@ -63,20 +63,56 @@ def chart(block):
             f'<p class="caption">数据来源 · {spans([block["source"]])}</p></figure>')
 
 
-def table(block, categories):
-    headers = block["headers"]
-    if len(headers) == 2 and (headers == ["传统文档 RAG", "Agent 长期记忆"]
-                              or all(h.endswith("流程") for h in headers)):
+def visual_table(block):
+    """Keep column labels and every cell available in the enhanced rendering."""
+    layout = block["layout"]
+    headers = [e(h) for h in block["headers"]]
+    rows = [[spans(cell) for cell in row] for row in block["rows"]]
+    if layout == "metrics":
+        items = "".join(f"<div><dt>{key}</dt><dd>{value}</dd></div>"
+                        for key, value in zip(headers, rows[0]))
+        return f'<dl class="stats">{items}</dl>'
+    if layout in {"flow", "compare"}:
         columns = []
         for n, header in enumerate(headers):
-            steps = "".join(f'<li>{spans(row[n])}</li>' for row in block["rows"])
-            columns.append(f'<div><b>{e(header)}</b><ol>{steps}</ol></div>')
-        return f'<div class="panel flow">{"".join(columns)}</div>'
+            items = "".join(f"<li>{row[n]}</li>" for row in rows)
+            columns.append(f"<div><b>{header}</b><ol>{items}</ol></div>")
+        width = "" if len(headers) == 2 else f" cols-{len(headers)}"
+        return f'<div class="panel {layout}{width}">{"".join(columns)}</div>'
+
+    legend = '<div class="legend">' + " · ".join(headers) + '</div>'
+    if layout == "picks":
+        picks = []
+        for name, note, description in rows:
+            picks.append(f'<div class="pick">{icon(pick_symbol(note))}<div><h3>{name}</h3>'
+                         f'<p class="caption">{note}</p><p>{description}</p></div></div>')
+        return f'<div class="picks">{legend}{"".join(picks)}</div>'
+    if layout == "facts":
+        items = "".join(f"<div><dt>{key}</dt><dd>{value}</dd></div>" for key, value in rows)
+        return f'<div class="panel snapshot">{legend}<dl>{items}</dl></div>'
+
+    items = []
+    for label, value, *details in rows:
+        extra = f'<small>{details[0]}</small>' if details else ""
+        items.append(f'<li><b>{label}</b><div>{value}{extra}</div></li>')
+    return f'<figure class="panel {layout}">{legend}<ol>{"".join(items)}</ol></figure>'
+
+
+def table(block, categories):
+    headers = block["headers"]
+    layout = block.get("layout")
+    if layout and layout != "decision":
+        return visual_table(block)
+    if not layout and len(headers) == 2 and (headers == ["传统文档 RAG", "Agent 长期记忆"]
+                                            or all(h.endswith("流程") for h in headers)):
+        return visual_table({**block, "layout": "flow"})
     rows = []
     decision = "项目" in headers and "建议" in headers
     for row in block["rows"]:
         group = ""
-        if decision:
+        if layout == "decision":
+            group = row[1][0]
+        elif decision:
             if "分类" in headers:
                 group = "".join(v for v in row[headers.index("分类")] if isinstance(v, str))
             else:
@@ -109,8 +145,14 @@ def render_block(block, categories, names=(), is_lab=False):
         return chart(block)
     if kind == "table":
         return table(block, categories)
+    layout = block.get("layout")
+    if layout in {"caption", "callout"}:
+        return f'<p class="{layout}">{spans(block["spans"])}</p>'
     if kind == "list":
-        if is_lab:
+        if layout == "steps":
+            items = "".join(f"<li>{spans(item)}</li>" for item in block["items"])
+            return f'<ol class="numbered">{items}</ol>'
+        if is_lab or layout == "checklist":
             return lab(block)
         return "<ul>" + "".join(f"<li>{spans(item)}</li>" for item in block["items"]) + "</ul>"
     if kind == "heading":
@@ -149,13 +191,15 @@ def icon(name):
             f'<path d="{ICONS[name]}"/></svg>')
 
 
-def recommendation(title, note, description, links):
-    symbol = "repo"
+def pick_symbol(note):
     for pattern, name in [("记忆|Memory", "memory"), ("设计|可视化|图解", "workflow"), ("UI|界面", "ui")]:
         if re.search(pattern, note, re.I):
-            symbol = name
-            break
-    return (f'<div class="pick">{icon(symbol)}<div><h3>{e(title)}</h3>'
+            return name
+    return "repo"
+
+
+def recommendation(title, note, description, links):
+    return (f'<div class="pick">{icon(pick_symbol(note))}<div><h3>{e(title)}</h3>'
             f'<p class="caption">{e(note)}</p><p>{spans(description["spans"])}</p>'
             f'{render_block(links, {})}</div></div>')
 
@@ -163,7 +207,7 @@ def recommendation(title, note, description, links):
 def snapshot(blocks):
     rows = []
     for block in blocks:
-        if block["type"] != "paragraph":
+        if block["type"] != "paragraph" or "layout" in block:
             break
         match = re.fullmatch(r"(采集时间|统计窗口|榜单仓库数|榜单合计新增 Star|数据来源|观察窗口)\s+(.+)", plain(block))
         if not match:
@@ -224,7 +268,8 @@ def illustration(blocks):
 
 
 def is_pick(blocks):
-    return (len(blocks) >= 4 and blocks[0]["type"] == "heading" and plain(blocks[0])
+    return (len(blocks) >= 4 and not any("layout" in b for b in blocks[:4])
+            and blocks[0]["type"] == "heading" and plain(blocks[0])
             and blocks[1]["type"] == blocks[2]["type"] == "paragraph" and plain(blocks[1])
             and not link_row(blocks[2]) and link_row(blocks[3]))
 
@@ -241,6 +286,8 @@ def project_info(sections):
                 group = label
                 break
         for i, block in enumerate(blocks):
+            if block.get("layout") == "picks":
+                names.extend(row[0][0]["label"] for row in block["rows"] if len(row[0][0]["label"]) < 60)
             if is_pick(blocks[i:i+4]):
                 name = plain(block)
                 if len(name) < 60:
@@ -258,6 +305,10 @@ def render_blocks(blocks, title, categories, names, imported):
     while i < len(blocks):
         block = blocks[i]
         text = plain(block)
+        if "layout" in block:
+            content.append(render_block(block, categories, names))
+            i += 1
+            continue
         following = blocks[i+1:i+5]
         if block["type"] == "paragraph" and text.startswith(("采集时间 ", "统计窗口 ", "观察窗口 ")):
             panel, length = snapshot(blocks[i:])
@@ -285,7 +336,7 @@ def render_blocks(blocks, title, categories, names, imported):
                 content.append(stat_row([(plain(following[0]), text), (plain(following[2]), plain(following[1]))]))
                 i += 4
                 continue
-            if (len(following) >= 2 and following[0]["type"] == "paragraph" and plain(following[0])
+            if (len(following) >= 2 and "layout" not in following[0] and following[0]["type"] == "paragraph" and plain(following[0])
                     and (link_row(following[1]) or re.fullmatch(r"[+#][\d,]+", plain(following[1])))):
                 content.append(render_block(block, categories))
                 meta = re.sub(r"^\(([^)]+)\)", r'<span class="badge">\1</span>', e(plain(following[0])))
@@ -309,10 +360,10 @@ def render_report(doc):
     offset = 0
     if lead:
         intro = first["blocks"]
-        if intro[0]["type"] == "paragraph" and re.match(r"^[A-Z]+ · ", plain(intro[0])):
+        if "layout" not in intro[0] and intro[0]["type"] == "paragraph" and re.match(r"^[A-Z]+ · ", plain(intro[0])):
             subtitle = f'<p class="subtitle">{e(plain(intro[0]))}</p>'
             offset = 1
-        if offset < len(intro) and intro[offset]["type"] == "paragraph":
+        if offset < len(intro) and "layout" not in intro[offset] and intro[offset]["type"] == "paragraph":
             stats = metrics(plain(intro[offset]))
             if stats:
                 offset += 1

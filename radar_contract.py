@@ -98,15 +98,38 @@ def spans(values):
             report_link(value)
 
 
+# Layout is a closed vocabulary. Every figure remains a readable table or list
+# for consumers such as the Markdown delivery and the independent reviewer.
+TABLE_LAYOUTS = {
+    # name: (minimum columns, maximum columns, maximum rows)
+    "metrics": (2, 4, 1),
+    "facts": (2, 2, 12),
+    "picks": (3, 3, 8),
+    "flow": (1, 3, 10),
+    "architecture": (2, 2, 8),
+    "timeline": (2, 3, 16),
+    "compare": (2, 3, 10),
+    "decision": (3, 8, 50),
+}
+
+
+def layout_fields(block, fields, allowed):
+    if "layout" in block:
+        if not isinstance(block["layout"], str) or block["layout"] not in allowed:
+            raise ValueError("Unsupported report layout")
+        fields = fields | {"layout"}
+    exact(block, fields)
+
+
 def report_block(block):
     if not isinstance(block, dict):
         raise ValueError("Invalid report block")
     kind = block.get("type")
     if kind in ("paragraph", "heading"):
-        exact(block, {"type", "spans"})
+        layout_fields(block, {"type", "spans"}, {"caption", "callout"} if kind == "paragraph" else set())
         spans(block["spans"])
     elif kind == "list":
-        exact(block, {"type", "items"})
+        layout_fields(block, {"type", "items"}, {"checklist", "steps"})
         if type(block["items"]) is not list or not 1 <= len(block["items"]) <= 30:
             raise ValueError("Invalid report list")
         for item in block["items"]:
@@ -127,7 +150,7 @@ def report_block(block):
                 raise ValueError("Invalid chart point")
             labels.add(point["label"])
     elif kind == "table":
-        exact(block, {"type", "headers", "rows"})
+        layout_fields(block, {"type", "headers", "rows"}, TABLE_LAYOUTS)
         headers = block["headers"]
         if type(headers) is not list or not 1 <= len(headers) <= 8:
             raise ValueError("Invalid report table headers")
@@ -135,11 +158,21 @@ def report_block(block):
             text(header, 150)
         if type(block["rows"]) is not list or not 1 <= len(block["rows"]) <= 50:
             raise ValueError("Invalid report table length")
+        layout = block.get("layout")
+        if layout:
+            minimum, maximum, limit = TABLE_LAYOUTS[layout]
+            if not minimum <= len(headers) <= maximum or len(block["rows"]) > limit:
+                raise ValueError("Table dimensions do not match the selected layout")
         for row in block["rows"]:
             if type(row) is not list or len(row) != len(headers):
                 raise ValueError("Report table row does not match headers")
             for cell in row:
                 spans(cell)
+            if layout == "decision" and (len(row[1]) != 1 or not isinstance(row[1][0], str)
+                                         or len(row[1][0]) > 24):
+                raise ValueError("Expected a short, plain category in column two")
+            if layout == "picks" and (len(row[0]) != 1 or not isinstance(row[0][0], dict)):
+                raise ValueError("Expected a linked project name in column one")
     else:
         raise ValueError("Unsupported report block")
 

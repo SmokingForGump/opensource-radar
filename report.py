@@ -49,6 +49,65 @@ def stat_row(pairs):
     return f'<dl class="stats">{items}</dl>'
 
 
+def distribution(points):
+    """Generate only geometric primitives. The adjacent legend carries all values."""
+    total = sum(p["value"] for p in points)
+    palette = ("#5899f5", "#6bc683", "#ee905c", "#f5d463", "#b597ed", "#f08cbb")
+    offset = 0
+    arcs, labels = [], []
+    for point, color in zip(points, palette):
+        name, value = e(point["label"]), point["value"]
+        size = 100 * value / total
+        arcs.append(f'<circle cx="60" cy="60" r="44" pathLength="100" fill="none" '
+                    f'stroke="{color}" stroke-width="28" stroke-dasharray="{size:.6f} 100" '
+                    f'stroke-dashoffset="{-offset:.6f}" transform="rotate(-90 60 60)">'
+                    f'<title>{name} · {value}</title></circle>')
+        offset += size
+        labels.append(f'<div><dt><svg width="10" height="10" aria-hidden="true">'
+                      f'<circle cx="5" cy="5" r="5" fill="{color}"/></svg>{name}</dt><dd>{value}</dd></div>')
+    return ('<div class="distribution"><svg aria-hidden="true" viewBox="0 0 120 120">'
+            + "".join(arcs) + f'<text x="60" y="67" text-anchor="middle">{total}</text></svg>'
+            + '<dl>' + "".join(labels) + '</dl></div>')
+
+
+def period_bars(block):
+    """Use a common scale only for a complete pair of dated count columns."""
+    headers, rows = block["headers"], block["rows"]
+    if (len(headers) != 3 or headers[0] != "项目"
+            or not all(re.fullmatch(r"[0-9]{1,2} 月 [0-9]{1,2} 日", h) for h in headers[1:])
+            or not all(len(cell) == 1 and isinstance(cell[0], str) and re.fullmatch(r"[0-9]{1,13}", cell[0])
+                       for row in rows for cell in row[1:])):
+        return ""
+    top = max(1, *(int(cell[0]) for row in rows for cell in row[1:]))
+    bars = []
+    for row in rows:
+        pair = []
+        for label, cell in zip(headers[1:], row[1:]):
+            value = int(cell[0])
+            pair.append(f'<div><small>{e(label)}</small><meter aria-hidden="true" '
+                        f'max="{top}" value="{value}"></meter><b>{value:,}</b></div>')
+        bars.append(f'<li><strong>{spans(row[0])}</strong>{"".join(pair)}</li>')
+    return f'<figure class="panel periods" aria-label="{e("、".join(headers))}"><ol>{"".join(bars)}</ol></figure>'
+
+
+def clip_figure(caption):
+    frames = "".join(f'<rect x="{14+46*i}" y="20" width="40" height="54" rx="4" '
+                     f'fill="{("#d1d6de", "#bfc6d0", "#aeb7c4")[i%3]}"/>' for i in range(12))
+    clips = "".join(f'<g transform="translate({x} 130)"><rect width="94" height="110" rx="9" '
+                    'fill="#e7eaee" stroke="#a9b3bf" stroke-width="1.5"/>'
+                    '<circle cx="47" cy="39" r="19" fill="#b2bbc6"/>'
+                    '<path d="M16 76h62" stroke="#40a29c" stroke-width="7" stroke-linecap="round"/>'
+                    '<path d="M24 88h46" stroke="#abb4c0" stroke-width="5" stroke-linecap="round"/></g>'
+                    for x in (127, 358))
+    return ('<figure class="panel filmstrip"><svg viewBox="0 0 574 260" aria-hidden="true">'
+            '<rect x="5" y="10" width="564" height="74" rx="9" fill="#e7eaee"/>'
+            + frames + '<g fill="none" stroke="#129387" stroke-width="4">'
+            '<rect x="103" y="10" width="92" height="74" rx="6"/>'
+            '<rect x="379" y="10" width="138" height="74" rx="6"/>'
+            '<path d="M149 86L174 130M448 86L405 130" stroke-width="2" stroke-dasharray="5 5"/></g>'
+            + clips + f'</svg><figcaption>{e(caption)}</figcaption></figure>')
+
+
 def chart(block):
     maximum = max(1, *(p["value"] for p in block["points"]))
     rows = []
@@ -58,8 +117,14 @@ def chart(block):
         prefix = "+" if block["unit"] == "Star" and point["label"].startswith("#") else ""
         rows.append(f'<li><span>{label}</span><b>{prefix}{value:,}</b>'
                     f'<meter aria-hidden="true" value="{value}" max="{maximum}"></meter></li>')
+    if (block["unit"] == "仓库数量" and "主题分布" in block["title"]
+            and 2 <= len(rows) <= 6 and all(p["value"] for p in block["points"])):
+        graphic = distribution(block["points"])
+    else:
+        style = ' class="rank-bars"' if block["unit"] == "七日新增 Star" else ""
+        graphic = f'<ol{style}>{"".join(rows)}</ol>'
     return (f'<figure class="panel chart"><figcaption>{e(block["title"])}'
-            f'<small>{e(block["unit"])}</small></figcaption><ol>{"".join(rows)}</ol>'
+            f'<small>{e(block["unit"])}</small></figcaption>{graphic}'
             f'<p class="caption">数据来源 · {spans([block["source"]])}</p></figure>')
 
 
@@ -81,6 +146,12 @@ def visual_table(block):
         return f'<div class="panel {layout}{width}">{"".join(columns)}</div>'
 
     legend = '<div class="legend">' + " · ".join(headers) + '</div>'
+    if layout == "architecture" and (headers == ["学习阶段", "学习机制"] or
+                                     (headers == ["交互层", "双向通信"] and len(rows) == 3
+                                      and rows[1][1] == "↕")):
+        mode = "exchange" if headers[1] == "双向通信" else "pathway"
+        steps = "".join(f'<li><b>{name}</b><span>{note}</span></li>' for name, note in rows)
+        return f'<figure class="panel {mode}">{legend}<ol>{steps}</ol></figure>'
     if layout == "picks":
         picks = []
         for name, note, description in rows:
@@ -101,11 +172,26 @@ def visual_table(block):
 def table(block, categories):
     headers = block["headers"]
     layout = block.get("layout")
+    if not layout:
+        graph = period_bars(block)
+        if graph:
+            return graph
     if layout and layout != "decision":
         return visual_table(block)
     if not layout and len(headers) == 2 and (headers == ["传统文档 RAG", "Agent 长期记忆"]
                                             or all(h.endswith("流程") for h in headers)):
         return visual_table({**block, "layout": "flow"})
+    if layout == "decision" and headers == ["项目", "分类", "用途", "榜单", "门槛", "许可证"]:
+        # Fold license text under each repository to leave room on narrow screens.
+        entries = []
+        for name, group, role, rank, level, license_text in block["rows"]:
+            entries.append(f'<tr data-group="{e(group[0])}"><td>{spans(name)}'
+                           f'<small>{spans(license_text)}</small></td><td>{spans(role)}</td>'
+                           f'<td>{spans(rank)}</td><td>{spans(level)}</td></tr>')
+        return ('<div class="comparison"><div class="report-table shortlist" role="region" '
+                'aria-label="项目及许可证、用途、榜单、门槛" tabindex="0"><table><thead><tr>'
+                '<th scope="col">项目</th><th scope="col">用途</th><th scope="col">榜单</th>'
+                '<th scope="col">门槛</th></tr></thead><tbody>' + "".join(entries) + '</tbody></table></div></div>')
     rows = []
     decision = "项目" in headers and "建议" in headers
     for row in block["rows"]:
@@ -146,6 +232,8 @@ def render_block(block, categories, names=(), is_lab=False):
     if kind == "table":
         return table(block, categories)
     layout = block.get("layout")
+    if layout == "caption" and plain(block) == "长视频片段提取与短视频生成的功能示意。":
+        return clip_figure(plain(block))
     if layout in {"caption", "callout"}:
         return f'<p class="{layout}">{spans(block["spans"])}</p>'
     if kind == "list":

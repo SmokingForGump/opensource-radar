@@ -1,447 +1,1594 @@
 {
-  "baseline_note": "本期为定时榜单快照；采集时间如上。未建立可比历史基线的项目不作增长判断。",
+  "baseline_note": "周榜采用 11 月 25 日 Weekly 镜像。跨周对照使用上一期保存的 11 月 18 日快照，仅比较两个滚动窗口。",
   "edition": "weekly",
   "id": "weekly-2026-11-26",
-  "observed_at": "2026-11-26T09:38:14.703032Z",
-  "projects": [
+  "observed_at": "2026-11-25T07:01:00Z",
+  "scheduled_for": "2026-11-26",
+  "schema_version": 2,
+  "sections": [
     {
-      "audience": "使用 Claude Code、Codex 等 AI 编程代理的开发者、代码审阅者，以及需要让团队参与计划评审的工程团队。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "NOVEMBER · VOL.05 / 教育、知识创新、AI 工程与数字生活的开源发现杂志"
           ],
-          "text": "Plannotator 是面向 AI 编程代理的本地浏览器审阅界面，可批注计划、文档、HTML 和代码差异，并把反馈发回代理。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "headers": [
+            "周榜样本",
+            "精选项目",
+            "优先体验"
           ],
-          "text": "README 列出对 Claude Code、Codex、Copilot CLI、Gemini CLI、OpenCode、Kiro、Droid、Amp、DeepSeek Harness 和 Pi 等代理的支持。"
+          "layout": "metrics",
+          "rows": [
+            [
+              [
+                "13"
+              ],
+              [
+                "8"
+              ],
+              [
+                "3"
+              ]
+            ]
+          ],
+          "type": "table"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "本期终于有一个值得专门研究的教育 AI 项目——**LearnHarness**。与此前持续关注的 DeepTutor 不同，它更强调先确定学习者的理解边界，再规划教学路径，并通过推理过程与练习逐步建立个人知识结构。"
           ],
-          "text": "代码审阅部分说明可处理本地改动或远程 PR，并提到 Git、GitButler、Jujutsu、Perforce、GitHub 和 GitLab。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "此外，AG-UI、Last30Days 和 n8n 推出的个人 Agent Nod 也值得关注。它们分别代表 Agent 交互协议、多来源信息研究和个人自动化三个不同方向。"
           ],
-          "text": "仓库元数据标注星标数为 15153，许可证为 Apache-2.0。"
+          "type": "paragraph"
         }
       ],
-      "full_name": "backnotprop/plannotator",
-      "license_spdx": "Apache-2.0",
-      "limitations": [
-        "功能依赖各代理的插件、钩子或命令集成，不同代理的支持范围和配置步骤并不一致。",
-        "计划审阅在部分代理中依赖实验性钩子；README 提到原生 Windows 上的 Codex 钩子仍属实验性。",
-        "远程模式会监听所有网络接口且没有登录机制，端口若暴露给不可信网络会带来未授权访问风险。",
-        "分享链接可被任何持有完整链接的人读取，敏感计划或代码不宜直接分享。",
-        "输入仅提供 Apache-2.0 许可证元数据，未评估具体法律适用性；也未包含性能、稳定性或商业支持方面的可验证承诺。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1123956658,
-      "sources": [
-        {
-          "excerpt": "backnotprop/plannotator The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-          "id": "metadata",
-          "url": "https://github.com/backnotprop/plannotator"
-        },
-        {
-          "excerpt": "Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw).",
-          "id": "readme",
-          "url": "https://github.com/backnotprop/plannotator/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-11-26T09:38:14.703032Z",
-        "stars_total": 15153
-      },
-      "summary": "Plannotator 是一个面向 AI 编程代理的本地浏览器审阅工作台，用于批注计划、文档与代码差异，并将反馈回传给代理。",
-      "try_it": [
-        "选一份不含敏感信息的公开需求文档，在浏览器审阅界面中做标注，并尝试把反馈回传给代理。",
-        "用一段本地代码改动体验逐行评论、审批和反馈回传，观察代理能否据此修订。",
-        "让同事通过分享链接批注一份计划，再把反馈导入你的代理会话，验证协作闭环。",
-        "在受控的远程或容器环境中检查端口访问边界，确认只向可信网络开放。"
-      ],
-      "url": "https://github.com/backnotprop/plannotator",
-      "why": "它把代理产出的计划、文档和代码差异集中到可批注的浏览器界面，并把反馈回传给代理，可能减少多代理协作中的上下文切换与审阅遗漏；README 显示其支持多种代理，分享和归档设计也可能为团队审阅产品提供参考。"
+      "title": "编者导读"
     },
     {
-      "audience": "前端工程师、使用编码代理的研发团队，以及维护 Web 平台规范与工具链的开发者。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "readme"
+          "headers": [
+            "本周榜单",
+            "采集口径"
           ],
-          "text": "该项目是 GoogleChrome/modern-web-guidance 的源仓库，包含编写、校准和评估其内容的代码与文档。"
+          "layout": "facts",
+          "rows": [
+            [
+              [
+                "数据快照"
+              ],
+              [
+                "2026.11.25 07:01 UTC"
+              ]
+            ],
+            [
+              [
+                "统计窗口"
+              ],
+              [
+                "约 11.18—11.25"
+              ]
+            ],
+            [
+              [
+                "数据来源"
+              ],
+              [
+                {
+                  "label": "Weekly 镜像",
+                  "url": "https://githubtrending.today/weekly/"
+                }
+              ]
+            ]
+          ],
+          "type": "table"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "本次无法直接读取 GitHub 官方 Trending 页面，采用第三方保存的 11 月 25 日榜单快照。镜像声明其排名和 Star 增量直接来自 GitHub，未重新排序。"
           ],
-          "text": "README 称 Modern Web Guidance 是一组把 Web 平台专业知识、最佳实践和浏览器兼容性数据嵌入编码代理的技能。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            {
+              "label": "11 月 25 日周榜存档",
+              "url": "https://ageshio.dev/archive/2026-11-25/#weekly"
+            }
           ],
-          "text": "README 列出 269 项现代 Web 特性，并称指南设计为节省 token。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "points": [
+            {
+              "label": "Agent 与开发工程",
+              "value": 5
+            },
+            {
+              "label": "设计与办公组件",
+              "value": 3
+            },
+            {
+              "label": "信息研究",
+              "value": 1
+            },
+            {
+              "label": "投资与个人财务",
+              "value": 2
+            },
+            {
+              "label": "视频创作",
+              "value": 1
+            },
+            {
+              "label": "设备个性化",
+              "value": 1
+            }
           ],
-          "text": "仓库元数据标明许可证为 Apache-2.0，星标总数为 11142。"
+          "source": {
+            "label": "Weekly 镜像 · 11 月 25 日",
+            "url": "https://githubtrending.today/weekly/"
+          },
+          "title": "本周 13 个上榜项目的主题分布",
+          "type": "chart",
+          "unit": "仓库数量"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "依据项目主要用途进行编辑分类，非 GitHub 官方分类。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "主榜没有直接面向学习者的教育 AI 产品，因此本期将 LearnHarness 纳入扩展发现，而不是虚构它的周榜排名。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "points": [
+            {
+              "label": "Last30Days",
+              "value": 5369
+            },
+            {
+              "label": "Univer",
+              "value": 3278
+            },
+            {
+              "label": "ffmpeg-skill",
+              "value": 2993
+            },
+            {
+              "label": "Astryx",
+              "value": 2890
+            },
+            {
+              "label": "Open Code Review",
+              "value": 2638
+            },
+            {
+              "label": "Stitch Skills",
+              "value": 2626
+            },
+            {
+              "label": "Modern Web Guidance",
+              "value": 2494
+            },
+            {
+              "label": "Plannotator",
+              "value": 1956
+            },
+            {
+              "label": "AG-UI",
+              "value": 1753
+            },
+            {
+              "label": "Sure",
+              "value": 1567
+            },
+            {
+              "label": "Trading Skills",
+              "value": 1504
+            },
+            {
+              "label": "Chrome DevTools MCP",
+              "value": 1258
+            },
+            {
+              "label": "HermesEnabler",
+              "value": 328
+            }
+          ],
+          "source": {
+            "label": "Weekly 镜像 · 11 月 25 日",
+            "url": "https://githubtrending.today/weekly/"
+          },
+          "title": "本周热度排行",
+          "type": "chart",
+          "unit": "七日新增 Star"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "按七日新增 Star 重新排列，仅用于热度比较，不代表 GitHub 原始榜单顺序。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "GoogleChrome/modern-web-guidance-src",
-      "license_spdx": "Apache-2.0",
-      "limitations": [
-        "该仓库是源仓库，主要包含编写、校准和评估内容的代码与文档；实际技能内容位于另一仓库，使用前需理解两者关系。",
-        "README 的快速开始要求 Node.js 22 或更高版本，较旧运行环境可能不适用。",
-        "输入的 README 未提供独立第三方效果评测，无法据此确认其对编码代理生成质量或项目性能的实际提升幅度。",
-        "指南覆盖以 README 列出的现代 Web 特性为主，是否适合具体项目仍需结合浏览器兼容性、可访问性与团队规范评估。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1143633223,
-      "sources": [
-        {
-          "excerpt": "GoogleChrome/modern-web-guidance-src Keep your coding agent up to date with the latest web best practices",
-          "id": "metadata",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
-        },
-        {
-          "excerpt": "Coding agents often default to older patterns because LLM training data contains vast amounts of legacy code. This often leads them to generate bloated JavaScript for tasks that now have native, high-performance web platform solutions. Even if a model knows an API exists, it often lacks the density of real-world, modern implementation patterns required for production-ready code.",
-          "id": "readme",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-11-26T09:38:14.703032Z",
-        "stars_total": 11142
-      },
-      "summary": "为编码代理提供现代 Web 平台技能、最佳实践与兼容性指引，并配套检索、安装和旧模式扫描工具。",
-      "try_it": [
-        "先阅读项目文档、贡献指南与治理说明，明确源仓库和技能内容仓库的分工。",
-        "挑选一个与当前前端项目相关的指南主题，人工核对建议是否契合项目的浏览器支持策略。",
-        "在受控分支中查看旧模式扫描结果，再决定是否采纳现代化改写建议。",
-        "把代理生成的变更纳入常规代码评审，并补充可访问性与兼容性检查。"
-      ],
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "why": "它把浏览器平台的新能力整理成面向编码代理的指导，README 称覆盖 269 项特性并强调节省 token，可能减少代理依赖过时前端模式的情况；源仓库还包含校准与评估流程，便于团队审查内容质量。"
+      "title": "01 / 本周榜单观察"
     },
     {
-      "audience": "使用 Claude、Cursor、Copilot 等代理的前端/全栈开发者、测试与性能工程师，以及构建浏览器子代理的团队。",
-      "category": "engineering",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "先找到你哪里不懂，再决定教你什么"
           ],
-          "text": "该仓库标注为 Apache-2.0 许可。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "layout": "caption",
+          "spans": [
+            "教育 AI / 自适应教学 / 个人知识结构"
           ],
-          "text": "README 称该工具让编码代理控制并检查运行中的 Chrome 浏览器，并提供 MCP 服务器与 CLI 两种形态。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "headers": [
+            "仓库页面显示的累计 Star",
+            "开源许可证"
           ],
-          "text": "README 称其可使用 Chrome DevTools 记录 trace 并提取性能洞察。"
+          "layout": "metrics",
+          "rows": [
+            [
+              [
+                "12.3k"
+              ],
+              [
+                "AGPL-3.0"
+              ]
+            ]
+          ],
+          "type": "table"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/amosblomqvist/learnharness"
+            },
+            {
+              "label": "README",
+              "url": "https://github.com/amosblomqvist/learnharness#readme"
+            },
+            {
+              "label": "下载安装",
+              "url": "https://github.com/amosblomqvist/learnharness/releases"
+            }
           ],
-          "text": "README 称其使用 puppeteer 自动化 Chrome 操作，并自动等待操作结果。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "layout": "caption",
+          "spans": [
+            "产品官网 · https://learnharness.ai"
           ],
-          "text": "README 提示会将浏览器实例内容暴露给 MCP 客户端，应避免共享敏感或个人信息。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "LearnHarness 是一个面向自主学习者的桌面 AI 教学应用。它不是简单地将大模型包装成聊天老师，而是试图建立一套具有诊断、教学规划、理解检查、练习和长期知识积累能力的学习环境。"
           ],
-          "text": "README 说明默认收集使用统计，可通过 --no-usage-statistics 参数退出。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "核心学习机制"
           ],
-          "text": "README 说明官方仅支持 Google Chrome 与 Chrome for Testing。"
+          "type": "heading"
+        },
+        {
+          "headers": [
+            "学习阶段",
+            "学习机制"
+          ],
+          "layout": "architecture",
+          "rows": [
+            [
+              [
+                "01  Measure · 测量理解边界"
+              ],
+              [
+                "通过回答、信心和推理过程判断起点"
+              ]
+            ],
+            [
+              [
+                "02  Plan · 规划学习路径"
+              ],
+              [
+                "建立目标知识与前置知识的依赖关系"
+              ]
+            ],
+            [
+              [
+                "03  Teach · 逐步教学"
+              ],
+              [
+                "预测、解释、检查理解、修复困惑"
+              ]
+            ],
+            [
+              [
+                "04  Practice · 独立练习"
+              ],
+              [
+                "通过变化的问题与自适应提示巩固"
+              ]
+            ],
+            [
+              [
+                "Persistent Knowledge Graph"
+              ],
+              [
+                "跨会话积累知识命题与推理关系"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "依据项目 README 整理的学习流程，并非经过实证验证的教学效果模型。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这个项目有三个真正值得深入理解的设计。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "**01. 教学之前先测量理解边界**"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "系统不仅关注回答是否正确，还尝试通过学习者的推理过程、信心和不确定性决定教学起点。这与最近发展区的研究方向有直接关联，但项目并未因此证明自己能够准确测量 ZPD。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "**02. 把思考过程作为独立输入**"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "学习者可以描述自己为什么这样想、哪里不确定，而不只是提交答案。这给系统提供了比二元对错更丰富的诊断信息。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "**03. 知识图谱记录理解内容，而不是能力分数**"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "项目明确表示，长期图谱主要保存知识命题、推理关系以及来源会话，而不是对学习者能力进行数值评级。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与 DeepTutor 有什么区别？"
+          ],
+          "type": "heading"
+        },
+        {
+          "headers": [
+            "对比维度",
+            "LearnHarness",
+            "DeepTutor"
+          ],
+          "rows": [
+            [
+              [
+                "产品定位"
+              ],
+              [
+                "自适应教学环境"
+              ],
+              [
+                "综合 AI 学习工作空间"
+              ]
+            ],
+            [
+              [
+                "值得研究的重点"
+              ],
+              [
+                "理解边界与教学路径"
+              ],
+              [
+                "学习活动与资源整合"
+              ]
+            ],
+            [
+              [
+                "知识组织"
+              ],
+              [
+                "命题、推理关系"
+              ],
+              [
+                "学习资料与知识库"
+              ]
+            ],
+            [
+              [
+                "诊断设计"
+              ],
+              [
+                "回答、信心、思考过程"
+              ],
+              [
+                "需具体研究掌握路径机制"
+              ]
+            ],
+            [
+              [
+                "研究价值"
+              ],
+              [
+                "教学过程设计"
+              ],
+              [
+                "综合学习产品设计"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "以上是产品定位层面的比较，不是两者学习效果的实测排名。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "尤其值得注意的是，LearnHarness 的 ",
+            {
+              "label": "GitHub Issue #158",
+              "url": "https://github.com/amosblomqvist/learnharness/issues/158"
+            },
+            " 已经提出将教学与练习合并为统一自适应循环的需求。这表明教学和练习之间的衔接仍存在值得改善的地方。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "callout",
+          "spans": [
+            "建议阅读源码中的 ",
+            {
+              "label": "教学 System Prompt",
+              "url": "https://github.com/amosblomqvist/learnharness/blob/main/src/agent/system-prompt.md"
+            },
+            "。 对研究 AI 教学策略而言，这可能比单纯体验产品界面更有价值。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "成熟度与上手方式"
+          ],
+          "type": "heading"
+        },
+        {
+          "headers": [
+            "维度",
+            "核查结果"
+          ],
+          "rows": [
+            [
+              [
+                "产品形态"
+              ],
+              [
+                "桌面应用"
+              ]
+            ],
+            [
+              [
+                "macOS"
+              ],
+              [
+                "Apple Silicon 安装包"
+              ]
+            ],
+            [
+              [
+                "Windows"
+              ],
+              [
+                "提供安装包，README 提示尚未签名"
+              ]
+            ],
+            [
+              [
+                "Linux"
+              ],
+              [
+                "AppImage / deb"
+              ]
+            ],
+            [
+              [
+                "模型接入"
+              ],
+              [
+                "API、支持的订阅连接、CLI、自定义端点"
+              ]
+            ],
+            [
+              [
+                "代码版本"
+              ],
+              [
+                "已读取的 package.json 为 0.6.0，非确认最新 Release"
+              ]
+            ],
+            [
+              [
+                "数据隐私"
+              ],
+              [
+                "学习记录本地保存，外部模型请求仍可能传输上下文"
+              ]
+            ],
+            [
+              [
+                "学习效果"
+              ],
+              [
+                "未核实独立对照实验"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            {
+              "label": "package.json",
+              "url": "https://github.com/amosblomqvist/learnharness/blob/main/package.json"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这是本期研究优先级最高的项目。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "license_spdx": "Apache-2.0",
-      "limitations": [
-        "官方仅支持 Google Chrome 和 Chrome for Testing，其他 Chromium 浏览器不保证可用。",
-        "会把浏览器实例内容暴露给 MCP 客户端，需避免敏感或个人信息进入。",
-        "默认收集使用统计，且性能工具可能向 Google CrUX API 发送 trace URL；README 称可用参数关闭。",
-        "需要 Node.js LTS、Chrome 当前稳定版或更新版本以及 npm。",
-        "README 中插件与 skills 安装方式依赖具体代理客户端，且 skills 需随版本更新。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1054793726,
-      "sources": [
-        {
-          "excerpt": "ChromeDevTools/chrome-devtools-mcp Chrome DevTools for coding agents",
-          "id": "metadata",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-        },
-        {
-          "excerpt": "Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
-          "id": "readme",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-11-26T09:38:14.703032Z",
-        "stars_total": 59415
-      },
-      "summary": "一个让编码代理通过 MCP 或 CLI 控制并检查 Chrome 浏览器的开发者工具，支持性能追踪、网络与控制台调试以及浏览器自动化。",
-      "try_it": [
-        "先在测试环境用 MCP 客户端打开一个公开页面，让代理记录一次性能 trace，并检查网络请求与控制台错误。",
-        "比较精简工具集与完整工具集时的可用能力，确认最小权限的工具暴露范围。",
-        "在涉及登录态的页面中先划定可共享的数据边界，再验证 cookie 与会话调试能力。",
-        "将 skills 更新纳入代理工具升级流程，避免代理调用过期工具或参数。"
-      ],
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "why": "它把浏览器自动化、性能分析和调试能力封装为代理可调用的工具，可能降低编码代理做前端验证与性能排查的接入成本；但浏览器内容暴露与默认统计收集需要在使用前评估。"
+      "title": "02 / 本期封面项目：LearnHarness"
     },
     {
-      "audience": "有长期投资、ETF 或股息股组合，同时希望以波段交易为卫星策略、愿意手动执行和记录的个人投资者与交易学习者。",
-      "category": "knowledge",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata",
-            "readme"
+          "spans": [
+            "Last30Days"
           ],
-          "text": "仓库提供基于 Claude Skills 的股票投资与交易工作流工具包，覆盖市场分析、技术图表、经济日历、筛选器和交易策略开发。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "layout": "caption",
+          "spans": [
+            "Weekly #5 · 七日新增 5,369 Star"
           ],
-          "text": "README 明确说明项目仅用于教育、研究和流程改进，不构成财务、投资、税务或法律建议，也不是信号服务或券商执行平台。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "让 AI 研究最近一个月真正发生了什么"
           ],
-          "text": "README 提供无付费数据 API 的五技能入门路径，可手动进行市场宽度、上升趋势、仓位计算、交易日志和复盘。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/mvanhorn/last30days-skill"
+            }
           ],
-          "text": "仓库采用 MIT 许可证。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "Last30Days 是一个面向近期信息研究的 Agent Skill，聚合 Reddit、X、YouTube、Hacker News、Polymarket 和网页等来源，再组织成研究摘要。"
           ],
-          "text": "README 说明 skills-index.yaml 是技能权威索引，workflows/*.yaml 是多技能工作流的权威来源。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它与普通搜索型 Agent 的区别，主要在于明确限定近期时间窗口，并强调不同信息平台之间的综合研究。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "多来源研究机制示意"
+          ],
+          "layout": "flow",
+          "rows": [
+            [
+              [
+                "Reddit · X · YouTube · Hacker News · Polymarket · Web"
+              ]
+            ],
+            [
+              [
+                "近期信息采集与整理"
+              ]
+            ],
+            [
+              [
+                "**综合研究摘要**　趋势、讨论、证据与来源"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "适合产品经理进行竞品观察、社区舆情研究、新技术调研，以及寻找最近出现的产品变化。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它不适合直接代替系统性论文检索。社交平台的讨论热度与证据可信度是两回事，不同平台的数据覆盖和 API 权限也可能影响结果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "**推荐理由：** 可以作为 OpenSource Radar 的辅助研究工具，补充 GitHub 榜单无法提供的社区讨论与真实需求信号。最新版本及许可证本轮未可靠确认，安装前需复核仓库。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "tradermonty/claude-trading-skills",
-      "license_spdx": "MIT",
-      "limitations": [
-        "README 明确声明不构成财务、投资、税务或法律建议，也不承诺盈利。",
-        "不是自动交易系统，不替用户做买卖决策，也不提供信号服务或券商下单执行。",
-        "部分工作流依赖 FMP、FINVIZ Elite、Alpaca 等付费或第三方数据/券商集成；无 API 路径仍需公开 CSV、图表截图或本地文件。",
-        "示例输出使用虚构数据，仅作流程展示，不能视为实时市场读数或交易指令。",
-        "使用依赖 Claude Web Skills 或 Claude Code 的可用性与账户方案，相关访问方式可能变化。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1079356098,
-      "sources": [
-        {
-          "excerpt": "tradermonty/claude-trading-skills Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-          "id": "metadata",
-          "url": "https://github.com/tradermonty/claude-trading-skills"
-        },
-        {
-          "excerpt": "Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors. It is designed for investors who use long-term investing, ETFs, and dividend stocks as their core, while using disciplined swing trading as a satellite strategy when market conditions are favorable. The goal is not to outsource buy/sell decisions to AI.",
-          "id": "readme",
-          "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-11-26T09:38:14.703032Z",
-        "stars_total": 8512
-      },
-      "summary": "一个面向时间有限个人投资者的 Claude Skills 交易流程工具包，强调市场复盘、风险管理、交易计划与日志改进，而非自动交易或信号服务。",
-      "try_it": [
-        "先阅读 README 中的“No API Key Starter Path”，用公开 CSV 和本地文件手动走一遍市场宽度与上升趋势检查。",
-        "选择一个工作流清单（如每日市场检查或每周组合复盘），按其中列出的技能、决策门和产出物逐步执行。",
-        "从示例输出和离线快速开始入手，用虚构数据熟悉报告格式后再接入自己的数据。",
-        "把每笔交易记录到本地日志，并用复盘框架检查流程而非只评价盈亏。"
-      ],
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "why": "它的价值可能在于把交易流程拆成可执行技能和工作流，并用清单、决策门和日志帮助形成纪律，适合把 AI 用于流程管理而非买卖决策；是否提升实际收益仍需自行验证。"
+      "title": "03 / 知识工作与信息研究"
     },
     {
-      "audience": "愿意处理侧载、开发者模式和备份流程的 Apple Watch 用户与表盘定制爱好者。",
-      "category": "life",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "AG-UI"
           ],
-          "text": "仓库描述为在任意 Apple Watch 设备上启用 Hermès 表盘。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "layout": "caption",
+          "spans": [
+            "Weekly #8 · 七日新增 1,753 Star"
           ],
-          "text": "仓库元数据标注许可证为 MIT。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "连接 AI Agent 与用户界面的交互协议"
           ],
-          "text": "README 标注支持 watchOS 27.0 至 27.3 beta 1，并明确 watchOS 26 不受支持。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/ag-ui-protocol/ag-ui"
+            }
           ],
-          "text": "README 提供 macOS 上的 IPA 侧载与 Xcode 构建两种安装路径，并要求 iPhone 与目标 Apple Watch 配对。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "layout": "caption",
+          "spans": [
+            "项目文档 · https://docs.ag-ui.com"
           ],
-          "text": "README 说明 Windows 方案依赖社区工具 WatchBridge，且该工具与 Apple 及本项目无关联。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "AG-UI 的目标是解决 Agent 后端如何与前端应用交互的问题，而不是再提供一个聊天机器人框架。"
           ],
-          "text": "README 提醒删除应用前应通过 HermesEnabler2 恢复 MobileGestalt 备份，并注明使用风险自担。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它尤其适合研究具有任务状态、流式输出、工具执行、人工干预和动态界面的 AI 应用。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "交互层",
+            "双向通信"
+          ],
+          "layout": "architecture",
+          "rows": [
+            [
+              [
+                "用户界面 / Frontend"
+              ],
+              [
+                "消息 · 状态 · 操作 · 动态组件"
+              ]
+            ],
+            [
+              [
+                "AG-UI Protocol"
+              ],
+              [
+                "↕"
+              ]
+            ],
+            [
+              [
+                "Agent Backend"
+              ],
+              [
+                "模型 · 工具 · 工作流 · 执行状态"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "协议定位示意图，不代表完整技术规范。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与 MCP、A2A 有什么区别？"
+          ],
+          "type": "heading"
+        },
+        {
+          "headers": [
+            "协议",
+            "主要解决的问题"
+          ],
+          "rows": [
+            [
+              [
+                "MCP"
+              ],
+              [
+                "Agent 如何连接工具和外部资源"
+              ]
+            ],
+            [
+              [
+                "A2A"
+              ],
+              [
+                "Agent 之间如何协作"
+              ]
+            ],
+            [
+              [
+                "AG-UI"
+              ],
+              [
+                "Agent 如何与用户界面交互"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "三者解决的问题不同，可以互补。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "对于 AI 产品经理，AG-UI 最值得研究的不是安装命令，而是它所体现的产品架构：**AI 应用的交互界面不应该只有输入框和输出文本，还需要能够表达执行状态与用户操作。**"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这与 AI 团队和客户端团队之间的能力、状态、协议、异常边界设计高度相关。建议先阅读事件协议与示例，再决定是否需要实际集成。最新 Release 和许可证本轮未可靠复核。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "另外三个值得关注的工程项目"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            {
+              "label": "Univer",
+              "url": "https://github.com/dream-num/univer"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "Weekly #12 · +3,278 Star"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "上一期还是扩展观察，本期已经进入所采用的 Weekly 主榜。它提供可嵌入应用的表格、文档、计算和协作能力。此次值得关注的是其榜单可见度变化，而非重复介绍基础功能。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "推荐先体验 Office SDK 的在线示例，区分开源核心与商业扩展能力。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/dream-num/univer/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Plannotator",
+              "url": "https://github.com/backnotprop/plannotator"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "Weekly #1 · +1,956 Star"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "连续两期保持较高榜单位置。适合在 Agent 执行前批注计划、执行后审查结果。本期没有核实到足以单独展开的新功能，因此保留为持续观察对象。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/backnotprop/plannotator/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Chrome DevTools MCP",
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "Weekly #6 · +1,258 Star"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "为编程 Agent 提供 Chrome 调试能力。相比单纯生成网页代码，浏览器调试工具可以帮助 Agent 检查运行时问题、页面状态与渲染结果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "如果经常让 AI 生成 HTML 页面，可以重点测试它能否定位页面打开失败、JavaScript 异常及资源加载问题。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases"
+            }
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "pookjw/HermesEnabler",
-      "license_spdx": "MIT",
-      "limitations": [
-        "仅支持 watchOS 27.0 至 27.3 beta 1，README 明确 watchOS 26 不受支持。",
-        "需要 iPhone 与目标 Apple Watch 配对，并在设备上开启开发者模式。",
-        "安装涉及 IPA 签名、固定 Bundle Identifier 和开发者证书管理，门槛较高。",
-        "Windows 方案依赖第三方 WatchBridge，README 说明其与 Apple 及本项目无关联。",
-        "删除应用前需先通过 HermesEnabler2 恢复 MobileGestalt 备份。",
-        "输入未包含实际运行、兼容性或稳定性测试结果。",
-        "README 注明使用风险自担。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 903349957,
-      "sources": [
-        {
-          "excerpt": "pookjw/HermesEnabler Enable Hermès Watch Faces on any Apple Watch devices",
-          "id": "metadata",
-          "url": "https://github.com/pookjw/HermesEnabler"
-        },
-        {
-          "excerpt": "Before deleting the app, always restore your MobileGestalt backup through the HermesEnabler2 app.",
-          "id": "readme",
-          "url": "https://github.com/pookjw/HermesEnabler/blob/main/README.md"
-        }
-      ],
-      "stats": {
-        "observed_at": "2026-11-26T09:38:14.703032Z",
-        "stars_total": 2531
-      },
-      "summary": "一款通过侧载在受支持 watchOS 版本的 Apple Watch 上启用 Hermès 表盘的定制工具。",
-      "try_it": [
-        "先核对目标 Apple Watch 的 watchOS 版本是否在 README 标注的支持范围内。",
-        "阅读并确认 MobileGestalt 备份与恢复步骤，再评估是否在主力设备上使用。",
-        "优先在非主力设备或可恢复环境中验证，并记录固定 Bundle Identifier 与所用 Apple ID 的对应关系。",
-        "若考虑 Windows 方案，先核实第三方 WatchBridge 的来源和风险提示。"
-      ],
-      "url": "https://github.com/pookjw/HermesEnabler",
-      "why": "README 给出了 macOS 与 Windows 的安装路径、开发者模式要求以及 MobileGestalt 备份提醒，说明该项目把 iPhone 配套应用与 Watch 应用串成完整流程；可能适合想体验 Hermès 表盘但不愿更换表款的用户，不过实际效果和稳定性未在输入中验证。"
+      "title": "04 / AI 工程与创新交互"
     },
     {
-      "audience": "关注个人财务数据自主、愿意自行部署开源服务的个人用户和开发者。",
-      "category": "life",
-      "claims": [
+      "blocks": [
         {
-          "evidence_ids": [
-            "readme"
+          "spans": [
+            "Nod — n8n 的个人 Agent"
           ],
-          "text": "Sure 是个人财务应用，支持通过 Docker 自托管，并可从浏览器、macOS 桌面端、移动端、API 客户端和 LLM 代理访问。"
+          "type": "heading"
         },
         {
-          "evidence_ids": [
-            "readme"
+          "layout": "caption",
+          "spans": [
+            "扩展发现 · 个人自动化"
           ],
-          "text": "该仓库是已停止开发的 Maybe Finance 项目的社区维护分支。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/n8n-io/nod"
+            }
           ],
-          "text": "仓库采用 AGPL-3.0 许可证。"
+          "type": "paragraph"
         },
         {
-          "evidence_ids": [
-            "metadata"
+          "spans": [
+            "Nod 是 n8n 推出的个人 Agent 项目，运行在用户自己的机器上，使用用户选择的模型，并能够操作真实网站和应用。项目定位包括追踪发票、准备会议、取消试用订阅等个人事务，同时强调执行前的人类批准。"
           ],
-          "text": "项目公开 stars 数为 17992。"
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "它与传统 n8n 工作流的产品定位有所不同：传统自动化往往需要用户提前定义节点和触发规则，Nod 则尝试让 Agent 承担更多任务理解与操作工作。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "传统工作流",
+            "个人 Agent"
+          ],
+          "layout": "compare",
+          "rows": [
+            [
+              [
+                "提前设计规则、节点和执行路径"
+              ],
+              [
+                "描述目标，由 Agent 组织操作并接受监督"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "GitHub Trend（trend.ondo.sh）11 月 25 日的趋势观察也将 Nod 列为近期值得关注的项目，但其榜单与本期主榜口径不同，因此不混用排名。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "**体验建议：** 先使用无敏感信息的测试账户，让它完成网页资料整理等低风险任务。运行在本机不意味着所有模型推理和数据处理都在本机完成。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本期趣味宝藏：AutoClip"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "把一段长视频变成多个短视频"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "扩展发现 · AI 视频创作 · 中文项目"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "GitHub 仓库",
+              "url": "https://github.com/zhouxiaoka/autoclip"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "AutoClip 是一个开源 AI 视频剪辑桌面工具，面向播客、访谈和其他长视频的二次创作，提供自动剪辑、字幕、封面和发布文案生成等功能。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "长视频片段提取与短视频生成的功能示意。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与上一期 Monthly 推荐的 ffmpeg-skill 相比："
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              "AutoClip 更强调内容理解、片段选择和成品生成。"
+            ],
+            [
+              "ffmpeg-skill 更强调可控、精确、可组合的视频处理操作。"
+            ]
+          ],
+          "type": "list"
+        },
+        {
+          "spans": [
+            "如果只是想快速把一段访谈变成几个有字幕的短视频，AutoClip 的产品形态更值得优先体验。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本轮未确认最新 Release、许可证及完整模型依赖。实际试用时应检查视频是否上传第三方服务、模型调用费用、中文转写质量及原始素材版权。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "full_name": "we-promise/sure",
-      "license_spdx": "AGPL-3.0",
-      "limitations": [
-        "自托管和本地开发需要 PostgreSQL、Redis 等基础设施，部署与维护有一定门槛。",
-        "README 明确提到数据密集型应用存在性能问题，并提供公开性能面板供排查。",
-        "该项目是社区维护分支，而非原 Maybe Finance 官方项目；品牌与商标使用有额外限制。",
-        "AGPL-3.0 的合规义务需自行评估，本条目不提供法律判断。",
-        "README 提到 AI 相关部署模板，可能涉及外部服务与凭证配置，使用前需理解数据流向。",
-        "未提供独立的商业可用性、安全性或性能验证。",
-        "本次基于公开文档研究，未实际运行项目。"
-      ],
-      "repository_id": 1024661423,
-      "sources": [
+      "title": "05 / 数字生活与趣味发现"
+    },
+    {
+      "blocks": [
         {
-          "excerpt": "we-promise/sure The personal finance app for everyone (by everyone)",
-          "id": "metadata",
-          "url": "https://github.com/we-promise/sure"
+          "layout": "caption",
+          "spans": [
+            "这里按使用场景筛选。「教育知识」包括学习与知识工作，因此也收录信息研究工具 Last30Days。第一节的主题分布则按仓库的主要用途统计。"
+          ],
+          "type": "paragraph"
         },
         {
-          "excerpt": "Sure is a fully working personal finance app that can be [self hosted with Docker](docs/hosting/docker.md). Sure can be accessed from a browser, the macOS desktop app, the mobile app, API clients, and LLM agents. See [Sure Clients](docs/clients.md) for an overview.",
-          "id": "readme",
-          "url": "https://github.com/we-promise/sure/blob/main/README.md"
+          "headers": [
+            "项目",
+            "分类",
+            "用途",
+            "榜单",
+            "门槛",
+            "许可证"
+          ],
+          "layout": "decision",
+          "rows": [
+            [
+              [
+                {
+                  "label": "LearnHarness",
+                  "url": "https://github.com/amosblomqvist/learnharness"
+                }
+              ],
+              [
+                "教育知识"
+              ],
+              [
+                "自适应教学"
+              ],
+              [
+                "扩展"
+              ],
+              [
+                "低–中"
+              ],
+              [
+                "AGPL-3.0"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Last30Days",
+                  "url": "https://github.com/mvanhorn/last30days-skill"
+                }
+              ],
+              [
+                "教育知识"
+              ],
+              [
+                "近期信息研究"
+              ],
+              [
+                "#5"
+              ],
+              [
+                "中"
+              ],
+              [
+                "待复核"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "AG-UI",
+                  "url": "https://github.com/ag-ui-protocol/ag-ui"
+                }
+              ],
+              [
+                "AI 工程"
+              ],
+              [
+                "Agent 交互协议"
+              ],
+              [
+                "#8"
+              ],
+              [
+                "中高"
+              ],
+              [
+                "待复核"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Univer",
+                  "url": "https://github.com/dream-num/univer"
+                }
+              ],
+              [
+                "AI 工程"
+              ],
+              [
+                "Office SDK"
+              ],
+              [
+                "#12"
+              ],
+              [
+                "中高"
+              ],
+              [
+                "Apache-2.0 核心¹"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Plannotator",
+                  "url": "https://github.com/backnotprop/plannotator"
+                }
+              ],
+              [
+                "AI 工程"
+              ],
+              [
+                "Agent 审查"
+              ],
+              [
+                "#1"
+              ],
+              [
+                "低–中"
+              ],
+              [
+                "MIT / Apache-2.0¹"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Chrome DevTools MCP",
+                  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+                }
+              ],
+              [
+                "AI 工程"
+              ],
+              [
+                "浏览器调试"
+              ],
+              [
+                "#6"
+              ],
+              [
+                "中"
+              ],
+              [
+                "待复核"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Nod",
+                  "url": "https://github.com/n8n-io/nod"
+                }
+              ],
+              [
+                "生活"
+              ],
+              [
+                "个人自动化"
+              ],
+              [
+                "扩展"
+              ],
+              [
+                "中"
+              ],
+              [
+                "待复核"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "AutoClip",
+                  "url": "https://github.com/zhouxiaoka/autoclip"
+                }
+              ],
+              [
+                "生活"
+              ],
+              [
+                "视频二次创作"
+              ],
+              [
+                "扩展"
+              ],
+              [
+                "待验证"
+              ],
+              [
+                "待复核"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "¹ Univer、Plannotator 的许可证沿用上一期核查记录，本期未重新确认。门槛为编辑判断，不是实际安装测试结果。最新 Release 与精确提交日期未能逐项核实，不以 Star 增长冒充开发活跃度。"
+          ],
+          "type": "paragraph"
         }
       ],
-      "stats": {
-        "observed_at": "2026-11-26T09:38:14.703032Z",
-        "stars_total": 17992
-      },
-      "summary": "一个可自托管、覆盖浏览器与多端客户端的个人财务应用社区分支。",
-      "try_it": [
-        "阅读自托管指南，评估是否能用 Docker 在个人环境部署并完成基础记账。",
-        "先使用演示数据体验账户、交易和报表等核心流程，再决定是否导入真实财务数据。",
-        "从浏览器、桌面端和移动端中选取一个客户端，检查日常记账与查看报表是否顺手。",
-        "若关注自动化，梳理 API 或 AI 接入场景，并优先在隔离的测试环境中验证。"
+      "title": "06 / 八个精选项目横向比较"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "部分连续出现项目的七日新增 Star"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            {
+              "label": "Ageshio · 11 月 18 日周榜存档",
+              "url": "https://ageshio.dev/archive/2026-11-18/#weekly"
+            },
+            {
+              "label": "Ageshio · 11 月 25 日周榜存档",
+              "url": "https://ageshio.dev/archive/2026-11-25/#weekly"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "两份存档均取 Weekly / All languages。下图比较七日新增 Star（Gain），下表比较原始榜位（Rank）。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "项目",
+            "11 月 18 日",
+            "11 月 25 日"
+          ],
+          "rows": [
+            [
+              [
+                "Plannotator"
+              ],
+              [
+                "2926"
+              ],
+              [
+                "1956"
+              ]
+            ],
+            [
+              [
+                "Astryx"
+              ],
+              [
+                "8700"
+              ],
+              [
+                "2890"
+              ]
+            ],
+            [
+              [
+                "Modern Web Guidance"
+              ],
+              [
+                "7015"
+              ],
+              [
+                "2494"
+              ]
+            ],
+            [
+              [
+                "Stitch Skills"
+              ],
+              [
+                "1197"
+              ],
+              [
+                "2626"
+              ]
+            ],
+            [
+              [
+                "Sure"
+              ],
+              [
+                "4786"
+              ],
+              [
+                "1567"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "上一期报告保存的数据与本期 11 月 25 日镜像快照对照。两次采集相隔约七天，反映两个滚动窗口的热度变化，不代表长期增长趋势。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本期几个值得注意的变化："
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "项目",
+            "上期位置",
+            "本期位置"
+          ],
+          "rows": [
+            [
+              [
+                "Plannotator"
+              ],
+              [
+                "#2"
+              ],
+              [
+                "#1"
+              ]
+            ],
+            [
+              [
+                "Modern Web Guidance"
+              ],
+              [
+                "#1"
+              ],
+              [
+                "#3"
+              ]
+            ],
+            [
+              [
+                "Astryx"
+              ],
+              [
+                "#3"
+              ],
+              [
+                "#9"
+              ]
+            ],
+            [
+              [
+                "Stitch Skills"
+              ],
+              [
+                "#12"
+              ],
+              [
+                "#2"
+              ]
+            ],
+            [
+              [
+                "Univer"
+              ],
+              [
+                "扩展观察"
+              ],
+              [
+                "#12"
+              ]
+            ],
+            [
+              [
+                "Sure"
+              ],
+              [
+                "#4"
+              ],
+              [
+                "#11"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "本期数据支持 Stitch Skills 的短期关注度有所增加，而 Astryx 和 Modern Web Guidance 的新增 Star 较上期减少。是否形成长期趋势，需要继续观察。"
+          ],
+          "type": "paragraph"
+        }
       ],
-      "url": "https://github.com/we-promise/sure",
-      "why": "适合希望掌控个人财务数据、尝试自托管记账与财富管理工具的用户；其多端与 API/LLM 接入设计可能便于扩展自动化和个人财务知识整理，但实际体验与性能需自行验证。"
+      "title": "07 / 跨周变化"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "01 · 从 AI 辅导转向教学过程管理"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "LearnHarness 展示了一种以理解边界、教学依赖、推理过程和练习为核心的产品设计。这是本期真正值得研究的教育创新，而不是通用技术的牵强迁移。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "02 · Agent 交互开始成为独立基础设施"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "AG-UI 关注前后端交互，Plannotator 关注人工审核，Univer 提供可编辑的办公工作空间。它们说明 Agent 产品的竞争不仅发生在模型层，也发生在交互与操作层。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "03 · 个人自动化正在从配置规则转向委托任务"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Nod 是一个值得观察的产品案例。它能否真正降低自动化门槛，取决于任务完成率、人工批准的频率、异常恢复和权限控制，而不仅是模型能否理解自然语言。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "08 / 本周最值得关注的三个方向"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "本周不建议把时间平均分给八个项目。优先选择 LearnHarness、AG-UI 和 Last30Days，分别研究学习机制、AI 产品交互架构和信息研究效率。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "WEEKLY LAB 预计 2 小时 15 分钟"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              "LearnHarness：自适应教学实验（60 分钟）。选择一个自己尚未完全理解的知识主题，例如 G-DINA 的参数估计。观察系统如何测量理解边界、规划教学、提供提示和安排独立练习。产出：教学机制与诊断证据记录。"
+            ],
+            [
+              "AG-UI：交互协议研究（45 分钟）。阅读事件协议与示例，画出一个 AI 批改应用从提交、执行、流式结果到人工修改的状态变化。产出：AI 与客户端交互状态图。"
+            ],
+            [
+              "Last30Days：研究质量对照（30 分钟）。选择一个近期 AI 产品话题，比较 Last30Days 与普通搜索型 Agent 的来源覆盖、时间准确性、事实错误和信息增量。产出：信息研究工具对比记录。"
+            ]
+          ],
+          "layout": "checklist",
+          "type": "list"
+        }
+      ],
+      "title": "09 / 本周探索清单"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "本期最值得花时间的项目是 **LearnHarness**。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "此前我们关注过不少 AI Tutor，但许多产品的核心仍是资料问答、内容生成和学习资源整合。LearnHarness 更明确地将学习者当前理解的边界作为教学起点，并尝试让推理过程参与后续教学决策。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "对于正在研究学习诊断、ZPD、脚手架和知识掌握机制的人来说，它的教学 System Prompt、知识图谱结构以及教学与练习之间的关系，都值得安排一次源码级产品研究。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "至于其他项目，AG-UI 值得作为 AI 交互架构参考，Last30Days 值得作为日常研究工具体验，Nod 和 AutoClip 则凭借自身的产品价值入选。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "OPEN SOURCE RADAR · WEEKLY 005"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "本期依据 2026 年 11 月 25 日 Weekly 镜像及公开项目仓库整理。扩展发现不计入主榜排名；未实际安装的项目不宣称已验证使用体验。版本、许可证及维护状态未充分核实的部分已明确标注。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "编辑手记"
     }
   ],
-  "scheduled_for": "2026-11-26",
-  "schema_version": 1,
-  "summary": "从公开资料中精选 6 个值得进一步了解的项目，附适用场景、限制和原始证据。",
-  "title": "开源周刊 · 2026-11-26"
+  "summary": "从 LearnHarness 的理解边界与教学路径出发，探索 AG-UI 的交互协议、Last30Days 的多来源研究，以及 Nod 和 AutoClip 的日常用途。",
+  "title": "AI 不只是回答问题，也可以组织你的学习过程"
 }

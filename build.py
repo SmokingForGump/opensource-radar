@@ -59,16 +59,21 @@ def build(root=Path(__file__).parent, out=None):
         shutil.copyfile(ASSETS / asset, out / "assets" / asset)
     def write(path, title, body, issue_id="", active="", issue_sha=""):
         p = out/path; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(layout(title, body, issue_id, active, issue_sha))
-    if issues and issues[0]["schema_version"] == 2:
-        latest = issues[0]
-        issue_file = root / "content/issues" / (latest["id"] + ".json")
-        write(Path("index.html"), latest["title"], render_report(latest), latest["id"],
-              latest["edition"], digest(issue_file.read_bytes()))
-    else:
-        content = "".join(link_issue(d) for d in issues[:4]) if issues else empty()
-        write(Path("index.html"), "发现项目，读懂价值",
-              '<section class="page-heading"><h1>最新期刊</h1></section>' + content,
-              issues[0]["id"] if issues else "")
+    # The site root always lists editions. Only issue URLs render the full reader.
+    opening = """<section class="opening">
+      <div><span class="edition">一份关于开源的独立读物</span>
+        <h1>发现项目。<br>读懂价值。</h1>
+        <p>从产品灵感到工程实践，也把目光留给日常生活。</p>
+      </div>
+      <div class="editor-note"><span class="orbit" aria-hidden="true">◎</span>
+        <h2>每周四精选<br>每两周一次深研</h2>
+        <p>原始来源、适用场景和限制，放在一起读。</p>
+      </div>
+    </section>"""
+    recent = "".join(link_issue(d) for d in issues[:4]) or empty()
+    heading = (f'<div class="section-title"><h2>最新期刊</h2>'
+               f'<a href="{BASE}/archive/">浏览全部期刊 →</a></div>')
+    write(Path("index.html"), "发现项目，读懂价值", opening + heading + recent)
     for edition, title in [("weekly", "每周精选"), ("monthly", "Monthly 深度精选"), ("archive", "全部期刊")]:
         selected=[d for d in issues if edition=="archive" or d["edition"]==edition]
         intro = "持续观察、版本变化与同类比较。" if edition=="monthly" else "值得关注的开源项目，和具体的尝试方向。"

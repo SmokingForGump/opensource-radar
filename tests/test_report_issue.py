@@ -39,6 +39,15 @@ class ReportIssueTest(unittest.TestCase):
             manifest.write_bytes(canonical({"schema_version": 1, "issue_id": doc["id"], "files": {relative: sha}}))
             build(root)
             page = (root / "dist/issues" / doc["id"] / "index.html").read_text()
+            home = (root / "dist/index.html").read_text()
+            self.assertIn('class="wordmark" href="/opensource-radar/"', page)
+            self.assertIn('class="issue-row"', home)
+            self.assertIn(f'href="/opensource-radar/issues/{doc["id"]}/">{doc["title"]}</a>', home)
+            self.assertIn('href="/opensource-radar/archive/"', home)
+            self.assertNotIn('class="reader"', home)
+            self.assertNotIn('radar-content-sha256', home)
+            self.assertNotIn('assets/reader.js', home)
+            self.assertIn('class="reader"', page)
             for text in ("编辑导语", "7,015", "值得持续追踪", "<meter", "https://githubtrending.today/weekly/", sha):
                 self.assertIn(text, page)
 

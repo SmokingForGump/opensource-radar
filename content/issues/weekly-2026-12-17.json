@@ -1,0 +1,935 @@
+{
+  "baseline_note": "第 51 周，2026 年 12 月 17 日（北京时间）。全语言 GitHub Trending Weekly 采用 12 月 16 日 15:35 的镜像读取，分语言补选来自同日公开存档。项目能力和版本依据公开仓库核对，编辑部本期未安装实测。",
+  "edition": "weekly",
+  "id": "weekly-2026-12-17",
+  "observed_at": "2026-12-16T15:35:00+08:00",
+  "scheduled_for": "2026-12-17",
+  "schema_version": 2,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "spans": [
+            "这周最值得留意的是三个教研动作：大纲能在生成课件前修改，群里的回答能拿原文逐条验收，流程能用普通文件交给下一位同事。OpenMAIC 直接面向教学，LangBot 和 icm-architect 的教研用途是我们提出的试验。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "精选仓库",
+            "全语言榜入选",
+            "分语言榜补选",
+            "试用实验"
+          ],
+          "layout": "metrics",
+          "rows": [
+            [
+              [
+                "10"
+              ],
+              [
+                "7"
+              ],
+              [
+                "3"
+              ],
+              [
+                "3"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "headers": [
+            "优先项目",
+            "能做什么",
+            "为什么先试"
+          ],
+          "layout": "picks",
+          "rows": [
+            [
+              [
+                {
+                  "label": "OpenMAIC",
+                  "url": "https://github.com/THU-MAIC/OpenMAIC"
+                }
+              ],
+              [
+                "互动微课"
+              ],
+              [
+                "在大纲阶段核对目标与题目，及早发现偏差"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "LangBot",
+                  "url": "https://github.com/langbot-app/LangBot"
+                }
+              ],
+              [
+                "资料库接入群聊"
+              ],
+              [
+                "用有答案和缺答案两类问题检查答疑"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "icm-architect",
+                  "url": "https://github.com/RinDig/icm-architect"
+                }
+              ],
+              [
+                "把流程落到文件"
+              ],
+              [
+                "用新会话检查下一步和交接材料是否清楚"
+              ]
+            ]
+          ],
+          "type": "table"
+        }
+      ],
+      "title": "编者导读"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "口径",
+            "说明"
+          ],
+          "layout": "facts",
+          "rows": [
+            [
+              [
+                "全语言采集时间"
+              ],
+              [
+                "2026-12-16 15:35（北京时间）／07:35 UTC"
+              ]
+            ],
+            [
+              [
+                "观察窗口"
+              ],
+              [
+                "GitHub Trending Weekly 在读取时显示的滚动 7 天"
+              ]
+            ],
+            [
+              [
+                "全语言样本"
+              ],
+              [
+                "快照共 17 项，正文选 7 项，图中保留原榜位"
+              ]
+            ],
+            [
+              [
+                "分语言补选"
+              ],
+              [
+                "同日 Ageshio 存档中的 TypeScript 2 项、Go 1 项。该存档未标出精确采集时刻"
+              ]
+            ],
+            [
+              [
+                "单位与边界"
+              ],
+              [
+                "新增 GitHub Star。榜位沿用页面顺序，热度仅反映关注，无法据此估计留存、使用人数或教学效果"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "points": [
+            {
+              "label": "#1 Context Mode",
+              "value": 5826
+            },
+            {
+              "label": "#4 LangBot",
+              "value": 5036
+            },
+            {
+              "label": "#5 World Monitor",
+              "value": 3337
+            },
+            {
+              "label": "#7 icm-architect",
+              "value": 3050
+            },
+            {
+              "label": "#11 Unsloth",
+              "value": 1846
+            },
+            {
+              "label": "#14 Flectar Mail",
+              "value": 1251
+            },
+            {
+              "label": "#17 Archify",
+              "value": 4680
+            }
+          ],
+          "source": {
+            "label": "GitHub Trending Weekly 时间戳镜像",
+            "url": "https://githubtrending.today/weekly/"
+          },
+          "title": "滚动 7 天新增 Star｜全语言周榜入选的 7 项",
+          "type": "chart",
+          "unit": "新增 Star"
+        },
+        {
+          "headers": [
+            "分语言补选项目（3 项）",
+            "分榜原位与周增 Star"
+          ],
+          "layout": "facts",
+          "rows": [
+            [
+              [
+                {
+                  "label": "OpenMAIC",
+                  "url": "https://github.com/THU-MAIC/OpenMAIC"
+                }
+              ],
+              [
+                "TypeScript 第 8 位，+1,287 Star"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "BookOrbit",
+                  "url": "https://github.com/bookorbit/bookorbit"
+                }
+              ],
+              [
+                "TypeScript 第 6 位，+934 Star"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Gopeed",
+                  "url": "https://github.com/GopeedLab/gopeed"
+                }
+              ],
+              [
+                "Go 第 2 位，+727 Star"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "图注 · 直接访问 GitHub 周榜时返回旧缓存。全语言榜位和周增星已与 Ageshio 同日存档交叉核对，两个站点的总 Star 取数时点可能不同，因此图中只用一致的周增星。分榜名次各自有效。 ",
+            {
+              "label": "GitHub 官方周榜",
+              "url": "https://github.com/trending?since=weekly"
+            },
+            " · ",
+            {
+              "label": "12 月 16 日周榜存档",
+              "url": "https://ageshio.dev/archive/2026-12-16/#weekly"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "本周榜单快照"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "OpenMAIC｜先审大纲，再生成互动课堂"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "清华 THU-MAIC 的课程生成项目。教师提交主题或参考资料，系统先生成可编辑大纲，再把大纲条目转为幻灯片、测验、交互模拟或项目式学习活动。项目文档描述了 AI 教师、同学角色、白板与实时讨论，也提供离线 HTML 导出。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 4 日的 v1.6.1 更新加入工作台附件缩略图、上下文到达上限后的新会话恢复，以及视频选项校验。仓库标注 MIT。自托管难度中高，需长期运行的 Node.js 服务与 PostgreSQL，可采用 Docker 部署，并配置生成所需的模型。课堂问答用到支持工具调用的模型。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "适合要快速搭建微课并愿意逐题复核的教师和教研员。编辑建议先核对例题、答案与反馈，再安排学生试用。导出成 PPTX 时，测验和交互场景可以通过占位页跳回在线课堂。需要脱离网络使用时，应单独检查离线 HTML 的播放和题目交互。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "仓库文档描述的课程生成",
+            "建议加入的人工检查"
+          ],
+          "layout": "flow",
+          "rows": [
+            [
+              [
+                "提交一个主题或参考材料"
+              ],
+              [
+                "列出一个学习目标和三条必教事实"
+              ]
+            ],
+            [
+              [
+                "生成并编辑课程大纲"
+              ],
+              [
+                "删去来源不明的解释，核对题目覆盖的目标"
+              ]
+            ],
+            [
+              [
+                "把大纲条目生成课程场景"
+              ],
+              [
+                "逐题作答并核对反馈，记录需重做的场景"
+              ]
+            ],
+            [
+              [
+                "在课堂播放或导出"
+              ],
+              [
+                "用目标设备打开交付文件并复查互动"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "图注 · 左列依据项目 README，右列为编辑拟定的教师验收步骤。该流程为示意，课堂成效待验证。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/THU-MAIC/OpenMAIC"
+            },
+            " · ",
+            {
+              "label": "README",
+              "url": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md"
+            },
+            " · ",
+            {
+              "label": "上手文档",
+              "url": "https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx"
+            },
+            " · ",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/THU-MAIC/OpenMAIC/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "LangBot｜让资料问答进入原有群聊"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Bot 适配器把消息带到 LangBot，可选择 Chat、Agent 或 Workflow 处理器，从上传文档建立的知识库检索，再把回复送回聊天端。飞书、企业微信和 Telegram 等在 README 的官方维护清单中。不同适配器的文件、流式回复与媒体能力需要分别检查。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 15 日的 v4.12.3 新增工作流消息转换节点与统一渲染操作。仓库为 Apache-2.0。使用 Docker Compose 体验属于中等门槛，还需配置模型与一个聊天端。先测纯文本就能验证检索和答复，图片渲染可以留到下一轮。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "适合已有群聊入口、常被重复问到同一份制度或指引的小团队。教研迁移假设是用公开课程须知处理课前答疑。按原文给答案、主动暴露材料缺口和控制模型调用的数据边界，都要由试点验证。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/langbot-app/LangBot"
+            },
+            " · ",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/langbot-app/LangBot/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "icm-architect｜把教研交接写进文件夹"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "这是一个 Agent Skill，能为新流程生成目录与 Markdown 模板，也能盘点旧目录、给出迁移计划并在获准后迁移。入口文件引导 Agent 找到相应材料，编号目录表达先后步骤，Markdown 保存状态，步骤结束处可插入人工或脚本检查。项目还提供可选的 Python 校验脚本。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "仓库为 MIT，GitHub Releases 未见发布。8 月 25 日的公开提交记录包含重构流程调整，试用可固定在该提交。尝试门槛低，准备兼容 Skill 的 Agent 和一份可丢弃的目录副本即可。遇到非标准链接、多人同时编辑或交接权限时，需要团队自己的规则。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "适合反复交接备课、审题或资料整理的小组。可以让两个全新会话依同一入口接手一份公开教案，检查它们能否独立找到上轮意见、下一步和验收人。它的仓库提供流程搭建方法，教学工作量能降低多少仍待验证。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/RinDig/icm-architect"
+            },
+            " · ",
+            {
+              "label": "发布页",
+              "url": "https://github.com/RinDig/icm-architect/releases"
+            },
+            " · ",
+            {
+              "label": "8 月公开提交",
+              "url": "https://github.com/RinDig/icm-architect/commit/e16cafe6a664dcf6d787a726b452adba77d913f4"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "BookOrbit｜把书、听书进度和笔记放回自己的书库"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "自托管书库，可在网页阅读电子书、PDF 和漫画，管理有声书、摘录、笔记及进度。12 月 16 日发布的 v3.13.0 宣布官方 Android 应用上线，并加入按期管理杂志和重做阅读面板。Android 应用向自建服务器取书，项目说明支持离线阅读后同步进度。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "服务器仓库为 AGPL-3.0。Docker Compose、PostgreSQL 和本地持久化使部署门槛为中等。项目建议数据库留在本地磁盘，若书库挂在 SMB 或 NFS 则按只读方式配置。适合有存量电子书、有声书并会管理备份的读者。读书会可以用公版书试读，先验证跨设备进度和摘录是否满足成员需要。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/bookorbit/bookorbit"
+            },
+            " · ",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/bookorbit/bookorbit/releases"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "教育、学习与知识创新"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "Context Mode｜把长工具输出改成按需查询"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Agent 执行的长日志或查询结果可进入本地 SQLite 全文索引，再按查询返回匹配片段。客户端通过钩子、MCP 或插件接入，具体安装路径随宿主而异。12 月 16 日的 v2.2.21 修订了大块工具输出分段入库和宿主诊断。适合经常处理 CI 输出、长 JSON 或大量搜索结果的工程团队。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "接入门槛中等，需在目标客户端确认钩子和索引生效。试用时可记录返回字节数与关键错误的命中率，也留意本地索引保留了哪些输出。仓库采用 Elastic License 2.0，属于源码可见许可，提供托管或管理服务等用途有限制。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/mksglu/context-mode"
+            },
+            " · ",
+            {
+              "label": "仓库许可说明",
+              "url": "https://github.com/mksglu/context-mode#license"
+            },
+            " · ",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/mksglu/context-mode/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Archify｜把源码依赖留成可追踪的图"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Archify 提供交互图、架构诊断和 PR 走读。项目文档称诊断可从仓库识别模块耦合、依赖环和复杂度热点，并给节点关联源码；也可先打开仓库内置离线示例。验证器能报告图源与布局问题，业务因果和运行影响仍需回源码及测试证据确认。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 6 日的稳定版 v3.3.5 可见。当前仓库以 Apache-2.0 发布，并保留历史 MIT 授权。看示例门槛低，分析自己的代码需要安装 Skill 并检查文档列出的语言范围。适合接手陌生服务、需要把依赖解释留给同事的工程师。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/tt-a1i/archify"
+            },
+            " · ",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/tt-a1i/archify/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Unsloth｜在桌面串起模型试跑与数据准备"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Unsloth 提供本地模型运行、训练及数据准备工具。Studio 的 Data Recipes 可从 PDF、CSV 和 DOCX 等材料构建数据集。12 月 15 日的 v0.1.935-beta 发布说明列出新增可复用助手、重做编辑菜单，以及对一款 DeepSeek Flash 模型的新推理支持。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "核心包为 Apache-2.0，Studio 界面为 AGPL-3.0。小模型起步门槛中等，训练或大模型推理还取决于内存、存储、模型格式和硬件后端。适合想在相同模型和参数下对比本地推理的工程师。试配时可先跑同一组短提示，记录首字延迟、内存峰值与输出质量。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/unslothai/unsloth"
+            },
+            " · ",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/unslothai/unsloth/releases"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "AI 工程、可视化与本地模型"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "World Monitor｜在地图上追一条新闻的来源"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "仪表板聚合地缘、能源、气候、航运及新闻等来源，提供站点、桌面端和自托管路径。可从一个地图标记追到对应来源，再核对时间与地点。12 月 7 日的桌面 v2.11.11 有公开发布记录；仓库代码为 AGPL-3.0，数据源各自有许可与访问条件。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "浏览公开页面门槛低，自托管全栈门槛较高，涉及 Docker、Redis 和不同上游的数据覆盖。适合喜欢按地图看新闻、会做溯源对读的人。不同地区的数据覆盖和更新时间会影响地图观感，看到的密度也会受数据源影响。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/koala73/worldmonitor"
+            },
+            " · ",
+            {
+              "label": "自托管文档",
+              "url": "https://github.com/koala73/worldmonitor/blob/main/SELF_HOSTING.md"
+            },
+            " · ",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/koala73/worldmonitor/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Flectar Mail｜用一个预览版观察原生邮件体验"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Flectar Mail 用 Rust 构建邮件客户端，整合邮件、日历和联系人，文档列出 IMAP、JMAP、CalDAV 等协议。它通过 Blitz 渲染邮件 HTML。项目明确提示，复杂 HTML 与 CSS 的呈现仍属实验性。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "可核实的 GitHub 发布为 12 月 3 日的 v0.1.0-beta.1，仓库为 AGPL-3.0。下载桌面预览版门槛低，接入账户属中等门槛，可能涉及身份提供商配置或组织审批。适合愿意用测试邮箱分别检查纯文本、复杂排版和附件的人。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/flectar/mail"
+            },
+            " · ",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/flectar/mail/releases"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Gopeed｜把一批资料下载成可恢复的任务"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Gopeed 用 Go 做下载核心、Flutter 做界面，处理 HTTP、BitTorrent 等任务，支持暂停恢复、批处理和分类。11 月 25 日的 v2.0.0 补上 FTP 和 HLS 下载，加入多窗口与任务分组。仓库为 GPL-3.0。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "桌面安装门槛低，自托管 Web 版需要准备存储和部署环境。适合定期下载公开数据集或公版媒体的读者。恢复和并行下载效果取决于来源服务器与协议。可以用允许下载的公开文件测一次中断恢复，完成后对照上游校验值。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "来源 · ",
+            {
+              "label": "原始仓库",
+              "url": "https://github.com/GopeedLab/gopeed"
+            },
+            " · ",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/GopeedLab/gopeed/releases"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "数字生活与趣味发现"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "项目",
+            "用途",
+            "上手门槛",
+            "第一个判断"
+          ],
+          "layout": "decision",
+          "rows": [
+            [
+              [
+                {
+                  "label": "OpenMAIC",
+                  "url": "https://github.com/THU-MAIC/OpenMAIC"
+                }
+              ],
+              [
+                "互动教学"
+              ],
+              [
+                "中高 · 服务、数据库和模型"
+              ],
+              [
+                "能否在大纲环节改掉错误"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "LangBot",
+                  "url": "https://github.com/langbot-app/LangBot"
+                }
+              ],
+              [
+                "群内答疑"
+              ],
+              [
+                "中 · 容器、模型和聊天端"
+              ],
+              [
+                "遇到资料空白时会怎么答"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "icm-architect",
+                  "url": "https://github.com/RinDig/icm-architect"
+                }
+              ],
+              [
+                "流程交接"
+              ],
+              [
+                "低 · 兼容 Agent 和目录副本"
+              ],
+              [
+                "新会话能否找到待办和验收材料"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "BookOrbit",
+                  "url": "https://github.com/bookorbit/bookorbit"
+                }
+              ],
+              [
+                "阅读与摘录"
+              ],
+              [
+                "中 · 自建书库和持久化"
+              ],
+              [
+                "换设备后进度是否一致"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Context Mode",
+                  "url": "https://github.com/mksglu/context-mode"
+                }
+              ],
+              [
+                "长日志检索"
+              ],
+              [
+                "中 · 配置并核对宿主接入"
+              ],
+              [
+                "关键报错能否可靠命中"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Archify",
+                  "url": "https://github.com/tt-a1i/archify"
+                }
+              ],
+              [
+                "源码可视化"
+              ],
+              [
+                "低 · 先开自带示例"
+              ],
+              [
+                "依赖边能否回指到源码"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Unsloth",
+                  "url": "https://github.com/unslothai/unsloth"
+                }
+              ],
+              [
+                "本地模型"
+              ],
+              [
+                "中 · 按设备先选小模型"
+              ],
+              [
+                "时延和内存是否可接受"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "World Monitor",
+                  "url": "https://github.com/koala73/worldmonitor"
+                }
+              ],
+              [
+                "新闻地理浏览"
+              ],
+              [
+                "低 · 先看公开页面"
+              ],
+              [
+                "能否在两跳内定位原始出处"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Flectar Mail",
+                  "url": "https://github.com/flectar/mail"
+                }
+              ],
+              [
+                "原生邮件"
+              ],
+              [
+                "中 · 准备兼容的测试账户"
+              ],
+              [
+                "复杂邮件是否可读"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Gopeed",
+                  "url": "https://github.com/GopeedLab/gopeed"
+                }
+              ],
+              [
+                "下载管理"
+              ],
+              [
+                "低 · 桌面安装"
+              ],
+              [
+                "恢复后文件校验值是否一致"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "callout",
+          "spans": [
+            "与上期留档对照，本期没有重复介绍 Hindsight、Orca 和 Magnitude。OpenMAIC 与 LangBot 值得继续跟踪，但前者要看教师复核负担，后者要看资料缺口能否被暴露。上榜本身无法回答这两个问题。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "十个项目怎么选"
+    },
+    {
+      "blocks": [
+        {
+          "layout": "caption",
+          "spans": [
+            "以下为试验设计，耗时是单人操作估计。前两项以测试环境和模型已可用为前提，首次部署另计。每项都用公开或自编材料。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "label": "OpenMAIC",
+                "url": "https://github.com/THU-MAIC/OpenMAIC"
+              },
+              " · 35–45 分钟 · 检查生成微课能否逐题审阅。用一页自编的抽样偏差讲义，写下一个学习目标和三条事实。先编辑大纲，再生成两页讲解与两道题，把每题答案和反馈与讲义对照，随后试播一份离线 HTML。记录事实错误、答案歧义与播放差异，产出一份逐题验收表。"
+            ],
+            [
+              {
+                "label": "LangBot",
+                "url": "https://github.com/langbot-app/LangBot"
+              },
+              " · 30–40 分钟 · 检查群答疑是否守住材料边界。把两页公开课程须知导入知识库，用测试群提六题，涵盖三题可直接查证、一题涉及版本冲突、两题材料无答案。固定模型，在提示中要求给出文档标题与原句。记录答对、引错和应拒答却作答的题目，产出六行对照表。"
+            ],
+            [
+              {
+                "label": "icm-architect",
+                "url": "https://github.com/RinDig/icm-architect"
+              },
+              " · 25–35 分钟 · 测试公开教案的跨会话交接。用副本搭出备课、复核和交付三步，在复核阶段有意留一个缺件和一条明确验收规则。让两个全新会话分别从入口文件开始，记录各自找到的材料、下一步、阻塞原因和首次定位耗时。产出一张交接差异表。"
+            ]
+          ],
+          "layout": "checklist",
+          "type": "list"
+        }
+      ],
+      "title": "按顺序做三个试用实验"
+    }
+  ],
+  "summary": "本期精选 10 个仓库。先用 OpenMAIC 审一堂互动课，再用 LangBot 检查群内答疑能否回到原文，最后用 icm-architect 测试教研流程能否交接。另有自托管书库、代码依赖图、长日志检索、本地模型工具、全球事件仪表板，以及邮件和下载工具。",
+  "title": "OpenSource Radar 周刊｜从备课、答疑到教研交接"
+}

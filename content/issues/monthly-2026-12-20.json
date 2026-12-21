@@ -1,0 +1,777 @@
+{
+  "baseline_note": "2026 年 12 月 20 日 · Monthly 深研。Monthly 指 GitHub Trending 月榜，观察窗口约 30 天。本期采用 12 月 19 日快照，版本按各自发布记录核对。本文查阅了源码、仓库说明和发行记录，未运行项目。采用成本为编辑估计，教学设计及实验结果均待验证。",
+  "edition": "monthly",
+  "id": "monthly-2026-12-20",
+  "observed_at": "2026-12-19T15:23:00+08:00",
+  "scheduled_for": "2026-12-20",
+  "schema_version": 2,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "spans": [
+            "一段问答里，学生的问题占了整页，老师的回答只有最后一行。截掉这一行，训练程序还能学到怎样回答吗？再看一份教研简报，三条链接如果都指向同一段演示，能算几份独立证据？这两个问题都可以从原始材料查起。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "月榜精选",
+            "深读项目",
+            "近 30 天日榜出现至少 14 天",
+            "试用实验"
+          ],
+          "layout": "metrics",
+          "rows": [
+            [
+              [
+                "7"
+              ],
+              [
+                "2"
+              ],
+              [
+                "5"
+              ],
+              [
+                "3"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "headers": [
+            "优先体验",
+            "切入点",
+            "先看什么"
+          ],
+          "layout": "picks",
+          "rows": [
+            [
+              [
+                {
+                  "label": "MiniMind",
+                  "url": "https://github.com/jingyaogong/minimind"
+                }
+              ],
+              [
+                "一条问答"
+              ],
+              [
+                "核对哪些词元参与训练，长问题会挤掉多少回答"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Last30Days",
+                  "url": "https://github.com/mvanhorn/last30days-skill"
+                }
+              ],
+              [
+                "一条教研说法"
+              ],
+              [
+                "沿引用找出最早可查的原文，标记重复转述"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "ffmpeg-skill",
+                  "url": "https://github.com/kajisho5/ffmpeg-skill"
+                }
+              ],
+              [
+                "一段自录视频"
+              ],
+              [
+                "对照字幕时间和实际发声，检查剪切有没有吞字"
+              ]
+            ]
+          ],
+          "type": "table"
+        }
+      ],
+      "title": "编者导读"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "口径",
+            "说明"
+          ],
+          "layout": "facts",
+          "rows": [
+            [
+              [
+                "采集时刻"
+              ],
+              [
+                "2026-12-19 15:23 北京时间（07:23 UTC）"
+              ]
+            ],
+            [
+              [
+                "榜单范围"
+              ],
+              [
+                "全语言 ",
+                {
+                  "label": "GitHub Trending Monthly",
+                  "url": "https://github.com/trending?since=monthly"
+                },
+                " 共 18 项，选取其中 7 项，按原榜位作图。"
+              ]
+            ],
+            [
+              [
+                "增星窗口"
+              ],
+              [
+                "GitHub 页面标注的约 30 天新增 Star，滚动计算。"
+              ]
+            ],
+            [
+              [
+                "日榜出现天数"
+              ],
+              [
+                "镜像在截至采集时的 30 天内，按自己的日榜存档计数。天数可以间断，0 表示存档中未见。"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "points": [
+            {
+              "label": "第 4 位 · Last30Days",
+              "value": 16343
+            },
+            {
+              "label": "第 5 位 · CLI-Anything",
+              "value": 15466
+            },
+            {
+              "label": "第 6 位 · Stitch Skills",
+              "value": 8274
+            },
+            {
+              "label": "第 13 位 · Superpowers",
+              "value": 23336
+            },
+            {
+              "label": "第 14 位 · MiniMind",
+              "value": 11298
+            },
+            {
+              "label": "第 17 位 · Ladybird",
+              "value": 5331
+            },
+            {
+              "label": "第 18 位 · ffmpeg-skill",
+              "value": 9776
+            }
+          ],
+          "source": {
+            "label": "GitHub Trending Monthly 时间戳镜像",
+            "url": "https://githubtrending.today/monthly/"
+          },
+          "title": "全语言月榜入选 7 项｜约 30 天新增 Star",
+          "type": "chart",
+          "unit": "新增 Star"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "图注 · 官网直读返回旧缓存，榜位及增星采用同一时刻的镜像记录。链接会随榜单更新。榜位沿用 GitHub 的顺序，增星数与出现天数都无法说明用户留存或教学成效。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "在这 7 项中，Superpowers 在日榜出现 18 天，Last30Days、CLI-Anything、Stitch Skills 和 MiniMind 各 14 天。Ladybird 和 ffmpeg-skill 均为 0 天。其中 ffmpeg-skill 的月增星仍超过 Stitch Skills，只看日榜会错过这款剪辑工具。",
+            {
+              "label": "GitHub Trending Monthly 时间戳镜像",
+              "url": "https://githubtrending.today/monthly/"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "月榜快照与持续关注"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "MiniMind 如何处理问题和回答"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "MiniMind 把分词、预训练、监督微调和推理脚本放在同一仓库。项目在 2026 年 4 月 1 日列出了约 6400 万参数的稠密模型 minimind-3，也提供混合专家版本。本期只看稠密模型的入门路径。仓库代码采用 Apache-2.0。",
+            {
+              "label": "模型列表与更新记录",
+              "url": "https://github.com/jingyaogong/minimind"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "预训练数据",
+            "监督微调数据"
+          ],
+          "layout": "compare",
+          "rows": [
+            [
+              [
+                "读取一段连续文本"
+              ],
+              [
+                "把多轮问答按角色排成对话"
+              ]
+            ],
+            [
+              [
+                "保留首尾标记的空间，再截短正文"
+              ],
+              [
+                "先套用对话模板，再按最大长度截断"
+              ]
+            ],
+            [
+              [
+                "复制输入作为标签，把填充位置标成忽略"
+              ],
+              [
+                "先把全部标签标成忽略，再恢复助手回答及结束标记对应的标签"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "图解依据 ",
+            {
+              "label": "数据集实现",
+              "url": "https://github.com/jingyaogong/minimind/blob/master/dataset/lm_dataset.py"
+            },
+            " 中的两类样本处理逻辑。标签决定哪些位置提供训练目标。图中省略了模型内部的预测位置偏移。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "callout",
+          "spans": [
+            "编辑推演｜假设一条样本只有一轮问答，问题太长，截断后连助手的起始标记也没留下。这时程序找不到可恢复的回答标签。即使输入看起来满满当当，这条样本也没有提供回答目标。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "这给了老师一道可以当场核对的题。把“为什么冰会浮在水面上？”放在长短不同的材料后面，固定答案，让学生先标出问题、回答和填充区，再数留下多少回答词元。问题仍然给模型提供上下文，训练时却可以只要求模型预测回答。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "如果课上只需演示模型作答，加载现有权重更省准备时间。要解释训练过程，就把课时留给核对标签。完整复训还要准备数据、算力和匹配的分词器。仓库给出了多代配置与评估入口，复现时应记录所用版本，单凭一次流畅的回答很难判断训练数据是否合格。",
+            {
+              "label": "推理脚本",
+              "url": "https://github.com/jingyaogong/minimind/blob/master/eval_llm.py"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "深读一｜把训练目标画在一条问答上"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "Last30Days 如何把讨论变成可追溯的资料"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "12 月 10 日周刊追踪过它的周榜变化。此后发布的 v5.1.0 新增了四个可选的中文内容来源，包括哔哩哔哩、抖音、微博和知乎。发行说明还写明，抖音使用搜索引擎发现视频，历史查询会跳过日期不明的视频。做中文教研时，资料缺口可能来自这一道筛选。",
+            {
+              "label": "v5.1.0",
+              "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.0"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "项目说明称，工具会扩展查询、并行检索，参考相关性、新鲜度和互动量给结果排序，再合并同一事件并附上出处。默认每次生成 Markdown 快照，可选用 SQLite 积累记录，也能离线搜索已保存的简报。仓库采用 MIT 许可。",
+            {
+              "label": "检索与资料库说明",
+              "url": "https://github.com/mvanhorn/last30days-skill"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "工具提供的整理流程",
+            "教研人员增加的核验步骤"
+          ],
+          "layout": "flow",
+          "rows": [
+            [
+              [
+                "按主题搜索，选择可用来源"
+              ],
+              [
+                "写明检索日期、关键词和实际返回内容的平台"
+              ]
+            ],
+            [
+              [
+                "合并讨论并生成带引用的简报"
+              ],
+              [
+                "回到原文，给同一首发的转载标上同一个编号"
+              ]
+            ],
+            [
+              [
+                "保存简报，按主题找回旧记录"
+              ],
+              [
+                "并排保留原判断、反例和修订日期"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "左栏据项目说明简化，右栏为编辑设计。独立来源判定与修订记录由使用者完成。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "例如，三位作者都转发了同一节公开课的片段，只有一位附上完整录像。用录像可以核实老师是否给过提示。若想知道提示是否改善了学生理解，还得找学生前后作答或其他能回答这个问题的材料。这一步决定了简报中的哪一句可以写进教案。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "与手工收藏相比，重复调研最能用上它的离线索引。代价是持续核查平台覆盖、日期与转述关系。部分数据源需要单独授权或付费，团队还得记录每次启用了哪些来源。若任务只是核对一份已知教材的原话，直接查教材更快。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "深读二｜知识管理专题"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "CLI-Anything｜把书目整理交给批处理"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "项目提供现成的命令行工具目录，也能分析软件源码，生成命令、测试和用法说明。5 月的仓库记录显示，Calibre 适配已合入，可检索书库、处理元数据、转换和导出。主仓库采用 Apache-2.0，6 月发布了 v0.4.0。",
+            {
+              "label": "仓库与合入记录",
+              "url": "https://github.com/HKUDS/CLI-Anything"
+            },
+            " · ",
+            {
+              "label": "v0.4.0",
+              "url": "https://github.com/HKUDS/CLI-Anything/releases/tag/v0.4.0"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "对于每学期都要整理同一套书目的资料员，值得试的是让相同的筛选条件反复执行。相关命令仍依赖实际软件。先用副本检查同名不同版的书是否保留了作者、版次和标识符。偶尔改两条书目，图形界面更省事。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Superpowers｜小改动需要几轮确认"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "这套 MIT 许可的开发技能把需求讨论、计划、测试和审阅串起来。12 月的 v7.1.0 给小改动缩短了讨论流程，能在一条消息里讲清的修复可以直接确认。项目也为多个编程助手提供安装方式。",
+            {
+              "label": "工作流程",
+              "url": "https://github.com/obra/superpowers"
+            },
+            " · ",
+            {
+              "label": "v7.1.0",
+              "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "已有代码评审制度的团队可以用一次漏判空输入的修复做对照。观察它能否在修改前给出会失败的用例，再记录审阅轮次。如果团队本就执行相同步骤，重复确认会占用开发时间。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Stitch Skills｜从已有页面提取设计资料"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "v1.0 发行记录列出了静态页面提取、设计说明提取和上传等技能。仓库说明把这些步骤串成从代码回到设计稿的流程，要求连接 Stitch MCP 服务并完成认证。代码许可为 Apache-2.0。",
+            {
+              "label": "依赖与安装说明",
+              "url": "https://github.com/google-labs-code/stitch-skills"
+            },
+            " · ",
+            {
+              "label": "v1.0",
+              "url": "https://github.com/google-labs-code/stitch-skills/releases/tag/v1.0"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "设计师接手旧产品时，可以先核对提取结果有没有保留字号、颜色和间距。静态页面只呈现当时可见的状态，加载失败、空列表与操作反馈还得单独准备样例。已有完整组件规范的团队，直接复用规范通常更省维护。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "书库、开发与设计交接"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "ffmpeg-skill｜给旅行视频做一条竖版短片"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "项目用一组有明确参数的工具调用本地 FFmpeg 和 ffprobe，先读素材信息，再裁剪、调整画幅并检查输出。代码采用 MIT 许可。12 月的 v4.40.43 修订了部分 JSON 文件保存非 ASCII 名称的方式，便于核对中文文件名。",
+            {
+              "label": "工具与安装说明",
+              "url": "https://github.com/kajisho5/ffmpeg-skill"
+            },
+            " · ",
+            {
+              "label": "v4.40.43",
+              "url": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.40.43"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "能否把字幕压进画面取决于本机组件，语音转写还要另装识别引擎。对常剪同一规格视频的人，重复使用一套参数很方便。碰到镜头里的人物来回移动，仍要逐段检查竖屏裁切，有时手动调取景框更快。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Ladybird｜用另一套引擎逛熟悉的网站"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Ladybird 独立开发浏览器引擎，仓库标注 BSD-2-Clause。项目为 Linux 和 macOS 提供 Alpha 下载。12 月发布的 2026.51.1 修复了多处崩溃，包括为辅助技术准备页面时可能出现的标签页崩溃。",
+            {
+              "label": "项目与试用说明",
+              "url": "https://github.com/LadybirdBrowser/ladybird"
+            },
+            " · ",
+            {
+              "label": "2026.51.1",
+              "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.1"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "找一篇带脚注和长表格的公开文章，分别在常用浏览器与 Ladybird 中放大文字、跳转脚注，再返回原位。行宽和滚动位置的差异很容易观察。项目仍提示部分网站无法使用，也可能崩溃，更适合爱好者做兼容性观察。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "数字生活与趣味发现"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "项目",
+            "用途",
+            "上手门槛",
+            "后续成本",
+            "验收重点"
+          ],
+          "layout": "decision",
+          "rows": [
+            [
+              [
+                {
+                  "label": "MiniMind",
+                  "url": "https://github.com/jingyaogong/minimind"
+                }
+              ],
+              [
+                "训练教学"
+              ],
+              [
+                "中｜读样本"
+              ],
+              [
+                "高｜复现训练"
+              ],
+              [
+                "核对答案被截断的位置"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Last30Days",
+                  "url": "https://github.com/mvanhorn/last30days-skill"
+                }
+              ],
+              [
+                "研究资料"
+              ],
+              [
+                "中｜选来源"
+              ],
+              [
+                "持续复核原文"
+              ],
+              [
+                "分开保存首发与转述"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "CLI-Anything",
+                  "url": "https://github.com/HKUDS/CLI-Anything"
+                }
+              ],
+              [
+                "书库自动化"
+              ],
+              [
+                "中｜配置原软件"
+              ],
+              [
+                "升级后重跑样例"
+              ],
+              [
+                "批处理前比对书目字段"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Superpowers",
+                  "url": "https://github.com/obra/superpowers"
+                }
+              ],
+              [
+                "开发流程"
+              ],
+              [
+                "低｜装插件"
+              ],
+              [
+                "团队审阅时间"
+              ],
+              [
+                "用同类小改动比较返工"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Stitch Skills",
+                  "url": "https://github.com/google-labs-code/stitch-skills"
+                }
+              ],
+              [
+                "设计交接"
+              ],
+              [
+                "中｜连服务"
+              ],
+              [
+                "维护页面状态"
+              ],
+              [
+                "核对错误态和空状态"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "ffmpeg-skill",
+                  "url": "https://github.com/kajisho5/ffmpeg-skill"
+                }
+              ],
+              [
+                "个人剪辑"
+              ],
+              [
+                "中｜查组件"
+              ],
+              [
+                "抽听并复查字幕"
+              ],
+              [
+                "从一段自录视频开始"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Ladybird",
+                  "url": "https://github.com/LadybirdBrowser/ladybird"
+                }
+              ],
+              [
+                "独立浏览器"
+              ],
+              [
+                "低｜装预览版"
+              ],
+              [
+                "页面兼容性复查"
+              ],
+              [
+                "用公开网页做跨引擎对照"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "编辑估计以已有日常电脑和相应宿主软件为前提。MiniMind 的入门任务只读样本，完整训练另计。门槛反映准备工作量。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "七个项目怎么选"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "复查时间",
+            "观察对象",
+            "值得继续跟进的证据"
+          ],
+          "layout": "timeline",
+          "rows": [
+            [
+              [
+                "第一周末"
+              ],
+              [
+                "MiniMind"
+              ],
+              [
+                "分词器或模板有变动时，固定问答的有效标签范围是否改变"
+              ]
+            ],
+            [
+              [
+                "第二周末"
+              ],
+              [
+                "Last30Days"
+              ],
+              [
+                "用同一检索词再次查询，逐条区分新增原文、重复转述和失效链接"
+              ]
+            ],
+            [
+              [
+                "下一次月榜快照"
+              ],
+              [
+                "ffmpeg-skill 与 Ladybird"
+              ],
+              [
+                "对照同口径增星与日榜出现天数，另查发行记录里的字幕组件和网页兼容性变化"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "以上为后续观察计划。相邻两期的滚动月榜窗口会重叠，不能把两期增星相加。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "追踪池"
+    },
+    {
+      "blocks": [
+        {
+          "items": [
+            [
+              "MiniMind · 第一周，约 45 分钟。用同一组自拟问答做短、中、长三种材料，按照源码先套对话模板再截断。固定分词器和长度上限，标出每条样本保留的回答词元，单列结束标记。交付一张标注表，找出回答完全消失的样例。"
+            ],
+            [
+              "Last30Days · 第一周和第二周各 30 分钟。围绕“课堂提问后应等待多久”检索两次，保持关键词和来源设置一致。每次取前 5 条结果，不足 5 条按实际记录。逐项回查首发、日期与原文支持的说法，合并同源转载。交付一份有修订记录的证据表，注明哪些说法仍缺课堂数据。"
+            ],
+            [
+              "ffmpeg-skill · 第二周，约 40 分钟。用一段自录横屏视频和已有字幕，先检查滤镜，再分别做竖屏裁切版和留边版。对照开头、中间和结尾三处发声，记录字幕偏移、吞字和主体出框。交付两版短片和一张取舍清单。"
+            ]
+          ],
+          "layout": "checklist",
+          "type": "list"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "耗时为环境准备完成后的估计。三个实验分别验收训练标签、引用质量和成片质量。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "试用计划｜用 14 天做三个实验"
+    }
+  ],
+  "summary": "从 GitHub 月榜选出 7 个项目。深读 MiniMind 如何标出回答里的训练目标，以及 Last30Days 如何把多处讨论合成一份简报。另看书库管理、开发与设计交接、视频剪辑和独立浏览器。",
+  "title": "OpenSource Radar Monthly 深研｜模型学到了哪一句，资料又来自哪里？"
+}

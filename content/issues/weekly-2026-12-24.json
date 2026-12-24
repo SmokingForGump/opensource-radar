@@ -1,0 +1,948 @@
+{
+  "baseline_note": "全语言热度采用北京时间 12 月 23 日 15:43 的 GitHub Trending Weekly 镜像，语言分榜采用 12 月 23 日归档。正文依据公开仓库和发布记录，项目机制与功能为文档核查，门槛为编辑估计，三个实验尚未执行。",
+  "edition": "weekly",
+  "id": "weekly-2026-12-24",
+  "observed_at": "2026-12-23T15:43:00+08:00",
+  "scheduled_for": "2026-12-24",
+  "schema_version": 2,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "headers": [
+            "精选项目",
+            "全语言周榜",
+            "语言分榜",
+            "教育专题"
+          ],
+          "layout": "metrics",
+          "rows": [
+            [
+              [
+                "10"
+              ],
+              [
+                "5"
+              ],
+              [
+                "2"
+              ],
+              [
+                "3"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "callout",
+          "spans": [
+            "三个教育项目给出的反馈各有用途。BreadPilot 帮初学者追查电路错误，Game-Anything 让策略改变可见的游戏结果，LearnHarness 用作答推进下一段自学计划。试用时可以分别看懂一次报错、解释一次结果、独立解一道新题。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "项目",
+            "用途",
+            "先试什么"
+          ],
+          "layout": "picks",
+          "rows": [
+            [
+              [
+                {
+                  "label": "BreadPilot",
+                  "url": "https://github.com/Prestical/BreadPilot"
+                }
+              ],
+              [
+                "电子实验"
+              ],
+              [
+                "用 3D 电路复现一次典型接线错误"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Game-Anything",
+                  "url": "https://github.com/HKUDS/Game-Anything"
+                }
+              ],
+              [
+                "游戏化学习"
+              ],
+              [
+                "用两类输入比较排序策略"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "LearnHarness",
+                  "url": "https://github.com/amosblomqvist/learnharness"
+                }
+              ],
+              [
+                "个性化自学"
+              ],
+              [
+                "用自写的新题检验迁移"
+              ]
+            ]
+          ],
+          "type": "table"
+        }
+      ],
+      "title": "编者导读"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "字段",
+            "口径"
+          ],
+          "layout": "facts",
+          "rows": [
+            [
+              [
+                "主榜快照"
+              ],
+              [
+                "北京时间 2026-12-23 15:43（07:43 UTC）。",
+                {
+                  "label": "githubtrending.today 周榜镜像",
+                  "url": "https://githubtrending.today/weekly/"
+                },
+                "。"
+              ]
+            ],
+            [
+              [
+                "统计窗口"
+              ],
+              [
+                "快照采集前滚动 7 天，单位为榜单展示的新增 Star。",
+                {
+                  "label": "GitHub Trending Weekly",
+                  "url": "https://github.com/trending?since=weekly"
+                },
+                "。"
+              ]
+            ],
+            [
+              [
+                "主榜范围"
+              ],
+              [
+                "镜像共收录 16 项，全语言主榜图选其中 5 项并按原榜位排列。官方页可读版本较旧，本期数字采用同一份带时标镜像。"
+              ]
+            ],
+            [
+              [
+                "语言分榜"
+              ],
+              [
+                {
+                  "label": "Ageshio 12 月 23 日周榜存档",
+                  "url": "https://ageshio.dev/archive/2026-12-23/#weekly"
+                },
+                "。图中各取 Rust 与 TypeScript 榜一项，采集时分未核实，名次只对应各语言榜。"
+              ]
+            ],
+            [
+              [
+                "教育专题"
+              ],
+              [
+                "三项均来自补充检索，以可核查的学习功能和版本变化入选。"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "points": [
+            {
+              "label": "#1 Cinetic",
+              "value": 8028
+            },
+            {
+              "label": "#5 3FS",
+              "value": 1383
+            },
+            {
+              "label": "#7 Argus",
+              "value": 11708
+            },
+            {
+              "label": "#8 Gemini API Skills",
+              "value": 2379
+            },
+            {
+              "label": "#10 Anarlog",
+              "value": 2823
+            }
+          ],
+          "source": {
+            "label": "githubtrending.today 周榜镜像",
+            "url": "https://githubtrending.today/weekly/"
+          },
+          "title": "滚动七天新增 Star｜全语言周榜入选的 5 项",
+          "type": "chart",
+          "unit": "新增 Star"
+        },
+        {
+          "points": [
+            {
+              "label": "Rust #10 Open Ontologies",
+              "value": 290
+            },
+            {
+              "label": "TypeScript #14 Immich",
+              "value": 2114
+            }
+          ],
+          "source": {
+            "label": "Ageshio 12 月 23 日周榜存档",
+            "url": "https://ageshio.dev/archive/2026-12-23/#weekly"
+          },
+          "title": "滚动七天新增 Star｜Rust 与 TypeScript 周榜各 1 项",
+          "type": "chart",
+          "unit": "新增 Star"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "两张图使用各自的快照。Star 反映关注度，采用情况、运行表现及教学效果需用其他证据评估。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "榜单快照"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "BreadPilot",
+              "url": "https://github.com/Prestical/BreadPilot"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "BreadPilot 是面向电子入门者的 3D 实验桌。Learn 提供讲解和练习，Playground 可手动接线和运行程序。Build 从自然语言需求生成接线计划和程序，由独立的电路与代码检查器检查，再用板卡对应的运行环境模拟。Pico 2 W 路径用 MicroPython，Uno R3 路径用 Arduino C++。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v0.6.1 增加四节课，并在每节课加入一份典型故障电路。可以先预测哪一处接线出错，再看能否用接线状态和运行结果解释故障。课程和手动实验可离线使用，AI 构建需另配模型。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "有 macOS、Windows 和 Linux 桌面构建，Intel Mac 构建在该发布页标为尚未测试。仿真覆盖虚拟接线和部分行为，真实板上的松线、接触抖动等需要另外检查。代码采用 Apache-2.0，课程图文采用 CC BY 4.0。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "README 与仿真边界",
+              "url": "https://github.com/Prestical/BreadPilot#what-the-checks-dont-cover"
+            },
+            "。",
+            {
+              "label": "v0.6.1 发布说明",
+              "url": "https://github.com/Prestical/BreadPilot/releases/tag/v0.6.1"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Game-Anything",
+              "url": "https://github.com/HKUDS/Game-Anything"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Game-Anything 有可直接玩的 GameHub，也有由编码助手驱动的游戏制作工具。Big-O Warehouse 把输入特点和排序比较次数做成关卡变量。玩家换一种策略，就可以观察同类输入下的结果变化。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v0.1.4 带来可单独选用的游戏组件和浏览器输入重放。创作者可对同一串按键重放前后版本，比较游戏状态和报错。这个机制适合检查规则改动是否可复现，学习迁移需要另设题目观察。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "玩现成关卡的门槛低。制作需要 Node.js 20.10 或以上、npm、编码助手和浏览器依赖。独立 AI 试玩还需要配置模型和预算。仓库为 MIT，随附组件另见第三方声明。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "README 与现成关卡",
+              "url": "https://github.com/HKUDS/Game-Anything/blob/main/README.md"
+            },
+            "。",
+            {
+              "label": "v0.1.4 发布说明",
+              "url": "https://github.com/HKUDS/Game-Anything/releases/tag/v0.1.4"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "LearnHarness",
+              "url": "https://github.com/amosblomqvist/learnharness"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "LearnHarness 是面向自学者的桌面辅导工具。它先问已有理解和推理过程，再生成先修关系图，按作答调整讲解。跨会话图保存命题、推理链及来源会话，可为后续讲解和单独练习提供材料。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v0.9.3 的更新集中在对话记录的排版和展开交互。学习机制的依据来自仓库说明，版本更新本身只支持界面变化。试用时可检查模型是否用错答修订教学计划，以及新题是否真的要求同一个概念。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "AGPL-3.0。首试门槛中等，需选定模型。可接自有服务、支持的订阅或自建兼容端点。学习记录在本地保存，启用外部模型、搜索或听写时，相关输入可送给所配置的服务。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "模型配置与数据流向",
+              "url": "https://github.com/amosblomqvist/learnharness/blob/main/docs/getting-started.md"
+            },
+            "。",
+            {
+              "label": "v0.9.3 发布说明",
+              "url": "https://github.com/amosblomqvist/learnharness/releases/tag/v0.9.3"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "BreadPilot 仿真排错",
+            "LearnHarness 自学诊断"
+          ],
+          "layout": "flow",
+          "rows": [
+            [
+              [
+                "选一节带故障样例的课"
+              ],
+              [
+                "设一个窄目标并回答先修问题"
+              ]
+            ],
+            [
+              [
+                "预测错误位置和表现"
+              ],
+              [
+                "看自适应计划先补哪一环"
+              ]
+            ],
+            [
+              [
+                "在仿真里只改一处并观察差异"
+              ],
+              [
+                "在新一轮练习里独立完成变式"
+              ]
+            ],
+            [
+              [
+                "解释哪条接线改变了结果"
+              ],
+              [
+                "对照错因、计划节点与独立作答"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "试用流程示意，取材于两个仓库公开的课程和辅导机制。建议用独立解释或新题区分看懂界面与掌握概念。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "学习工具"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "Cinetic",
+              "url": "https://github.com/Leonxlnx/cinetic"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Cinetic 给编码助手加入动效制作流程，适合做产品发布短片、功能演示和解释性动画。工作从简报与镜头顺序进入可编辑的动画工程，最后检查文字可读性和导出。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v3.0.0 将 Studio 做成可独立安装的 Skill，文档支持接入自选渲染器，并列出轮廓转场和构图检查等工具。旧有 Remotion 工程可以继续使用 Cinetic 2 的套件。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "MIT，素材有独立授权。试用门槛中等，使用附带的本地工具需 Python 3.10 或以上及带 libx264 的 FFmpeg。交付质量仍取决于素材、选用的渲染器和人工检查。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "README 与渲染条件",
+              "url": "https://github.com/Leonxlnx/cinetic#rendering-locally"
+            },
+            "。",
+            {
+              "label": "v3.0.0 发布说明",
+              "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "3FS",
+              "url": "https://github.com/deepseek-ai/3FS"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "3FS 是 DeepSeek 面向训练和推理的分布式文件系统。它用 SSD 和 RDMA 组成共享存储，可服务训练数据的随机访问、并行检查点和推理 KV 缓存。默认展示的 vnext 分支增加纠删码和专用 KV 缓存客户端，可通过块接口直接访问存储服务。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "仓库 Releases 当前为空。12 月 23 日仍有数据放置相关 PR 在审，例如链布局校验与差异检查。这里以仓库分支和公开 PR 描述开发活跃度。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "MIT。适合维护 AI 集群存储或评估推理缓存的团队，部署门槛高。项目方给出的吞吐案例来自其生产集群，评估时需按实际节点数、网络和请求形态重新测量。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "公开 PR 列表",
+              "url": "https://github.com/deepseek-ai/3FS/pulls"
+            },
+            "。",
+            {
+              "label": "GitHub Releases",
+              "url": "https://github.com/deepseek-ai/3FS/releases"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Gemini API Skills",
+              "url": "https://github.com/google-gemini/gemini-skills"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Gemini API Skills 给写 Gemini 集成的编码助手提供 SDK 示例、结构化输出、函数调用和迁移规则。团队可用它核对 Agent 生成代码是否仍指向当前的 API 或模型。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "已核实的版本点是 12 月 18 日合入的插件 v2.16.0，更新了 Gemini Helium 相关指引和迁移参考。仓库的 GitHub Releases 页面为空。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "Apache-2.0。读文档或装入支持 Skill 的助手门槛低，发出真实请求还需模型权限及配额。示例需与项目的 SDK 版本和目标接口联调。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "v2.16.0 合并记录",
+              "url": "https://github.com/google-gemini/gemini-skills/pull/125"
+            },
+            "。",
+            {
+              "label": "迁移参考",
+              "url": "https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/references/migration.md"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Open Ontologies",
+              "url": "https://github.com/fabio-rovai/open-ontologies"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Open Ontologies 面向维护 RDF 与 OWL 知识模型的团队。它把本体变更变成可审查的计划，可先查受影响概念、约束和推断，再应用并保留回滚路径。SHACL 检查可把违反约束的位置列出来。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v2.2.0 新增可按版本引用安装本体并校验文件，同时扩展 SHACL-SPARQL 检查。发行说明仍列出会跳过的约束范围，例如更深层嵌套属性上的自定义组件。验收时应同时读取跳过项和结果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "MIT。Apple Silicon Mac、Linux x86-64 可用项目提供的二进制做小样本。正式引入的主要门槛是已有本体、规则和预期推论的整理，RDF 样例可以先从一个命名空间开始。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "CLI 快速入门",
+              "url": "https://github.com/fabio-rovai/open-ontologies/blob/main/docs/quickstart.md"
+            },
+            "。",
+            {
+              "label": "v2.2.0 发布说明",
+              "url": "https://github.com/fabio-rovai/open-ontologies/releases/tag/v2.2.0"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "AI 工程、设计与知识治理"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "Anarlog",
+              "url": "https://github.com/fastrepl/anarlog"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Anarlog 在设备侧捕获会议音频，笔记和转录可保存在本地 SQLite 和文件里。转录和摘要可分别配置模型，这让经常整理访谈或会议的人能明确哪一步依赖外部服务。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "桌面版 desktop_v2.0.21 在 12 月 23 日可查。README 列出的本机实时转录需要受支持的 Apple Silicon Mac。内置 Whisper 在部分系统走批处理，Windows 和 Linux 桌面构建仍标为 Beta。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "试用门槛中等，先用自己录的短样本核对转录、摘要和同步设置。社区应用与共享契约为 MIT，企业目录另有商业许可。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "许可范围",
+              "url": "https://github.com/fastrepl/anarlog/blob/main/LICENSING.md"
+            },
+            "。",
+            {
+              "label": "desktop_v2.0.21 发布说明",
+              "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.21"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Argus",
+              "url": "https://github.com/Ray-lea/Argus"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Argus 是 Windows 任务管理器，使用 Rust 调用原生接口，把资源曲线、进程、启动项和历史记录放在同一处。适合追查间歇性卡顿，或希望常驻观察负载的桌面用户。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v0.9.2 加入进程名称标识、签名状态和分布视图，也调整了任务栏监控。可从标准权限和免安装版开始观察一次高负载时的进程分布。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "AGPL-3.0。项目列出的最低系统是 Windows 10 22H2，支持 x64 和 ARM64，需要 DirectX 11 图形设备与驱动。特权服务与内核传感器有额外的权限和兼容条件。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "README 系统要求",
+              "url": "https://github.com/Ray-lea/Argus#-系统要求"
+            },
+            "。",
+            {
+              "label": "v0.9.2 发布说明",
+              "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.2"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Immich",
+              "url": "https://github.com/immich-app/immich"
+            }
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "Immich 用自托管服务器归档和浏览照片、视频，适合愿意自己维护相册服务器和备份的用户。部署涉及 Docker Compose、PostgreSQL、媒体目录和持久化存储。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "v4.0.0 加入 Passkey，FUTO Backups 进入公开 Beta。随后的 v4.0.1 修复影像处理与插件升级问题，发行说明明确 VectorChord 最低版本为 0.4。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "AGPL-3.0。部署与维护门槛偏高。旧实例升级时，优先读迁移清单，用少量样本演练媒体与数据库备份恢复，确认可读后再安排正式迁移。FUTO Backups 是可选的云备份服务。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            {
+              "label": "v4.0.0 变更与迁移",
+              "url": "https://github.com/immich-app/immich/releases/tag/v4.0.0"
+            },
+            "。",
+            {
+              "label": "v4.0.1 发布说明",
+              "url": "https://github.com/immich-app/immich/releases/tag/v4.0.1"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "数字生活与趣味发现"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "项目",
+            "用途",
+            "本期出处",
+            "首试门槛与入口"
+          ],
+          "layout": "decision",
+          "rows": [
+            [
+              [
+                {
+                  "label": "BreadPilot",
+                  "url": "https://github.com/Prestical/BreadPilot"
+                }
+              ],
+              [
+                "电子实验"
+              ],
+              [
+                "教育专题"
+              ],
+              [
+                "低至中。桌面仿真课，无需模型或硬件。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Game-Anything",
+                  "url": "https://github.com/HKUDS/Game-Anything"
+                }
+              ],
+              [
+                "游戏化学习"
+              ],
+              [
+                "教育专题"
+              ],
+              [
+                "低。先玩 GameHub 的排序关卡。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "LearnHarness",
+                  "url": "https://github.com/amosblomqvist/learnharness"
+                }
+              ],
+              [
+                "个性化自学"
+              ],
+              [
+                "教育专题"
+              ],
+              [
+                "中。桌面端配置模型，再试一节短课。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Cinetic",
+                  "url": "https://github.com/Leonxlnx/cinetic"
+                }
+              ],
+              [
+                "动效设计"
+              ],
+              [
+                "全语言 #1"
+              ],
+              [
+                "中。在已有的编码助手中做一段可编辑动效。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "3FS",
+                  "url": "https://github.com/deepseek-ai/3FS"
+                }
+              ],
+              [
+                "分布式存储"
+              ],
+              [
+                "全语言 #5"
+              ],
+              [
+                "高。先看 vnext 数据路径及集群依赖。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Gemini API Skills",
+                  "url": "https://github.com/google-gemini/gemini-skills"
+                }
+              ],
+              [
+                "API 集成"
+              ],
+              [
+                "全语言 #8"
+              ],
+              [
+                "低至中。用迁移文档核对一个结构化输出调用。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Open Ontologies",
+                  "url": "https://github.com/fabio-rovai/open-ontologies"
+                }
+              ],
+              [
+                "本体治理"
+              ],
+              [
+                "Rust #10"
+              ],
+              [
+                "中。用一份小 RDF 文件预演变更和约束检查。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Anarlog",
+                  "url": "https://github.com/fastrepl/anarlog"
+                }
+              ],
+              [
+                "会议笔记"
+              ],
+              [
+                "全语言 #10"
+              ],
+              [
+                "中。核对设备和模型后试一段自录语音。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Argus",
+                  "url": "https://github.com/Ray-lea/Argus"
+                }
+              ],
+              [
+                "桌面监控"
+              ],
+              [
+                "全语言 #7"
+              ],
+              [
+                "低。用标准权限试进程历史和性能图。"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Immich",
+                  "url": "https://github.com/immich-app/immich"
+                }
+              ],
+              [
+                "照片归档"
+              ],
+              [
+                "TypeScript #14"
+              ],
+              [
+                "中高。独立实例先演练备份与恢复。"
+              ]
+            ]
+          ],
+          "type": "table"
+        }
+      ],
+      "title": "按目标挑项目"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            "按推荐顺序试用，预计共 100 分钟。每项留下一份可回看的证据。时间为编辑估计。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "label": "BreadPilot",
+                "url": "https://github.com/Prestical/BreadPilot"
+              },
+              " · 30 分钟。选择一节带典型故障的课。先写下错误位置与预期现象，再照正确示例和故障示例各在仿真里运行一次。只改变一个接线点，记录它是否改变现象。产出一张包含预测、操作、观察、解释的四栏表。"
+            ],
+            [
+              {
+                "label": "Game-Anything",
+                "url": "https://github.com/HKUDS/Game-Anything"
+              },
+              " · 25 分钟。进入 Big-O Warehouse，选择同规模的两类输入，在界面允许的范围内分别用两种排序策略比较。每轮先预测比较次数的相对大小，再记录游戏反馈。产出一张结果表和一道换输入后能独立回答的问题。"
+            ],
+            [
+              {
+                "label": "LearnHarness",
+                "url": "https://github.com/amosblomqvist/learnharness"
+              },
+              " · 45 分钟。用公开或自写材料学习一个窄概念，比如条件概率的分母如何确定。选一个先修点写下真实的思路，看计划是否因作答改变。关闭提示，做一道事先准备且未给模型看的同概念新题。产出一份包含最初错因、计划变化和新题解法的记录。"
+            ]
+          ],
+          "layout": "checklist",
+          "type": "list"
+        }
+      ],
+      "title": "三个试用实验"
+    }
+  ],
+  "summary": "本期精选 10 项。先看能在仿真中排错的 BreadPilot、把排序策略写进游戏规则的 Game-Anything，以及用先修关系规划练习的 LearnHarness。周榜与语言分榜还带来动效制作、AI 基础设施、本体治理、会议笔记和自托管相册的新动态。",
+  "title": "OpenSource Radar 周刊｜先搭错一次电路，再看反馈能教会什么"
+}

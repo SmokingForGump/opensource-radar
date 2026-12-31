@@ -1,0 +1,1061 @@
+{
+  "baseline_note": "全语言热度取自北京时间 2026-12-30 21:22 的 GitHub Trending Weekly 镜像。8 项来自该周榜，另有 1 项教育专题补充发现。项目功能、版本和署名测试均来自公开仓库与发布记录。部署门槛、使用判断与实验耗时为编辑估计，本期尚未安装、实测或验证学习成效。",
+  "edition": "weekly",
+  "id": "weekly-2026-12-31",
+  "observed_at": "2026-12-30T21:22:00+08:00",
+  "scheduled_for": "2026-12-31",
+  "schema_version": 2,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "headers": [
+            "精选项目",
+            "周榜项目",
+            "教育专题",
+            "试用实验"
+          ],
+          "layout": "metrics",
+          "rows": [
+            [
+              [
+                "9"
+              ],
+              [
+                "8"
+              ],
+              [
+                "1"
+              ],
+              [
+                "3"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "spans": [
+            "年底这期的三个优先问题是：孩子做完一次练习后能得到什么反馈？一份扫描件里的表格能否完整进入知识库？一批来源不同的新闻能否按个人关注点筛出有依据的简报？"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "项目",
+            "方向",
+            "优先体验的理由"
+          ],
+          "layout": "picks",
+          "rows": [
+            [
+              [
+                {
+                  "label": "聪聪学堂",
+                  "url": "https://github.com/wuwangzhang1216/congcong-school"
+                }
+              ],
+              [
+                "小学自主练习"
+              ],
+              [
+                "检查教材版次、答题解析及错题复习的闭环"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "MinerU",
+                  "url": "https://github.com/opendatalab/MinerU"
+                }
+              ],
+              [
+                "文档解析"
+              ],
+              [
+                "12 月 30 日修复扫描页码、表格拆分及文字遗漏"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Horizon",
+                  "url": "https://github.com/Thysrael/Horizon"
+                }
+              ],
+              [
+                "个人信息雷达"
+              ],
+              [
+                "12 月 28 日新增 GitHub Trending 等来源，可直接验证筛选质量"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "callout",
+          "spans": [
+            "本周还有两个值得观察的方向。电脑操作 Agent 正把隔离执行、审计轨迹与模型配置当作产品能力；创作工具则把参考图、动作帧与可交付资产串起来。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "编者导读"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "字段",
+            "口径"
+          ],
+          "layout": "facts",
+          "rows": [
+            [
+              [
+                "采集时间"
+              ],
+              [
+                "北京时间 2026-12-30 21:22（13:22 UTC），",
+                {
+                  "label": "githubtrending.today 周榜镜像",
+                  "url": "https://githubtrending.today/weekly/"
+                },
+                "。"
+              ]
+            ],
+            [
+              [
+                "榜单入口"
+              ],
+              [
+                {
+                  "label": "GitHub Trending Weekly",
+                  "url": "https://github.com/trending?since=weekly"
+                },
+                "。官方可读页面缓存较旧，数字采用带采集时标的镜像。"
+              ]
+            ],
+            [
+              [
+                "统计区间"
+              ],
+              [
+                "采集时点之前滚动七天，单位为 GitHub 展示的新增 Star。"
+              ]
+            ],
+            [
+              [
+                "样本范围"
+              ],
+              [
+                "全语言镜像共 13 项，本期选择其中 8 项。教育专题 1 项单列，无可比周榜热度。"
+              ]
+            ],
+            [
+              [
+                "编辑筛选"
+              ],
+              [
+                "本期未重复介绍上周的 Cinetic。GitHub 未公开排序算法，原始榜位与新增 Star 排序可能不同。"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "points": [
+            {
+              "label": "#1 Horizon",
+              "value": 7285
+            },
+            {
+              "label": "#2 Agent Sprite Forge",
+              "value": 5225
+            },
+            {
+              "label": "#4 NOCA",
+              "value": 7007
+            },
+            {
+              "label": "#5 UI UX Pro Max",
+              "value": 8920
+            },
+            {
+              "label": "#6 Agent Reach",
+              "value": 6938
+            },
+            {
+              "label": "#7 MinerU",
+              "value": 3455
+            },
+            {
+              "label": "#10 AI Pose Gallery",
+              "value": 2195
+            },
+            {
+              "label": "#11 Echo Dot Assist",
+              "value": 1641
+            }
+          ],
+          "source": {
+            "label": "githubtrending.today 周榜镜像",
+            "url": "https://githubtrending.today/weekly/"
+          },
+          "title": "滚动七天新增 Star｜全语言周榜入选的 8 项",
+          "type": "chart",
+          "unit": "新增 Star"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "图中保留原始榜位，不重排；下文标注的累计 Star 同样来自这份快照。因此它们代表当时的关注度，不能衡量功能质量、实际采用人数或教育效果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "值得一读的差别：Horizon 与 Agent Sprite Forge 在镜像记录的过去七天中均有六天登上日榜，NOCA 只有一天。这是注意力出现的频次，无法由此判断之后的增长轨迹。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "本周榜单快照"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "congcong-school",
+              "url": "https://github.com/wuwangzhang1216/congcong-school"
+            },
+            "｜聪聪学堂：小学四科资源的可核对性"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "这是一套围绕中国小学教材组织的免费练习和阅读平台，覆盖一年级至六年级的语文、数学、英语、科学。它按学科、年级、教材和单元提供讲解、题组、即时答案解析与语音朗读，还有分级故事阅读。Web 的学习进度保存在浏览器内，iOS 客户端支持按册下载和离线练习，语音跟读有本机录音回放。当前 README 列出 iOS 17 及以上的下载入口，并提醒商店版本和开发版的功能可能存在差异。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/wuwangzhang1216/congcong-school"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "本周进展很具体。12 月 28 日的 v1.9.5-ios-resources 预发布提供 95 册的分册资料和音频包，包含四科阅读与练习；12 月 27 日的 v1.9.2-ios-resources 说明发布包含 39,560 道练习。正式版标记仍是 12 月 22 日的 v1.9.0。前者是 iOS 配套资源预发布。本次未独立核验商店客户端版本、与最新资源的兼容情况及内容审核结果。",
+            {
+              "label": "发布记录",
+              "url": "https://github.com/wuwangzhang1216/congcong-school/releases"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "iOS 开发版学习路径示意"
+          ],
+          "layout": "flow",
+          "rows": [
+            [
+              [
+                "选择年级、科目与课本版次"
+              ]
+            ],
+            [
+              [
+                "独立答题，答错查看解析"
+              ]
+            ],
+            [
+              [
+                "普通课间隔最多两题再次尝试"
+              ]
+            ],
+            [
+              [
+                "结算分别记录首答正确和订正"
+              ]
+            ],
+            [
+              [
+                "到期错题复习，每轮最多五题"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "根据 README 的开发版流程归纳。首次正确和后来订正分别计数，有助于观察错误后是否学会，但短时订正容易受到刚读过解析的影响，仍需观察延迟后的迁移效果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "资源覆盖按 95 册计，其中 14 册是为旧用户保留的旧版。英语从三年级开始，五四制语文按单元编排专题练习和听读。仓库披露 AI 辅助制作的练习、解析与故事尚未完成教师逐题审校。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "版次适配是教育价值的一部分。公开 Issue #62 中，有家长反馈孩子使用的人教版精通五年级上册与原有 PEP 单元不匹配；维护者随后发布独立教材资源，并明确那次补充的听读仅覆盖单元词汇。这个案例说明项目确实处理真实教材差异，也说明覆盖到某一年级并不意味着覆盖所有版本。",
+            {
+              "label": "教材版次反馈及维护者答复",
+              "url": "https://github.com/wuwangzhang1216/congcong-school/issues/62"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "适合家庭自主辅导、非商业课堂资源试用，以及希望研究题库组织方式的教育产品人员。浏览器体验门槛低；完整自托管门槛中高。README 建议 Docker 首次构建预留至少 100 GB，开发 Web 端需 Node.js 20+、Python 3.9+ 和 FFmpeg，建议预留至少 80 GB，资源需下载和校验；也可运行静态站。先用几道题确认知识点、答案、语音和解析的准确性，尤其关注 AI 辅助制作的内容。小样本体验不能评价长期学习效果。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "许可证值得单独检查。代码采用 MIT，AI 学习资源另受非商业使用许可约束，收费课程、商业题库、广告变现等用途受限；第三方教材、课文及插图也保留各自权利。",
+            {
+              "label": "内容许可",
+              "url": "https://github.com/wuwangzhang1216/congcong-school/blob/main/CONTENT-LICENSE.md"
+            },
+            "。本期为专题补充发现，没有采用未经核实的周榜数字。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "教育专题｜一次练习如何走回知识点"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "MinerU",
+              "url": "https://github.com/opendatalab/MinerU"
+            },
+            "｜MinerU：文档解析的质量应落到每一页"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "把 PDF、Office 等复杂文档转换为 Markdown 或结构化 JSON，保留文字、公式、表格和图片。新版同时提供文档库路线，可缓存解析结果、检索已索引内容与按位置继续阅读。适合文档知识库开发者、研究资料整理者和需要抽取报告数据的人。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/opendatalab/MinerU"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 30 日发布 4.5.8，维护者列出三类改动：混合方向扫描件的页码回查，漏检或拆开的表格恢复，以及部分正文和小标题遗漏、重复文字的修正。WebUI 用户需要同时升级对应包。榜单 #7，累计 89,347 Star。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.8"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "处理层",
+            "任务"
+          ],
+          "layout": "architecture",
+          "rows": [
+            [
+              [
+                "输入"
+              ],
+              [
+                "PDF、扫描件或原生办公文档"
+              ]
+            ],
+            [
+              [
+                "解析"
+              ],
+              [
+                "OCR、版面与结构提取，根据复杂程度选择解析档位"
+              ]
+            ],
+            [
+              [
+                "输出"
+              ],
+              [
+                "Markdown 或结构化 JSON，保留可核对的文档位置"
+              ]
+            ],
+            [
+              [
+                "可选文档库"
+              ],
+              [
+                "缓存内容、按位置阅读、检索已索引材料"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "示意依据 README 的一次性转换与文档库两条路径。解析档位不同，精度、速度与资源消耗不同。应先检查原文与转换结果，再建立索引或让 Agent 据此问答。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "门槛中等。浏览器可体验，独立转换可用 Python 虚拟环境，完整文档库与较高解析档位另有服务、模型安装及硬件成本。项目给出的 4.x 档位为 flash、basic、standard、advanced。编辑建议先用几页横向表格或扫描件比较输出，再决定长期使用。未核实各档位的具体显存需求及本机处理速度。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "许可为 Apache 2.0 基础上的 MinerU 附加条款，第三方在线服务有显著标识义务，达到约定的商业规模门槛需要另行取得商业许可。",
+            {
+              "label": "仓库许可原文",
+              "url": "https://github.com/opendatalab/MinerU/blob/master/LICENSE.md"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Horizon",
+              "url": "https://github.com/Thysrael/Horizon"
+            },
+            "｜Horizon：为不同信息定义不同的编辑规则"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "个人新闻雷达，从多种公开信息渠道收集内容，用可配置的 Processing Profile 为不同类型的资料设定评分方式、阈值和输出结构。还可以补充背景、搜寻历史报道，合并重复覆盖并设置简报条数与类别配额，输出 Markdown 或投递到支持的渠道。适合需要持续跟踪某个行业、产品生态或研究方向的人。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/Thysrael/Horizon"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 28 日的 v2.1.0 新增 Bluesky、GitHub Trending 等来源，扩展多语言简报，并加入企业微信分发能力。榜单 #1，累计 24,389 Star。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.1.0"
+            },
+            "。MIT。Python 3.11.5 起，项目建议 uv，提供交互式配置向导、Docker 与 Agent 技能入口。调用模型、渠道登录和网络访问等条件取决于实际配置，部署门槛中等。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "简报生成流程"
+          ],
+          "layout": "flow",
+          "rows": [
+            [
+              [
+                "设置来源、兴趣和编辑 Profile"
+              ]
+            ],
+            [
+              [
+                "拉取内容，逐条评分并按阈值筛选"
+              ]
+            ],
+            [
+              [
+                "合并重复主题，按配额平衡各类内容"
+              ]
+            ],
+            [
+              [
+                "补充背景，生成多语言 Markdown 或推送"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "依据 v2.1.0 对应 README 的流程概括。可将工程文章与行业快讯定义成不同输出方式，但 AI 评分与事实摘要均需抽查。尤其留意一手出处是否失效、相同事件是否误合并，以及长尾兴趣是否被高热度主题淹没。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "Agent-Reach",
+              "url": "https://github.com/Panniantong/Agent-Reach"
+            },
+            "｜Agent Reach：让本机 Agent 读到更多公开讨论"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "它把多站点阅读、搜索与字幕提取整理成可供本地 Agent 调用的工具接口。README 将开源版渠道分成默认、可选和实验级别，列出了 GitHub、网页、Bilibili、YouTube、V2EX 等基础入口及需要登录或外部服务的渠道。适合产品研究、社区反馈收集和视频资讯整理。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/Panniantong/Agent-Reach"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "最新正式发布 v1.6.3 为 12 月 22 日，修复字幕限流、播放列表误读、网页错误识别及 GitHub 链接读入问题；发布页显示其后主分支仍有提交。榜单 #6，累计 131,016 Star。MIT。部署门槛中等，先做无需登录的渠道，部分平台需登录，转写还可能需要服务密钥或付费。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "边界是跨站稳定性、调用条件和来源完整性。建议选一条公开 Issue 和一个可访问的视频，核对返回的作者、发布时间、字幕语言及是否截断。官方托管服务是另一套商业服务，不能将其平台覆盖或价格套用到本地开源版。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "Horizon",
+            "Agent Reach"
+          ],
+          "layout": "compare",
+          "rows": [
+            [
+              [
+                "按主题持续订阅"
+              ],
+              [
+                "针对问题临时检索"
+              ]
+            ],
+            [
+              [
+                "编辑规则、去重和简报分发"
+              ],
+              [
+                "渠道适配、结构化返回和内容获取"
+              ]
+            ],
+            [
+              [
+                "核对排序与摘要忠实度"
+              ],
+              [
+                "核对可访问性及原文完整度"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "这是根据两者公开功能作出的使用比较，未假定二者已有集成。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "知识管理｜从原始材料到可检查的简报"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "NOCA",
+              "url": "https://github.com/NVIDIA/NOCA"
+            },
+            "｜NVIDIA NOCA：把电脑操作过程变成可研究的 Agent 任务"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "NOCA 提供命令行和实验型电脑操作 Agent。CLI 管理目标虚拟机及 OpenShell 沙箱，并路由模型请求。Agent 拆分规划、执行和结果评估，通过电脑、浏览器与终端工具完成任务，提供审批、反馈与事件轨迹。适合研究跨应用自动化、模型差异和 Agent 执行失败的团队。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/NVIDIA/NOCA"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 23 日发布 v0.0.2，增加多类模型的兼容设置、参数出错后的恢复和事件增量读取。发布页面显示其后仍有主分支更新。本期榜单 #4，累计 14,798 Star。NVIDIA 自研代码采用 Apache-2.0，第三方组件各有条款。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "headers": [
+            "层级",
+            "职责"
+          ],
+          "layout": "architecture",
+          "rows": [
+            [
+              [
+                "CLI（Go）"
+              ],
+              [
+                "创建任务与目标机，连接模型服务，记录状态"
+              ]
+            ],
+            [
+              [
+                "OpenShell 沙箱"
+              ],
+              [
+                "运行 Python Agent，实施工具访问与审批策略"
+              ]
+            ],
+            [
+              [
+                "目标虚拟机或 SSH 目标"
+              ],
+              [
+                "提供电脑、浏览器、终端服务"
+              ]
+            ],
+            [
+              [
+                "结果与轨迹"
+              ],
+              [
+                "检查任务产物和执行记录"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "根据仓库架构说明归纳，目标机服务与沙箱 Agent 之间通过 HTTPS 通信，模型凭证由 CLI 路由。实际隔离效果取决于环境、权限与配置。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "门槛较高，需准备虚拟机或目标主机、沙箱及兼容的模型端点，项目未内置模型权重。README 提供多个基准结果，但采用的模型、任务数和评分标准不同，本期不拼接为统一成功率。首先使用一次性的虚拟测试桌面，选择创建文件或核对网页等简单任务，比较最终产物与动作记录；单个成功案例无法代表复杂业务的可靠性。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "ui-ux-pro-max-skill",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+            },
+            "｜UI UX Pro Max：给编程 Agent 一套设计检索机制"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "这是用于 UI/UX 工作的 Agent 技能与脚本。通过产品类型、风格、颜色、字体、页面结构等目录检索，结合排序和规则产生设计系统及交付检查项，涉及响应式布局、可访问性、文本溢出等工程细节。适合设计负责人和编写产品界面的开发者。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "正式 Release 页最新标记为 8 月 13 日的 v2.15.0，包含搜索、相关性测试和规则检索改进。发布后主分支仍在迭代，README 已补充紧凑界面、长文本重排等说明。此次周榜 #5，累计 176,294 Star，热度属于本期榜单，并非该版本刚发布。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0"
+            },
+            "。MIT。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "门槛低至中等：通过 CLI 或支持的 Agent 安装，搜索脚本需要 Python 3，仓库说明脚本仅依赖标准库且自身不联网。安装源与运行版本仍应明确。设计建议的可实施性取决于信息结构和目标用户，不能仅凭模板认定可用性。取现有产品中一个表单页面，分别检查键盘访问、窄屏长标签和出错后状态恢复。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "AI 工程与设计｜执行环境和设计规则"
+    },
+    {
+      "blocks": [
+        {
+          "spans": [
+            {
+              "label": "agent-sprite-forge",
+              "url": "https://github.com/0x0funky/agent-sprite-forge"
+            },
+            "｜Agent Sprite Forge：把一张原画变成可用游戏资产"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "面向 2D 游戏制作的技能与工具链。可以从原创角色静帧出发，按动作说明生成中间帧，或从视频提取动作作为参考，再进行画面清理、对齐和导出；还提供地图与游戏原型路径。适合独立游戏开发者、美术技术人员及需要重复生产角色资产的创作者。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/0x0funky/agent-sprite-forge"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "12 月 29 日 v1.2.1 修复帧序、往返动画、导出和运行时状态问题，维护者称由 9 位贡献者提供 21 项改进。榜单 #2，累计 14,346 Star。MIT。门槛中等：Python 依赖和可用的编程及图像模型，视频路径需 FFmpeg，部分 HD-2D 路径还需 Blender。订阅额度、生成耗时与资产一致性是成本变量。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.1"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "先制作自己原创的角色，限定统一尺寸、透明背景和同一组颜色，生成待机与一次移动动作。逐帧观察脚底基线、轮廓漂移与循环接缝是否可接受，再考虑上引擎。项目示例中的生成过程属于作者展示，尚未复现其一致性。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "ai-pose-gallery-zh",
+              "url": "https://github.com/anhao/ai-pose-gallery-zh"
+            },
+            "｜AI Pose Gallery：把角色参考图当成可检索的创作材料"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "中文角色创作工作台把设定卡、姿势及深度图、服装、人像参考组织为图库，提供角色卡和合成工作台、ComfyUI 自定义节点以及远程检索接口。可在浏览器组装参考和提示词，再交给自己配置的图像服务或本机工作流。适合插画与概念设计创作者。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/anhao/ai-pose-gallery-zh"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "主分支 package.json 标注 2.0.0，未找到独立正式 Release。榜单 #10，累计 13,275 Star，证明当周有关注度，但未核实最近的具体提交日期。仓库标注 MIT，图片来源和用途另有约束，部分图片只能参考，不能再分发；默认安全模式屏蔽成人向图库分类。",
+            {
+              "label": "版本清单",
+              "url": "https://github.com/anhao/ai-pose-gallery-zh/blob/main/package.json"
+            },
+            "、",
+            {
+              "label": "发布页",
+              "url": "https://github.com/anhao/ai-pose-gallery-zh/releases"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "门槛从低到中高：只查看图库和组织参考较轻，运行本地前端需 Node.js 20+、pnpm 9+，本地 ComfyUI 出图还涉及模型部署。先以原创人物的中性姿势和自有服装图做组合，检查生成图与原设定差异。素材权利、模型兼容性与形象一致性是实际限制。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            {
+              "label": "echo-dot-assist",
+              "url": "https://github.com/Gamer92000/echo-dot-assist"
+            },
+            "｜Echo Dot Assist：让旧音箱成为本地智能家居语音终端"
+          ],
+          "type": "heading"
+        },
+        {
+          "spans": [
+            "项目尝试复用部分 Echo 音箱的麦克风处理、唤醒词引擎和扬声器，替换其语音助手连接方式，通过 ESPHome 或 Wyoming 接入 Home Assistant Assist。这样可以将拾音端和识别、对话模型、语音输出的流水线解耦。适合已有 Home Assistant 的硬件折腾者。",
+            {
+              "label": "项目 README",
+              "url": "https://github.com/Gamer92000/echo-dot-assist"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "最新发布 v2026.12.28.223955 改进设置页面、部分设备引导安装和唤醒、定时器行为。榜单 #11，累计 4,616 Star。MIT。ESPHome 和 Wyoming 功能覆盖存在差别；必须依设备型号及固件确认兼容性。",
+            {
+              "label": "版本记录",
+              "url": "https://github.com/Gamer92000/echo-dot-assist/releases/tag/v2026.12.28.223955"
+            },
+            "。"
+          ],
+          "type": "paragraph"
+        },
+        {
+          "spans": [
+            "部署门槛高。仓库要求已可工作的 Home Assistant 2026.8 或更高版本及相应 Assist 流水线。设备解锁涉及 Linux 实机、USB，可能需要拆机或焊接，过程会清除数据，失败可能使硬件不可用。建议先核对旧设备型号是否支持，并通过 Home Assistant 应用验证本地语音流水线，再决定是否进行硬件改造。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "数字生活与趣味发现"
+    },
+    {
+      "blocks": [
+        {
+          "headers": [
+            "项目",
+            "方向",
+            "门槛",
+            "建议验证的价值"
+          ],
+          "layout": "decision",
+          "rows": [
+            [
+              [
+                {
+                  "label": "聪聪学堂",
+                  "url": "https://github.com/wuwangzhang1216/congcong-school"
+                }
+              ],
+              [
+                "小学学习"
+              ],
+              [
+                "低（体验）／中高（自托管）"
+              ],
+              [
+                "教材版次及错题解析是否吻合"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "MinerU",
+                  "url": "https://github.com/opendatalab/MinerU"
+                }
+              ],
+              [
+                "文档解析"
+              ],
+              [
+                "中"
+              ],
+              [
+                "是否保住表格、页码和正文完整性"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Horizon",
+                  "url": "https://github.com/Thysrael/Horizon"
+                }
+              ],
+              [
+                "信息筛选"
+              ],
+              [
+                "中"
+              ],
+              [
+                "重复报道是否合并、简报是否忠实"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Agent-Reach",
+                  "url": "https://github.com/Panniantong/Agent-Reach"
+                }
+              ],
+              [
+                "信息采集"
+              ],
+              [
+                "中"
+              ],
+              [
+                "跨站读取的出处与正文是否完整"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "NOCA",
+                  "url": "https://github.com/NVIDIA/NOCA"
+                }
+              ],
+              [
+                "Agent 工程"
+              ],
+              [
+                "高"
+              ],
+              [
+                "任务轨迹能否定位操作错误"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "UI UX Pro Max",
+                  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+                }
+              ],
+              [
+                "界面设计"
+              ],
+              [
+                "低至中"
+              ],
+              [
+                "设计规则是否改善具体交互"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Agent Sprite Forge",
+                  "url": "https://github.com/0x0funky/agent-sprite-forge"
+                }
+              ],
+              [
+                "游戏美术"
+              ],
+              [
+                "中"
+              ],
+              [
+                "动作帧是否稳定并可导入引擎"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "AI Pose Gallery",
+                  "url": "https://github.com/anhao/ai-pose-gallery-zh"
+                }
+              ],
+              [
+                "角色创作"
+              ],
+              [
+                "低至中高"
+              ],
+              [
+                "参考图是否帮助控制人物与姿态"
+              ]
+            ],
+            [
+              [
+                {
+                  "label": "Echo Dot Assist",
+                  "url": "https://github.com/Gamer92000/echo-dot-assist"
+                }
+              ],
+              [
+                "智能家居"
+              ],
+              [
+                "高"
+              ],
+              [
+                "设备兼容和本地语音链路"
+              ]
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "layout": "caption",
+          "spans": [
+            "门槛是根据公开依赖、硬件改造和运行配置给出的相对判断。涉及使用成本与时间的部分需要按你的环境重新估计。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "按需求挑选项目"
+    },
+    {
+      "blocks": [
+        {
+          "items": [
+            [
+              {
+                "label": "实验 1｜聪聪学堂",
+                "url": "https://github.com/wuwangzhang1216/congcong-school"
+              },
+              "（25–35 分钟）。目标：确认一次小学练习是否值得推荐。选定一个具体教材版次与单元，抽取 10 道题由成人独立作答，核对题目、答案、解析及语音；故意答错两题，记录错误反馈是否指出误解，后续是否出现再试和订正记录，并注明测试客户端及版本。产出一页体验记录，按正确性、反馈清晰度、教材匹配度列出问题。"
+            ],
+            [
+              {
+                "label": "实验 2｜MinerU",
+                "url": "https://github.com/opendatalab/MinerU"
+              },
+              "（30–45 分钟，不计首次模型下载）。目标：检查文档进入知识库前的损失。取一份允许公开使用的 PDF，挑选含横向表格、页码和多栏文字的 3–5 页；用相同解析档位对照原页，逐项记录遗漏表格行、错误数字、重复文字与可追溯位置，产出原页与解析差异表。有旧版本时再以同一材料比较。"
+            ],
+            [
+              {
+                "label": "实验 3｜Horizon",
+                "url": "https://github.com/Thysrael/Horizon"
+              },
+              "（35–50 分钟，不计环境安装）。目标：验证个人简报能否减少噪声。选两条公开 RSS 与 GitHub Trending，限定一个主题、固定过去 24 小时窗口，先人工建立 10 条候选的相关性和重复标签，再生成简报，抽查保留、遗漏、合并和摘要事实。产出一张差异清单与一套修订后的编辑规则。"
+            ]
+          ],
+          "layout": "checklist",
+          "type": "list"
+        },
+        {
+          "layout": "callout",
+          "spans": [
+            "三个实验均为待执行设计。首选聪聪学堂，接着 MinerU，再到 Horizon。先核对小样本效果及适用条件，再考虑自托管或持续运行。"
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "title": "三个试用实验｜先小样本，再决定是否投入"
+    }
+  ],
+  "summary": "本期精选 9 个项目。聪聪学堂更新小学四科学习资源，MinerU 改善扫描件与表格解析，Horizon 用可配置的编辑规则整理每日新闻。另看跨站信息采集、隔离环境中的电脑操作 Agent、界面设计技能、游戏美术、角色参考图库和旧智能音箱的本地化。",
+  "title": "OpenSource Radar 周刊｜从小学练习、文档解析到个人新闻雷达"
+}
